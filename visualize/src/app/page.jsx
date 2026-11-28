@@ -1,6 +1,6 @@
 'use client';
-import App from '../App';
+import AppShell from '../components/AppShell';
 
 export default function HomePage() {
-  return <App />;
+  return <AppShell />;
 }

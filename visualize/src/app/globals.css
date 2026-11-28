@@ -4,12 +4,16 @@
 
 @layer base {
   :root {
-    --bg-main: #f8fafc;
+    --bg-main: #f8faf9;
+    --bg-card: #ffffff;
     --text-main: #0f172a;
+    --border-subtle: #e2e8f0;
   }
   .dark {
-    --bg-main: #000000;
-    --text-main: #f8fafc;
+    --bg-main: #060a09;
+    --bg-card: #0d1412;
+    --text-main: #f1f5f9;
+    --border-subtle: #1a2924;
   }
   body {
     background-color: var(--bg-main);
@@ -19,20 +23,36 @@
   }
 }
 
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+  .glass-header {
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+  .surface-card {
+    @apply bg-white dark:bg-[#0D1412] border border-slate-200/90 dark:border-[#1B2A24] rounded-2xl shadow-sm;
+  }
+  .surface-card-hover {
+    @apply bg-white dark:bg-[#0D1412] border border-slate-200/90 dark:border-[#1B2A24] rounded-2xl shadow-sm hover:border-emerald-500/60 dark:hover:border-emerald-500/40 transition-all duration-200;
+  }
+}
+
 /* Custom scrollbars */
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 7px;
+  height: 7px;
 }
 .dark ::-webkit-scrollbar-track {
-  background: #09090b;
+  background: #060a09;
 }
 .dark ::-webkit-scrollbar-thumb {
-  background: #27272a;
-  border-radius: 4px;
+  background: #1e2e28;
+  border-radius: 9999px;
 }
 .dark ::-webkit-scrollbar-thumb:hover {
-  background: #3f3f46;
+  background: #2c433b;
 }
 
 ::-webkit-scrollbar-track {
@@ -40,7 +60,7 @@
 }
 ::-webkit-scrollbar-thumb {
   background: #cbd5e1;
-  border-radius: 4px;
+  border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #94a3b8;

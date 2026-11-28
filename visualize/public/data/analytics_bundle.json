@@ -1,0 +1,4208 @@
+{
+  "generated_at": "2026-11-28T00:46:49.228Z",
+  "energy": {
+    "generation_fuel_mix": [
+      {
+        "fuel_category": "Natural Gas",
+        "installed_capacity_mw": 11380,
+        "share_percentage": 43.1,
+        "trend": "Declining share due to domestic gas depletion and LNG price volatility"
+      },
+      {
+        "fuel_category": "Furnace Oil (HFO)",
+        "installed_capacity_mw": 5920,
+        "share_percentage": 22.4,
+        "trend": "Peaking plants; high generation cost per unit"
+      },
+      {
+        "fuel_category": "Coal (Imported & Domestic Barapukuria)",
+        "installed_capacity_mw": 5860,
+        "share_percentage": 22.2,
+        "trend": "Rapidly expanded base-load generation via Payra, Rampal, Matarbari"
+      },
+      {
+        "fuel_category": "Power Import from India (Adani Godda, Bheramara, Tripura)",
+        "installed_capacity_mw": 2656,
+        "share_percentage": 10.1,
+        "trend": "Cross-border high-voltage interconnections"
+      },
+      {
+        "fuel_category": "Diesel (HSD)",
+        "installed_capacity_mw": 225,
+        "share_percentage": 0.9,
+        "trend": "Mostly phased out due to extreme generation costs"
+      },
+      {
+        "fuel_category": "Hydro Electricity (Kaptai)",
+        "installed_capacity_mw": 230,
+        "share_percentage": 0.9,
+        "trend": "Single national hydro asset in Chittagong Hill Tracts"
+      },
+      {
+        "fuel_category": "Renewable (Solar & Wind Grid-tied)",
+        "installed_capacity_mw": 610,
+        "share_percentage": 2.3,
+        "trend": "Accelerating utility-scale solar parks and industrial net-metering"
+      }
+    ],
+    "power_plants": [
+      {
+        "plant_name": "Payra Thermal Power Plant (Unit 1 & 2)",
+        "location": "Kalapara, Patuakhali",
+        "installed_capacity_mw": 1320,
+        "derated_capacity_mw": 1244,
+        "primary_fuel": "Imported Coal (Ultra Supercritical)",
+        "owner_operator": "Bangladesh-China Power Company Ltd (BCPCL)",
+        "commissioned_year": 2020,
+        "grid_voltage_kv": 400
+      },
+      {
+        "plant_name": "Rampal Maitree Super Thermal Power Project",
+        "location": "Rampal, Bagerhat",
+        "installed_capacity_mw": 1320,
+        "derated_capacity_mw": 1234,
+        "primary_fuel": "Imported Coal (Ultra Supercritical)",
+        "owner_operator": "Bangladesh-India Friendship Power Co. (BIFPCL)",
+        "commissioned_year": 2022,
+        "grid_voltage_kv": 400
+      },
+      {
+        "plant_name": "Matarbari Ultra Supercritical Coal Power Plant",
+        "location": "Moheshkhali, Cox's Bazar",
+        "installed_capacity_mw": 1200,
+        "derated_capacity_mw": 1200,
+        "primary_fuel": "Imported Coal (Ultra Supercritical)",
+        "owner_operator": "Coal Power Generation Company BD (CPGCBL)",
+        "commissioned_year": 2024,
+        "grid_voltage_kv": 400
+      },
+      {
+        "plant_name": "Ghorashal Power Station (Combined Cycle Repowered)",
+        "location": "Palash, Narsingdi",
+        "installed_capacity_mw": 950,
+        "derated_capacity_mw": 870,
+        "primary_fuel": "Natural Gas",
+        "owner_operator": "Bangladesh Power Development Board (BPDB)",
+        "commissioned_year": 2018,
+        "grid_voltage_kv": 230
+      },
+      {
+        "plant_name": "Ashuganj Power Station (Combined Cycle North & South)",
+        "location": "Ashuganj, Brahmanbaria",
+        "installed_capacity_mw": 1590,
+        "derated_capacity_mw": 1475,
+        "primary_fuel": "Natural Gas",
+        "owner_operator": "Ashuganj Power Station Company Ltd (APSCL)",
+        "commissioned_year": 2017,
+        "grid_voltage_kv": 230
+      },
+      {
+        "plant_name": "Sirajganj Combined Cycle Power Plant (Units 1-4)",
+        "location": "Sirajganj Sadar",
+        "installed_capacity_mw": 845,
+        "derated_capacity_mw": 810,
+        "primary_fuel": "Natural Gas / Dual Fuel",
+        "owner_operator": "North-West Power Generation Co. (NWPGCL)",
+        "commissioned_year": 2019,
+        "grid_voltage_kv": 230
+      },
+      {
+        "plant_name": "Meghnaghat Combined Cycle Power Plant (Summit / Unique)",
+        "location": "Meghnaghat, Narayanganj",
+        "installed_capacity_mw": 1168,
+        "derated_capacity_mw": 1130,
+        "primary_fuel": "Natural Gas / R-LNG",
+        "owner_operator": "Summit Meghnaghat II / Unique Meghnaghat",
+        "commissioned_year": 2024,
+        "grid_voltage_kv": 400
+      },
+      {
+        "plant_name": "Bibiyana Gas Combined Cycle (Units II & III)",
+        "location": "Nabiganj, Habiganj",
+        "installed_capacity_mw": 780,
+        "derated_capacity_mw": 740,
+        "primary_fuel": "Natural Gas",
+        "owner_operator": "BPDB",
+        "commissioned_year": 2019,
+        "grid_voltage_kv": 230
+      },
+      {
+        "plant_name": "Karnafuli Hydro Power Station",
+        "location": "Kaptai, Rangamati",
+        "installed_capacity_mw": 230,
+        "derated_capacity_mw": 230,
+        "primary_fuel": "Hydro Electricity",
+        "owner_operator": "BPDB",
+        "commissioned_year": 1962,
+        "grid_voltage_kv": 132
+      },
+      {
+        "plant_name": "Rooppur Nuclear Power Plant (Under Commissioning)",
+        "location": "Ishwardi, Pabna",
+        "installed_capacity_mw": 2400,
+        "derated_capacity_mw": 2400,
+        "primary_fuel": "Uranium / Nuclear VVER-1200",
+        "owner_operator": "Nuclear Power Plant Company BD (NPCBL)",
+        "commissioned_year": 2025,
+        "grid_voltage_kv": 400
+      }
+    ],
+    "natural_gas_fields": [
+      {
+        "field_name": "Bibiyana Gas Field",
+        "location": "Habiganj, Sylhet",
+        "operating_company": "Chevron Bangladesh",
+        "daily_production_mmcfd": 1150,
+        "discovered_year": 1998,
+        "share_of_domestic_production_pct": 52.3,
+        "status": "Largest producing domestic gas field"
+      },
+      {
+        "field_name": "Titas Gas Field",
+        "location": "Brahmanbaria",
+        "operating_company": "Bangladesh Gas Fields Company Ltd (BGFCL)",
+        "daily_production_mmcfd": 380,
+        "discovered_year": 1962,
+        "share_of_domestic_production_pct": 17.2,
+        "status": "Historic primary field; undergoing wellhead compression"
+      },
+      {
+        "field_name": "Jalalabad Gas Field",
+        "location": "Sylhet Sadar",
+        "operating_company": "Chevron Bangladesh",
+        "daily_production_mmcfd": 165,
+        "discovered_year": 1989,
+        "share_of_domestic_production_pct": 7.5,
+        "status": "Active producing IOC field"
+      },
+      {
+        "field_name": "Rashidpur Gas Field",
+        "location": "Habiganj",
+        "operating_company": "Sylhet Gas Fields Ltd (SGFL)",
+        "daily_production_mmcfd": 45,
+        "discovered_year": 1960,
+        "share_of_domestic_production_pct": 2,
+        "status": "State-run producing field with ongoing workover wells"
+      },
+      {
+        "field_name": "Kailashtilla Gas Field",
+        "location": "Golapganj, Sylhet",
+        "operating_company": "Sylhet Gas Fields Ltd (SGFL)",
+        "daily_production_mmcfd": 50,
+        "discovered_year": 1962,
+        "share_of_domestic_production_pct": 2.3,
+        "status": "Producing gas and NGL / condensate fractioning"
+      },
+      {
+        "field_name": "Shahbazpur Gas Field",
+        "location": "Bhola Island",
+        "operating_company": "BAPEX",
+        "daily_production_mmcfd": 65,
+        "discovered_year": 1995,
+        "share_of_domestic_production_pct": 3,
+        "status": "Island gas surplus; supplies local Bhola power plants"
+      },
+      {
+        "field_name": "Habiganj Gas Field",
+        "location": "Madhabpur, Habiganj",
+        "operating_company": "BGFCL",
+        "daily_production_mmcfd": 115,
+        "discovered_year": 1963,
+        "share_of_domestic_production_pct": 5.2,
+        "status": "Mature field with compression"
+      },
+      {
+        "field_name": "Bakhrabad Gas Field",
+        "location": "Muradnagar, Cumilla",
+        "operating_company": "BGFCL",
+        "daily_production_mmcfd": 32,
+        "discovered_year": 1969,
+        "share_of_domestic_production_pct": 1.5,
+        "status": "Connected to eastern national pipeline grid"
+      }
+    ],
+    "electricity_distribution_utilities": [
+      {
+        "utility_name": "Bangladesh Rural Electrification Board (BREB)",
+        "service_area": "All Rural & Peri-urban areas nationwide (80 Palli Bidyut Samities)",
+        "customer_connections": 34850000,
+        "peak_demand_mw": 9650,
+        "system_loss_pct": 8.7,
+        "distribution_line_km": 574000
+      },
+      {
+        "utility_name": "Dhaka Power Distribution Company (DPDC)",
+        "service_area": "Dhaka South City & Narayanganj City",
+        "customer_connections": 1720000,
+        "peak_demand_mw": 1920,
+        "system_loss_pct": 6.8,
+        "distribution_line_km": 6120
+      },
+      {
+        "utility_name": "Dhaka Electric Supply Company (DESCO)",
+        "service_area": "Dhaka North City, Mirpur, Uttara, Tongi",
+        "customer_connections": 1280000,
+        "peak_demand_mw": 1380,
+        "system_loss_pct": 5.4,
+        "distribution_line_km": 5640
+      },
+      {
+        "utility_name": "Northern Electricity Supply Company (NESCO)",
+        "service_area": "Urban areas of Rajshahi and Rangpur Divisions",
+        "customer_connections": 1950000,
+        "peak_demand_mw": 1240,
+        "system_loss_pct": 8.9,
+        "distribution_line_km": 24500
+      },
+      {
+        "utility_name": "West Zone Power Distribution Company (WZPDCL)",
+        "service_area": "Urban areas of Khulna, Barishal, and Greater Faridpur",
+        "customer_connections": 1540000,
+        "peak_demand_mw": 890,
+        "system_loss_pct": 7.6,
+        "distribution_line_km": 15800
+      },
+      {
+        "utility_name": "Bangladesh Power Development Board (BPDB - Distribution)",
+        "service_area": "Urban zones of Chattogram, Cumilla, Sylhet, Mymensingh",
+        "customer_connections": 3820000,
+        "peak_demand_mw": 2450,
+        "system_loss_pct": 8.1,
+        "distribution_line_km": 68200
+      }
+    ]
+  },
+  "trade": {
+    "trade_balance_trends": [
+      {
+        "fiscal_year": "2018-19",
+        "merchandise_exports_million_usd": 40535.04,
+        "merchandise_imports_million_usd": 55439.4,
+        "trade_deficit_million_usd": -14904.36,
+        "remittance_inflow_million_usd": 16419.63,
+        "current_account_balance_million_usd": -4493
+      },
+      {
+        "fiscal_year": "2019-20",
+        "merchandise_exports_million_usd": 33674.09,
+        "merchandise_imports_million_usd": 50692.6,
+        "trade_deficit_million_usd": -17018.51,
+        "remittance_inflow_million_usd": 18205.01,
+        "current_account_balance_million_usd": -4724
+      },
+      {
+        "fiscal_year": "2020-21",
+        "merchandise_exports_million_usd": 38758.31,
+        "merchandise_imports_million_usd": 60681.3,
+        "trade_deficit_million_usd": -21922.99,
+        "remittance_inflow_million_usd": 24777.71,
+        "current_account_balance_million_usd": -4575
+      },
+      {
+        "fiscal_year": "2021-22",
+        "merchandise_exports_million_usd": 52082.66,
+        "merchandise_imports_million_usd": 82495.2,
+        "trade_deficit_million_usd": -30412.54,
+        "remittance_inflow_million_usd": 21031.68,
+        "current_account_balance_million_usd": -18639
+      },
+      {
+        "fiscal_year": "2022-23",
+        "merchandise_exports_million_usd": 55558.77,
+        "merchandise_imports_million_usd": 69495.8,
+        "trade_deficit_million_usd": -13937.03,
+        "remittance_inflow_million_usd": 21610.73,
+        "current_account_balance_million_usd": -3334
+      },
+      {
+        "fiscal_year": "2023-24",
+        "merchandise_exports_million_usd": 44465.12,
+        "merchandise_imports_million_usd": 63240.5,
+        "trade_deficit_million_usd": -18775.38,
+        "remittance_inflow_million_usd": 23915.2,
+        "current_account_balance_million_usd": -6510
+      }
+    ],
+    "export_commodities_hs": [
+      {
+        "hs_code": "61",
+        "commodity_description": "Knitwear Garments (T-shirts, Sweaters, Polos)",
+        "fy23_export_million_usd": 25738.25,
+        "fy24_export_million_usd": 24650.1,
+        "share_of_total_exports_pct": 55.4,
+        "primary_markets": "EU, USA, UK, Canada, Australia"
+      },
+      {
+        "hs_code": "62",
+        "commodity_description": "Woven Garments (Trousers, Shirts, Jackets)",
+        "fy23_export_million_usd": 21251.48,
+        "fy24_export_million_usd": 19840.5,
+        "share_of_total_exports_pct": 44.6,
+        "primary_markets": "USA, Germany, UK, Spain, France"
+      },
+      {
+        "hs_code": "63",
+        "commodity_description": "Home Textiles (Bed Linen, Towels, Curtains)",
+        "fy23_export_million_usd": 1095.82,
+        "fy24_export_million_usd": 851.2,
+        "share_of_total_exports_pct": 1.9,
+        "primary_markets": "USA, UK, Germany, Canada"
+      },
+      {
+        "hs_code": "64",
+        "commodity_description": "Footwear (Leather & Non-Leather / Synthetic)",
+        "fy23_export_million_usd": 703.14,
+        "fy24_export_million_usd": 642.8,
+        "share_of_total_exports_pct": 1.4,
+        "primary_markets": "Germany, USA, Italy, Japan"
+      },
+      {
+        "hs_code": "53",
+        "commodity_description": "Jute and Jute Manufactured Goods (Yarn, Sacks)",
+        "fy23_export_million_usd": 912.25,
+        "fy24_export_million_usd": 855.4,
+        "share_of_total_exports_pct": 1.9,
+        "primary_markets": "India, Turkey, China, Iran"
+      },
+      {
+        "hs_code": "42",
+        "commodity_description": "Leather and Leather Products (Bags, Belts)",
+        "fy23_export_million_usd": 520.4,
+        "fy24_export_million_usd": 485.6,
+        "share_of_total_exports_pct": 1.1,
+        "primary_markets": "Italy, China, Spain, Japan"
+      },
+      {
+        "hs_code": "03",
+        "commodity_description": "Frozen and Chilled Fish & Shrimp",
+        "fy23_export_million_usd": 422.28,
+        "fy24_export_million_usd": 375.2,
+        "share_of_total_exports_pct": 0.8,
+        "primary_markets": "EU (Belgium, Netherlands, UK), USA, Japan"
+      },
+      {
+        "hs_code": "30",
+        "commodity_description": "Pharmaceutical Products",
+        "fy23_export_million_usd": 175.42,
+        "fy24_export_million_usd": 192.8,
+        "share_of_total_exports_pct": 0.4,
+        "primary_markets": "Myanmar, Sri Lanka, USA, Kenya, Philippines"
+      },
+      {
+        "hs_code": "87",
+        "commodity_description": "Bicycles and Parts",
+        "fy23_export_million_usd": 145.2,
+        "fy24_export_million_usd": 132.5,
+        "share_of_total_exports_pct": 0.3,
+        "primary_markets": "UK, Germany, Netherlands, India"
+      }
+    ],
+    "export_destinations": [
+      {
+        "country": "United States",
+        "region": "North America",
+        "export_fy23_million_usd": 9701.85,
+        "export_fy24_million_usd": 8274.5,
+        "share_pct": 18.6,
+        "tariff_regime": "MFN (Standard GSP suspended)"
+      },
+      {
+        "country": "Germany",
+        "region": "European Union",
+        "export_fy23_million_usd": 7082.4,
+        "export_fy24_million_usd": 6125.8,
+        "share_pct": 13.8,
+        "tariff_regime": "EBA (Everything But Arms - Duty Free)"
+      },
+      {
+        "country": "United Kingdom",
+        "region": "Europe (Non-EU)",
+        "export_fy23_million_usd": 5310.15,
+        "export_fy24_million_usd": 4890.2,
+        "share_pct": 11,
+        "tariff_regime": "DCTS (Developing Countries Trading Scheme)"
+      },
+      {
+        "country": "Spain",
+        "region": "European Union",
+        "export_fy23_million_usd": 3680.5,
+        "export_fy24_million_usd": 3450.1,
+        "share_pct": 7.8,
+        "tariff_regime": "EBA (Duty Free)"
+      },
+      {
+        "country": "France",
+        "region": "European Union",
+        "export_fy23_million_usd": 3290.8,
+        "export_fy24_million_usd": 2980.4,
+        "share_pct": 6.7,
+        "tariff_regime": "EBA (Duty Free)"
+      },
+      {
+        "country": "Italy",
+        "region": "European Union",
+        "export_fy23_million_usd": 2260.4,
+        "export_fy24_million_usd": 2110.2,
+        "share_pct": 4.7,
+        "tariff_regime": "EBA (Duty Free)"
+      },
+      {
+        "country": "Netherlands",
+        "region": "European Union",
+        "export_fy23_million_usd": 2085.6,
+        "export_fy24_million_usd": 1960.5,
+        "share_pct": 4.4,
+        "tariff_regime": "EBA (Duty Free)"
+      },
+      {
+        "country": "Canada",
+        "region": "North America",
+        "export_fy23_million_usd": 1720.3,
+        "export_fy24_million_usd": 1580.4,
+        "share_pct": 3.6,
+        "tariff_regime": "GPT (General Preferential Tariff)"
+      },
+      {
+        "country": "Japan",
+        "region": "Asia-Pacific",
+        "export_fy23_million_usd": 1901.2,
+        "export_fy24_million_usd": 1750.6,
+        "share_pct": 3.9,
+        "tariff_regime": "GSP / EPA Negotiations"
+      },
+      {
+        "country": "India",
+        "region": "South Asia",
+        "export_fy23_million_usd": 2125.4,
+        "export_fy24_million_usd": 1820.5,
+        "share_pct": 4.1,
+        "tariff_regime": "SAFTA (Duty Free for all except 25 tobacco/alcohol lines)"
+      },
+      {
+        "country": "Australia",
+        "region": "Oceania",
+        "export_fy23_million_usd": 1150.8,
+        "export_fy24_million_usd": 1280.2,
+        "share_pct": 2.9,
+        "tariff_regime": "ASTP (Duty Free & Quota Free)"
+      }
+    ],
+    "epz_performance": [
+      {
+        "epz_name": "Chittagong EPZ",
+        "location": "South Halishahar, Chattogram",
+        "established_year": 1983,
+        "land_area_acres": 453,
+        "operating_enterprises": 158,
+        "cumulative_investment_million_usd": 2085.4,
+        "annual_export_million_usd": 2520.1,
+        "workforce_count": 142000
+      },
+      {
+        "epz_name": "Dhaka EPZ",
+        "location": "Savar, Dhaka",
+        "established_year": 1993,
+        "land_area_acres": 356,
+        "operating_enterprises": 96,
+        "cumulative_investment_million_usd": 1750.8,
+        "annual_export_million_usd": 2240.5,
+        "workforce_count": 89000
+      },
+      {
+        "epz_name": "Adamjee EPZ",
+        "location": "Siddhirganj, Narayanganj",
+        "established_year": 2006,
+        "land_area_acres": 245,
+        "operating_enterprises": 52,
+        "cumulative_investment_million_usd": 720.6,
+        "annual_export_million_usd": 980.2,
+        "workforce_count": 62000
+      },
+      {
+        "epz_name": "Karnaphuli EPZ",
+        "location": "North Patenga, Chattogram",
+        "established_year": 2006,
+        "land_area_acres": 209,
+        "operating_enterprises": 48,
+        "cumulative_investment_million_usd": 680.4,
+        "annual_export_million_usd": 890.6,
+        "workforce_count": 76000
+      },
+      {
+        "epz_name": "Comilla EPZ",
+        "location": "Cumilla Airport Area",
+        "established_year": 2000,
+        "land_area_acres": 267,
+        "operating_enterprises": 42,
+        "cumulative_investment_million_usd": 480.2,
+        "annual_export_million_usd": 590.4,
+        "workforce_count": 38000
+      },
+      {
+        "epz_name": "Ishwardi EPZ",
+        "location": "Ishwardi, Pabna",
+        "established_year": 2001,
+        "land_area_acres": 309,
+        "operating_enterprises": 21,
+        "cumulative_investment_million_usd": 220.5,
+        "annual_export_million_usd": 210.8,
+        "workforce_count": 15800
+      },
+      {
+        "epz_name": "Mongla EPZ",
+        "location": "Mongla Port, Bagerhat",
+        "established_year": 1998,
+        "land_area_acres": 255,
+        "operating_enterprises": 34,
+        "cumulative_investment_million_usd": 195.4,
+        "annual_export_million_usd": 180.2,
+        "workforce_count": 9400
+      },
+      {
+        "epz_name": "Uttara EPZ",
+        "location": "Nilphamari Sadar",
+        "established_year": 2001,
+        "land_area_acres": 213,
+        "operating_enterprises": 25,
+        "cumulative_investment_million_usd": 260.8,
+        "annual_export_million_usd": 340.5,
+        "workforce_count": 34500
+      }
+    ]
+  },
+  "economy": {
+    "bbs_macro_indicators": {
+      "source": "Bangladesh Bureau of Statistics (BBS) - https://bbs.gov.bd/",
+      "collected_at": "2026-11-14",
+      "latest_official_releases": [
+        {
+          "headline": "Inflation: 8.27% (October, 2026); Food (National): 6.40% (October, 2026); Non-food (National): 9.89% (October, 2026)",
+          "url": "https://bbs.gov.bd/pages/news/inflation-871-march-2026-food-national-824-march-2026-non-food-national-909-march-2026-z9yjkc-69d22feef7ec7f3c3f62fa07"
+        },
+        {
+          "headline": "Rural Inflation: 8.29% (October, 2026), Urban Inflation: 8.25% (October, 2026)",
+          "url": "https://bbs.gov.bd/pages/news/rural-inflation-872-march-2026-urban-inflation-868-march-2026-db6lis-69d230069d736d71f1a3b8d1"
+        },
+        {
+          "headline": "Growth Rate of QGDP in 3rd Quarter: 2.22% (2025-26p, Q3)",
+          "url": "https://bbs.gov.bd/pages/news/growth-rate-of-qgdp-in-3rd-quarter-222-2025-26p-q3-10buk4-6a5df23a90ef4947ffe72775"
+        },
+        {
+          "headline": "Growth Rate of QGDP in 2nd Quarter: 3.03% (2025-26p, Q2)",
+          "url": "https://bbs.gov.bd/pages/news/growth-rate-of-qgdp-in-2nd-quarter-303-2025-26p-q2-k2ib70-6a5df21f12674831011146f2"
+        },
+        {
+          "headline": "Per Capita Income : 3,020 US$ (2025-26p), GDP Growth Rate : 4.14% (2025-26p)",
+          "url": "https://bbs.gov.bd/pages/news/per-capita-income-3020-us-2025-26p-gross-domestic-product-gdp-61202094-million-bdt-2025-26p-gross-national-income-gni-64484238-million-bdt-2025-26p-gdp-growth-rate-414-2025-26p-6a2924c88cecc6bec6d75ce9"
+        },
+        {
+          "headline": "সকল",
+          "url": "https://bbs.gov.bd/pages/news/"
+        }
+      ]
+    },
+    "gdp_and_growth": [
+      {
+        "headline": "Growth Rate of QGDP in 3rd Quarter: 2.22% (2025-26p, Q3)",
+        "url": "https://bbs.gov.bd/pages/news/growth-rate-of-qgdp-in-3rd-quarter-222-2025-26p-q3-10buk4-6a5df23a90ef4947ffe72775"
+      },
+      {
+        "headline": "Growth Rate of QGDP in 2nd Quarter: 3.03% (2025-26p, Q2)",
+        "url": "https://bbs.gov.bd/pages/news/growth-rate-of-qgdp-in-2nd-quarter-303-2025-26p-q2-k2ib70-6a5df21f12674831011146f2"
+      },
+      {
+        "headline": "Per Capita Income : 3,020 US$ (2025-26p), GDP Growth Rate : 4.14% (2025-26p)",
+        "url": "https://bbs.gov.bd/pages/news/per-capita-income-3020-us-2025-26p-gross-domestic-product-gdp-61202094-million-bdt-2025-26p-gross-national-income-gni-64484238-million-bdt-2025-26p-gdp-growth-rate-414-2025-26p-6a2924c88cecc6bec6d75ce9"
+      }
+    ],
+    "inflation_and_cpi": [
+      {
+        "headline": "Inflation: 8.27% (October, 2026); Food (National): 6.40% (October, 2026); Non-food (National): 9.89% (October, 2026)",
+        "url": "https://bbs.gov.bd/pages/news/inflation-871-march-2026-food-national-824-march-2026-non-food-national-909-march-2026-z9yjkc-69d22feef7ec7f3c3f62fa07"
+      },
+      {
+        "headline": "Rural Inflation: 8.29% (October, 2026), Urban Inflation: 8.25% (October, 2026)",
+        "url": "https://bbs.gov.bd/pages/news/rural-inflation-872-march-2026-urban-inflation-868-march-2026-db6lis-69d230069d736d71f1a3b8d1"
+      }
+    ]
+  },
+  "disasters": {
+    "historical_cyclones": [
+      {
+        "cyclone_name": "1970 Bhola Cyclone (Great Bhola)",
+        "year": 1970,
+        "landfall_date": "1970-11-12",
+        "affected_coastal_districts": "Bhola, Noakhali, Chattogram, Barguna, Patuakhali",
+        "max_wind_speed_kmh": 222,
+        "storm_surge_height_meters": 10,
+        "estimated_fatalities": 300000,
+        "classification": "Category 4 Equivalent / Deadliest Tropical Cyclone in Recorded History"
+      },
+      {
+        "cyclone_name": "1991 Bangladesh Cyclone (Gorky / 02B)",
+        "year": 1991,
+        "landfall_date": "1991-04-29",
+        "affected_coastal_districts": "Chattogram, Cox's Bazar, Sandwip, Kutubdia",
+        "max_wind_speed_kmh": 250,
+        "storm_surge_height_meters": 6.1,
+        "estimated_fatalities": 138866,
+        "classification": "Super Cyclonic Storm (Category 5 Equivalent)"
+      },
+      {
+        "cyclone_name": "Cyclone Sidr",
+        "year": 2007,
+        "landfall_date": "2007-11-15",
+        "affected_coastal_districts": "Barguna, Patuakhali, Bagerhat, Pirojpur, Sundarbans",
+        "max_wind_speed_kmh": 220,
+        "storm_surge_height_meters": 5.5,
+        "estimated_fatalities": 3406,
+        "classification": "Very Severe Cyclonic Storm (Category 4 Equivalent)"
+      },
+      {
+        "cyclone_name": "Cyclone Aila",
+        "year": 2009,
+        "landfall_date": "2009-05-25",
+        "affected_coastal_districts": "Satkhira (Shyamnagar, Assasuni), Khulna (Koyra, Dacope)",
+        "max_wind_speed_kmh": 120,
+        "storm_surge_height_meters": 4,
+        "estimated_fatalities": 190,
+        "classification": "Severe Cyclonic Storm (Prolonged Saline Polder Inundation)"
+      },
+      {
+        "cyclone_name": "Cyclone Amphan",
+        "year": 2020,
+        "landfall_date": "2020-05-20",
+        "affected_coastal_districts": "Satkhira, Khulna, Bagerhat, Jashore, Patuakhali",
+        "max_wind_speed_kmh": 165,
+        "storm_surge_height_meters": 4.5,
+        "estimated_fatalities": 26,
+        "classification": "Super Cyclonic Storm / Widespread Embankment Breach"
+      },
+      {
+        "cyclone_name": "Cyclone Mocha",
+        "year": 2023,
+        "landfall_date": "2023-05-14",
+        "affected_coastal_districts": "Cox's Bazar, Saint Martin's Island, Teknaf",
+        "max_wind_speed_kmh": 195,
+        "storm_surge_height_meters": 3.8,
+        "estimated_fatalities": 0,
+        "classification": "Extremely Severe Cyclonic Storm (Zero direct fatalities in BD due to mass evacuation)"
+      },
+      {
+        "cyclone_name": "Cyclone Remal",
+        "year": 2024,
+        "landfall_date": "2024-05-26",
+        "affected_coastal_districts": "Patuakhali (Khepupara), Bagerhat, Khulna, Barguna, Barishal",
+        "max_wind_speed_kmh": 135,
+        "storm_surge_height_meters": 3.5,
+        "estimated_fatalities": 16,
+        "classification": "Severe Cyclonic Storm / Prolonged 36-hr Rainfall & Coastal Flooding"
+      }
+    ],
+    "major_rivers": [
+      {
+        "river_name": "Padma (Ganges Lower)",
+        "bengali_name": "পদ্মা",
+        "basin_system": "Ganges Basin",
+        "transboundary_status": "Transboundary (Origin: Himalayas/India)",
+        "length_within_bd_km": 120,
+        "entry_point": "Chapainawabganj (Shibganj)",
+        "confluence_or_outfall": "Confluence with Meghna at Chandpur",
+        "peak_discharge_m3_s": 76000
+      },
+      {
+        "river_name": "Jamuna (Brahmaputra Lower)",
+        "bengali_name": "যমুনা",
+        "basin_system": "Brahmaputra Basin",
+        "transboundary_status": "Transboundary (Origin: Tibet/India)",
+        "length_within_bd_km": 205,
+        "entry_point": "Kurigram (Majhiali)",
+        "confluence_or_outfall": "Confluence with Padma at Goalundo",
+        "peak_discharge_m3_s": 102000
+      },
+      {
+        "river_name": "Meghna (Upper & Lower)",
+        "bengali_name": "মেঘনা",
+        "basin_system": "Meghna Basin",
+        "transboundary_status": "Formed in BD by Surma & Kushiyara",
+        "length_within_bd_km": 330,
+        "entry_point": "Kishoreganj (Kuliarchar)",
+        "confluence_or_outfall": "Bay of Bengal (Meghna Estuary)",
+        "peak_discharge_m3_s": 160000
+      },
+      {
+        "river_name": "Teesta",
+        "bengali_name": "তিস্তা",
+        "basin_system": "Brahmaputra Basin",
+        "transboundary_status": "Transboundary (Origin: Sikkim, India)",
+        "length_within_bd_km": 115,
+        "entry_point": "Nilphamari (Dimla)",
+        "confluence_or_outfall": "Confluence with Jamuna at Chilmari",
+        "peak_discharge_m3_s": 9500
+      },
+      {
+        "river_name": "Surma",
+        "bengali_name": "সুরমা",
+        "basin_system": "Meghna Basin",
+        "transboundary_status": "Transboundary (Barak river distributary)",
+        "length_within_bd_km": 250,
+        "entry_point": "Sylhet (Zakiganj)",
+        "confluence_or_outfall": "Confluence with Kushiyara into Kalni/Meghna",
+        "peak_discharge_m3_s": 5200
+      },
+      {
+        "river_name": "Kushiyara",
+        "bengali_name": "কুশিয়ারা",
+        "basin_system": "Meghna Basin",
+        "transboundary_status": "Transboundary (Barak river distributary)",
+        "length_within_bd_km": 228,
+        "entry_point": "Sylhet (Zakiganj)",
+        "confluence_or_outfall": "Merges with Surma at Markuli",
+        "peak_discharge_m3_s": 5800
+      },
+      {
+        "river_name": "Karnaphuli",
+        "bengali_name": "কর্ণফুলী",
+        "basin_system": "South-Eastern Hill Basin",
+        "transboundary_status": "Transboundary (Origin: Mizoram, India)",
+        "length_within_bd_km": 161,
+        "entry_point": "Rangamati (Barkal)",
+        "confluence_or_outfall": "Bay of Bengal (Chattogram Port)",
+        "peak_discharge_m3_s": 6500
+      },
+      {
+        "river_name": "Dharla",
+        "bengali_name": "ধরলা",
+        "basin_system": "Brahmaputra Basin",
+        "transboundary_status": "Transboundary (Origin: Himalayas/India)",
+        "length_within_bd_km": 75,
+        "entry_point": "Lalmonirhat (Patgram)",
+        "confluence_or_outfall": "Jamuna / Brahmaputra near Kurigram",
+        "peak_discharge_m3_s": 4200
+      },
+      {
+        "river_name": "Feni",
+        "bengali_name": "ফেনী",
+        "basin_system": "South-Eastern Basin",
+        "transboundary_status": "Transboundary (Origin: Tripura, India)",
+        "length_within_bd_km": 116,
+        "entry_point": "Feni (Parshuram)",
+        "confluence_or_outfall": "Bay of Bengal (Feni Estuary / Muhuri Dam)",
+        "peak_discharge_m3_s": 2800
+      },
+      {
+        "river_name": "Muhuri",
+        "bengali_name": "মুহুরী",
+        "basin_system": "South-Eastern Basin",
+        "transboundary_status": "Transboundary (Origin: Tripura, India)",
+        "length_within_bd_km": 62,
+        "entry_point": "Feni (Parshuram)",
+        "confluence_or_outfall": "Feni River at Muhuri Regulator",
+        "peak_discharge_m3_s": 1900
+      }
+    ],
+    "cyclone_shelters_by_district": [
+      {
+        "district": "Chattogram",
+        "cyclone_shelters_count": 680,
+        "shelter_capacity_persons": 620000,
+        "killa_livestock_shelters": 42,
+        "high_risk_coastal_upazilas": "Sandwip, Anwara, Banshkhali, Mirsharai, Sitakunda"
+      },
+      {
+        "district": "Cox's Bazar",
+        "cyclone_shelters_count": 595,
+        "shelter_capacity_persons": 540000,
+        "killa_livestock_shelters": 38,
+        "high_risk_coastal_upazilas": "Moheshkhali, Kutubdia, Teknaf, Pekua, Cox's Bazar Sadar"
+      },
+      {
+        "district": "Bhola",
+        "cyclone_shelters_count": 625,
+        "shelter_capacity_persons": 490000,
+        "killa_livestock_shelters": 64,
+        "high_risk_coastal_upazilas": "Char Fasson, Manpura, Tazumuddin, Daulatkhan, Bhola Sadar"
+      },
+      {
+        "district": "Patuakhali",
+        "cyclone_shelters_count": 520,
+        "shelter_capacity_persons": 410000,
+        "killa_livestock_shelters": 55,
+        "high_risk_coastal_upazilas": "Kalapara, Rangabali, Galachipa, Dashmina"
+      },
+      {
+        "district": "Barguna",
+        "cyclone_shelters_count": 480,
+        "shelter_capacity_persons": 375000,
+        "killa_livestock_shelters": 46,
+        "high_risk_coastal_upazilas": "Patharghata, Amtali, Taltali, Barguna Sadar"
+      },
+      {
+        "district": "Bagerhat",
+        "cyclone_shelters_count": 440,
+        "shelter_capacity_persons": 320000,
+        "killa_livestock_shelters": 32,
+        "high_risk_coastal_upazilas": "Sarankhola, Mongla, Morrelganj, Rampal"
+      },
+      {
+        "district": "Khulna",
+        "cyclone_shelters_count": 395,
+        "shelter_capacity_persons": 310000,
+        "killa_livestock_shelters": 28,
+        "high_risk_coastal_upazilas": "Koyra, Dacope, Paikgachha"
+      },
+      {
+        "district": "Satkhira",
+        "cyclone_shelters_count": 360,
+        "shelter_capacity_persons": 280000,
+        "killa_livestock_shelters": 25,
+        "high_risk_coastal_upazilas": "Shyamnagar, Assasuni, Kaliganj"
+      },
+      {
+        "district": "Noakhali",
+        "cyclone_shelters_count": 410,
+        "shelter_capacity_persons": 335000,
+        "killa_livestock_shelters": 35,
+        "high_risk_coastal_upazilas": "Hatiya, Subarnachar, Companiganj"
+      }
+    ],
+    "water_level_stations": [
+      {
+        "station_name": "Bahadurabad (Jamuna)",
+        "station_id": "BWDB-SW46.9",
+        "river_name": "Jamuna",
+        "district": "Jamalpur",
+        "danger_level_m_pwd": 19.5,
+        "recorded_highest_level_m_pwd": 21.16,
+        "basin": "Brahmaputra Basin"
+      },
+      {
+        "station_name": "Hardinge Bridge (Ganges/Padma)",
+        "station_id": "BWDB-SW90",
+        "river_name": "Ganges",
+        "district": "Pabna / Kushtia",
+        "danger_level_m_pwd": 14.25,
+        "recorded_highest_level_m_pwd": 15.19,
+        "basin": "Ganges Basin"
+      },
+      {
+        "station_name": "Goalundo Transit (Padma)",
+        "station_id": "BWDB-SW91.5",
+        "river_name": "Padma",
+        "district": "Rajbari",
+        "danger_level_m_pwd": 8.65,
+        "recorded_highest_level_m_pwd": 10.21,
+        "basin": "Ganges/Padma Basin"
+      },
+      {
+        "station_name": "Bhairab Bazar (Meghna)",
+        "station_id": "BWDB-SW273",
+        "river_name": "Meghna",
+        "district": "Kishoreganj",
+        "danger_level_m_pwd": 5.8,
+        "recorded_highest_level_m_pwd": 7.78,
+        "basin": "Meghna Basin"
+      },
+      {
+        "station_name": "Sunamganj (Surma)",
+        "station_id": "BWDB-SW267",
+        "river_name": "Surma",
+        "district": "Sunamganj",
+        "danger_level_m_pwd": 8.25,
+        "recorded_highest_level_m_pwd": 9.33,
+        "basin": "Meghna Basin"
+      },
+      {
+        "station_name": "Dalia (Teesta)",
+        "station_id": "BWDB-SW290",
+        "river_name": "Teesta",
+        "district": "Nilphamari",
+        "danger_level_m_pwd": 52.4,
+        "recorded_highest_level_m_pwd": 53.15,
+        "basin": "Brahmaputra/Teesta Basin"
+      },
+      {
+        "station_name": "Sirajganj (Jamuna)",
+        "station_id": "BWDB-SW49",
+        "river_name": "Jamuna",
+        "district": "Sirajganj",
+        "danger_level_m_pwd": 12.9,
+        "recorded_highest_level_m_pwd": 15.12,
+        "basin": "Brahmaputra Basin"
+      },
+      {
+        "station_name": "Chandpur (Lower Meghna)",
+        "station_id": "BWDB-SW276",
+        "river_name": "Lower Meghna",
+        "district": "Chandpur",
+        "danger_level_m_pwd": 3.7,
+        "recorded_highest_level_m_pwd": 4.9,
+        "basin": "Meghna/Padma Confluence"
+      }
+    ]
+  },
+  "infrastructure": {
+    "national_highways": [
+      {
+        "highway_no": "N1",
+        "highway_name": "Dhaka - Chattogram - Teknaf Highway",
+        "start_point": "Dhaka (Jatrabari)",
+        "end_point": "Teknaf (Cox's Bazar)",
+        "length_km": 455.3,
+        "lanes": 4,
+        "key_districts_served": "Dhaka, Narayanganj, Munshiganj, Cumilla, Feni, Chattogram, Cox's Bazar",
+        "status": "Operational (4-lane Expressway/National Highway)"
+      },
+      {
+        "highway_no": "N2",
+        "highway_name": "Dhaka - Sylhet - Tamabil Highway",
+        "start_point": "Dhaka (Kanchpur)",
+        "end_point": "Jaflong / Tamabil (Sylhet Border)",
+        "length_km": 286.4,
+        "lanes": 4,
+        "key_districts_served": "Dhaka, Narayanganj, Narsingdi, Kishoreganj, Brahmanbaria, Habiganj, Moulvibazar, Sylhet",
+        "status": "Operational / Upgradation to 4-lane ongoing"
+      },
+      {
+        "highway_no": "N3",
+        "highway_name": "Dhaka - Mymensingh Highway",
+        "start_point": "Dhaka (Airport / Tongi)",
+        "end_point": "Mymensingh (Bridge Mor)",
+        "length_km": 112.5,
+        "lanes": 4,
+        "key_districts_served": "Dhaka, Gazipur, Mymensingh",
+        "status": "Operational (4-lane Highway)"
+      },
+      {
+        "highway_no": "N4",
+        "highway_name": "Joydebpur - Tangail - Jamalpur Highway",
+        "start_point": "Joydebpur (Gazipur)",
+        "end_point": "Jamalpur",
+        "length_km": 146.4,
+        "lanes": 4,
+        "key_districts_served": "Gazipur, Tangail, Jamalpur",
+        "status": "Operational (Joydebpur-Elenga 4-lane)"
+      },
+      {
+        "highway_no": "N5",
+        "highway_name": "Dhaka - Bangabandhu Bridge - Bogura - Rangpur - Banglabandha Highway",
+        "start_point": "Dhaka (Mirpur / Gabtoli)",
+        "end_point": "Banglabandha (Panchagarh Border)",
+        "length_km": 492.2,
+        "lanes": 4,
+        "key_districts_served": "Dhaka, Manikganj, Tangail, Sirajganj, Bogura, Gaibandha, Rangpur, Dinajpur, Nilphamari, Panchagarh",
+        "status": "Operational / SASEC 4-lane Corridor"
+      },
+      {
+        "highway_no": "N6",
+        "highway_name": "Kashinathpur - Rajshahi Highway",
+        "start_point": "Kashinathpur (Pabna)",
+        "end_point": "Rajshahi (Nawabganj Border)",
+        "length_km": 152.8,
+        "lanes": 2,
+        "key_districts_served": "Pabna, Natore, Rajshahi, Chapainawabganj",
+        "status": "Operational (2-lane / Regional Corridor)"
+      },
+      {
+        "highway_no": "N7",
+        "highway_name": "Daulatdia - Faridpur - Jashore - Khulna - Mongla Highway",
+        "start_point": "Daulatdia Ferry Ghat (Rajbari)",
+        "end_point": "Mongla Port (Bagerhat)",
+        "length_km": 252.3,
+        "lanes": 2,
+        "key_districts_served": "Rajbari, Faridpur, Magura, Jhenaidah, Jashore, Khulna, Bagerhat",
+        "status": "Operational / Upgradation ongoing"
+      },
+      {
+        "highway_no": "N8",
+        "highway_name": "Dhaka - Mawa - Bhanga - Barishal - Patuakhali - Kuakata Highway (Bangabandhu Expressway)",
+        "start_point": "Dhaka (Postogola / Jatrabari)",
+        "end_point": "Kuakata (Patuakhali)",
+        "length_km": 218.4,
+        "lanes": 6,
+        "key_districts_served": "Dhaka, Munshiganj, Madaripur, Shariatpur, Faridpur, Barishal, Jhalakathi, Patuakhali",
+        "status": "Operational (Dhaka-Mawa-Bhanga Access-controlled Expressway)"
+      }
+    ],
+    "major_bridges_tunnels": [
+      {
+        "infrastructure_name": "Padma Multipurpose Bridge",
+        "type": "Double-deck Steel Truss Bridge (Road & Rail)",
+        "crossing_feature": "Padma River",
+        "total_length_meters": 6150,
+        "width_meters": 22.5,
+        "lanes": 4,
+        "opened_year": 2022,
+        "connecting_districts": "Munshiganj (Mawa) to Shariatpur & Madaripur (Janjira)",
+        "governing_authority": "Bangladesh Bridge Authority (BBA)"
+      },
+      {
+        "infrastructure_name": "Bangabandhu Jamuna Multipurpose Bridge",
+        "type": "Pre-stressed Concrete Box Girder (Road & Rail)",
+        "crossing_feature": "Jamuna River",
+        "total_length_meters": 4800,
+        "width_meters": 18.5,
+        "lanes": 4,
+        "opened_year": 1998,
+        "connecting_districts": "Tangail (Bhuapur) to Sirajganj",
+        "governing_authority": "Bangladesh Bridge Authority (BBA)"
+      },
+      {
+        "infrastructure_name": "Bangabandhu Sheikh Mujibur Rahman Tunnel (Karnaphuli Tunnel)",
+        "type": "Shield Driven Underwater Expressway Tunnel",
+        "crossing_feature": "Karnaphuli River Bed",
+        "total_length_meters": 3320,
+        "width_meters": 10.8,
+        "lanes": 4,
+        "opened_year": 2023,
+        "connecting_districts": "Chattogram City (Patenga) to Anwara Upazila",
+        "governing_authority": "Bangladesh Bridge Authority (BBA)"
+      },
+      {
+        "infrastructure_name": "Mukterpur Bridge (Sixth Bangladesh-China Friendship Bridge)",
+        "type": "Pre-stressed Concrete Box Girder",
+        "crossing_feature": "Dhaleshwari River",
+        "total_length_meters": 1521,
+        "width_meters": 10,
+        "lanes": 2,
+        "opened_year": 2008,
+        "connecting_districts": "Dhaka to Munshiganj",
+        "governing_authority": "Bangladesh Bridge Authority (BBA)"
+      },
+      {
+        "infrastructure_name": "Payra Bridge (Lebukhali Bridge)",
+        "type": "Extradosed Cable-stayed Bridge",
+        "crossing_feature": "Payra River",
+        "total_length_meters": 1470,
+        "width_meters": 19.7,
+        "lanes": 4,
+        "opened_year": 2021,
+        "connecting_districts": "Barishal to Patuakhali",
+        "governing_authority": "Roads and Highways Department (RHD)"
+      },
+      {
+        "infrastructure_name": "Rupsha Bridge (Khan Jahan Ali Bridge)",
+        "type": "Pre-stressed Concrete Box Girder",
+        "crossing_feature": "Rupsha River",
+        "total_length_meters": 1360,
+        "width_meters": 16.5,
+        "lanes": 4,
+        "opened_year": 2005,
+        "connecting_districts": "Khulna to Bagerhat / Mongla",
+        "governing_authority": "Roads and Highways Department (RHD)"
+      },
+      {
+        "infrastructure_name": "Bhairab Railway Bridge (Zillur Rahman Bridge)",
+        "type": "Steel Truss Railway Bridge",
+        "crossing_feature": "Meghna River",
+        "total_length_meters": 1024,
+        "width_meters": 8,
+        "lanes": 2,
+        "opened_year": 2017,
+        "connecting_districts": "Kishoreganj (Bhairab) to Brahmanbaria (Ashuganj)",
+        "governing_authority": "Bangladesh Railway (BR)"
+      },
+      {
+        "infrastructure_name": "Lalon Shah Bridge",
+        "type": "Pre-stressed Concrete Box Girder",
+        "crossing_feature": "Padma River",
+        "total_length_meters": 1800,
+        "width_meters": 18.1,
+        "lanes": 4,
+        "opened_year": 2004,
+        "connecting_districts": "Pabna (Ishwardi) to Kushtia (Bheramara)",
+        "governing_authority": "Roads and Highways Department (RHD)"
+      }
+    ],
+    "ports_terminals": [
+      {
+        "port_name": "Chattogram Port (Chittagong Port)",
+        "port_type": "Seaport / Maritime Hub",
+        "location": "Chattogram (Karnaphuli Estuary)",
+        "berths_count": 19,
+        "annual_container_teus": 3140000,
+        "cargo_handling_mt": 118000000,
+        "governing_authority": "Chittagong Port Authority (CPA)",
+        "status": "Handles 90%+ of Bangladesh maritime container trade"
+      },
+      {
+        "port_name": "Mongla Port",
+        "port_type": "Seaport / Riverine Port",
+        "location": "Bagerhat / Khulna (Pashur River)",
+        "berths_count": 9,
+        "annual_container_teus": 150000,
+        "cargo_handling_mt": 13500000,
+        "governing_authority": "Mongla Port Authority (MPA)",
+        "status": "Second maritime port; key car import hub"
+      },
+      {
+        "port_name": "Payra Deep Seaport",
+        "port_type": "Deep Seaport",
+        "location": "Patuakhali (Rabnabad Channel)",
+        "berths_count": 4,
+        "annual_container_teus": 50000,
+        "cargo_handling_mt": 8200000,
+        "governing_authority": "Payra Port Authority (PPA)",
+        "status": "Operational first phase; coal import hub for Payra Power Plant"
+      },
+      {
+        "port_name": "Matarbari Deep Sea Port",
+        "port_type": "Deep Seaport (18.5m Draft)",
+        "location": "Cox's Bazar (Moheshkhali)",
+        "berths_count": 4,
+        "annual_container_teus": 800000,
+        "cargo_handling_mt": 12000000,
+        "governing_authority": "Chittagong Port Authority & JICA",
+        "status": "Under advanced commissioning; high-draft mother vessel port"
+      },
+      {
+        "port_name": "Dhaka River Port (Sadarghat Terminal)",
+        "port_type": "Inland River Port",
+        "location": "Dhaka (Buriganga River)",
+        "berths_count": 32,
+        "annual_container_teus": 0,
+        "cargo_handling_mt": 6500000,
+        "governing_authority": "BIWTA",
+        "status": "Largest passenger inland river terminal in South Asia"
+      },
+      {
+        "port_name": "Narayanganj River Port",
+        "port_type": "Inland River & Container Port",
+        "location": "Narayanganj (Shitalakshya River)",
+        "berths_count": 14,
+        "annual_container_teus": 85000,
+        "cargo_handling_mt": 9200000,
+        "governing_authority": "BIWTA / Pangaon ICT",
+        "status": "Premier industrial inland river port and container hub"
+      },
+      {
+        "port_name": "Barishal River Port",
+        "port_type": "Inland River Port",
+        "location": "Barishal (Kirtankhola River)",
+        "berths_count": 10,
+        "annual_container_teus": 0,
+        "cargo_handling_mt": 2400000,
+        "governing_authority": "BIWTA",
+        "status": "Hub for Southern coastal passenger launches and freight"
+      },
+      {
+        "port_name": "Chandpur River Port",
+        "port_type": "Inland River Port",
+        "location": "Chandpur (Meghna-Dakatia confluence)",
+        "berths_count": 8,
+        "annual_container_teus": 0,
+        "cargo_handling_mt": 1800000,
+        "governing_authority": "BIWTA",
+        "status": "Crucial river junction for Padma-Meghna shipping"
+      },
+      {
+        "port_name": "Benapole Land Port",
+        "port_type": "Land Port (ICD)",
+        "location": "Jashore (Border with Petrapole, India)",
+        "berths_count": 0,
+        "annual_container_teus": 0,
+        "cargo_handling_mt": 2200000,
+        "governing_authority": "Bangladesh Land Port Authority (BLPA)",
+        "status": "Largest land customs port; handles 80%+ land trade with India"
+      },
+      {
+        "port_name": "Burimari Land Port",
+        "port_type": "Land Port",
+        "location": "Lalmonirhat (Border with Changrabandha, India)",
+        "berths_count": 0,
+        "annual_container_teus": 0,
+        "cargo_handling_mt": 1100000,
+        "governing_authority": "Bangladesh Land Port Authority (BLPA)",
+        "status": "Key land port for stone and Bhutan/India transit trade"
+      }
+    ],
+    "railway_network_zones": [
+      {
+        "zone": "East Zone",
+        "headquarters": "CRB, Chattogram",
+        "route_km": 1385.5,
+        "track_km": 1945.2,
+        "gauge_types": "Meter Gauge (MG) & Dual Gauge (DG)",
+        "divisions": "Dhaka, Chattogram",
+        "stations_count": 248,
+        "key_corridors": "Dhaka-Chattogram, Dhaka-Sylhet, Akhaura-Agartala, Dohazari-Cox's Bazar"
+      },
+      {
+        "zone": "West Zone",
+        "headquarters": "Rajshahi",
+        "route_km": 1708.2,
+        "track_km": 2320.6,
+        "gauge_types": "Broad Gauge (BG) & Dual Gauge (DG)",
+        "divisions": "Paksey, Lalmonirhat",
+        "stations_count": 234,
+        "key_corridors": "Dhaka-Rajshahi, Dhaka-Khulna, Ishwardi-Parbatipur, Padma Bridge Rail Link (Dhaka-Bhanga-Jashore)"
+      }
+    ]
+  },
+  "employment": {
+    "labor_force_key_indicators": [
+      {
+        "indicator": "Working Age Population (15+)",
+        "unit": "Million",
+        "total": 120.9,
+        "male": 59.2,
+        "female": 61.7,
+        "urban": 38.6,
+        "rural": 82.3,
+        "source_year": "2022-2023"
+      },
+      {
+        "indicator": "Total Labor Force",
+        "unit": "Million",
+        "total": 73.41,
+        "male": 47.48,
+        "female": 25.93,
+        "urban": 21.05,
+        "rural": 52.36,
+        "source_year": "2022-2023"
+      },
+      {
+        "indicator": "Employed Population",
+        "unit": "Million",
+        "total": 70.78,
+        "male": 45.89,
+        "female": 24.89,
+        "urban": 20.15,
+        "rural": 50.63,
+        "source_year": "2022-2023"
+      },
+      {
+        "indicator": "Unemployed Population",
+        "unit": "Million",
+        "total": 2.63,
+        "male": 1.59,
+        "female": 1.04,
+        "urban": 0.9,
+        "rural": 1.73,
+        "source_year": "2022-2023"
+      },
+      {
+        "indicator": "Labor Force Participation Rate (LFPR)",
+        "unit": "Percent",
+        "total": 60.7,
+        "male": 80.2,
+        "female": 42,
+        "urban": 54.5,
+        "rural": 63.6,
+        "source_year": "2022-2023"
+      },
+      {
+        "indicator": "Unemployment Rate",
+        "unit": "Percent",
+        "total": 3.58,
+        "male": 3.35,
+        "female": 4.01,
+        "urban": 4.28,
+        "rural": 3.3,
+        "source_year": "2022-2023"
+      },
+      {
+        "indicator": "Youth Unemployment Rate (15-24)",
+        "unit": "Percent",
+        "total": 8,
+        "male": 7.1,
+        "female": 9.8,
+        "urban": 9.5,
+        "rural": 7.4,
+        "source_year": "2022-2023"
+      },
+      {
+        "indicator": "Informal Employment Share",
+        "unit": "Percent",
+        "total": 84.9,
+        "male": 83.2,
+        "female": 88,
+        "urban": 75.8,
+        "rural": 88.5,
+        "source_year": "2022-2023"
+      },
+      {
+        "indicator": "Youth NEET Rate (Not in Employment, Education or Training)",
+        "unit": "Percent",
+        "total": 27.8,
+        "male": 11.2,
+        "female": 43.6,
+        "urban": 25.1,
+        "rural": 28.9,
+        "source_year": "2022-2023"
+      }
+    ],
+    "minimum_wages_by_industry": [
+      {
+        "industry_sector": "Ready Made Garments (RMG)",
+        "grade_or_role": "Grade 5 (Entry Level Helper)",
+        "basic_salary_bdt": 6700,
+        "house_rent_bdt": 3350,
+        "medical_allowance_bdt": 750,
+        "conveyance_bdt": 450,
+        "food_allowance_bdt": 1250,
+        "total_minimum_wage_bdt": 12500,
+        "effective_year": "2023-12-01",
+        "gazette_reference": "S.R.O. No. 343-Law/2023"
+      },
+      {
+        "industry_sector": "Ready Made Garments (RMG)",
+        "grade_or_role": "Grade 4 (Junior Operator)",
+        "basic_salary_bdt": 7050,
+        "house_rent_bdt": 3525,
+        "medical_allowance_bdt": 750,
+        "conveyance_bdt": 450,
+        "food_allowance_bdt": 1250,
+        "total_minimum_wage_bdt": 13025,
+        "effective_year": "2023-12-01",
+        "gazette_reference": "S.R.O. No. 343-Law/2023"
+      },
+      {
+        "industry_sector": "Ready Made Garments (RMG)",
+        "grade_or_role": "Grade 3 (Operator)",
+        "basic_salary_bdt": 7400,
+        "house_rent_bdt": 3700,
+        "medical_allowance_bdt": 750,
+        "conveyance_bdt": 450,
+        "food_allowance_bdt": 1250,
+        "total_minimum_wage_bdt": 13550,
+        "effective_year": "2023-12-01",
+        "gazette_reference": "S.R.O. No. 343-Law/2023"
+      },
+      {
+        "industry_sector": "Ready Made Garments (RMG)",
+        "grade_or_role": "Grade 2 (Senior Operator)",
+        "basic_salary_bdt": 7800,
+        "house_rent_bdt": 3900,
+        "medical_allowance_bdt": 750,
+        "conveyance_bdt": 450,
+        "food_allowance_bdt": 1250,
+        "total_minimum_wage_bdt": 14150,
+        "effective_year": "2023-12-01",
+        "gazette_reference": "S.R.O. No. 343-Law/2023"
+      },
+      {
+        "industry_sector": "Ready Made Garments (RMG)",
+        "grade_or_role": "Grade 1 (Pattern Master / Supervisor)",
+        "basic_salary_bdt": 8200,
+        "house_rent_bdt": 4100,
+        "medical_allowance_bdt": 750,
+        "conveyance_bdt": 450,
+        "food_allowance_bdt": 1250,
+        "total_minimum_wage_bdt": 14750,
+        "effective_year": "2023-12-01",
+        "gazette_reference": "S.R.O. No. 343-Law/2023"
+      },
+      {
+        "industry_sector": "Tannery Industry",
+        "grade_or_role": "Unskilled Worker",
+        "basic_salary_bdt": 7500,
+        "house_rent_bdt": 3750,
+        "medical_allowance_bdt": 800,
+        "conveyance_bdt": 450,
+        "food_allowance_bdt": 1000,
+        "total_minimum_wage_bdt": 13500,
+        "effective_year": "2020-02-01",
+        "gazette_reference": "MWB Gazette Tannery 2020"
+      },
+      {
+        "industry_sector": "Ship Breaking & Recycling",
+        "grade_or_role": "Unskilled Worker",
+        "basic_salary_bdt": 8500,
+        "house_rent_bdt": 4250,
+        "medical_allowance_bdt": 1000,
+        "conveyance_bdt": 500,
+        "food_allowance_bdt": 1750,
+        "total_minimum_wage_bdt": 16000,
+        "effective_year": "2021-08-01",
+        "gazette_reference": "MWB Gazette Ship Breaking 2021"
+      },
+      {
+        "industry_sector": "Pharmaceuticals",
+        "grade_or_role": "Grade 6 (Helper / Peon)",
+        "basic_salary_bdt": 5000,
+        "house_rent_bdt": 2500,
+        "medical_allowance_bdt": 600,
+        "conveyance_bdt": 400,
+        "food_allowance_bdt": 600,
+        "total_minimum_wage_bdt": 9100,
+        "effective_year": "2019-11-01",
+        "gazette_reference": "MWB Gazette Pharma 2019"
+      },
+      {
+        "industry_sector": "Tea Gardens",
+        "grade_or_role": "Category A Plantation Worker",
+        "basic_salary_bdt": 5100,
+        "house_rent_bdt": 0,
+        "medical_allowance_bdt": 0,
+        "conveyance_bdt": 0,
+        "food_allowance_bdt": 0,
+        "total_minimum_wage_bdt": 5100,
+        "effective_year": "2022-09-01",
+        "gazette_reference": "Prime Minister Directive / MWB 2022 (BDT 170/day + subsidized rations)"
+      },
+      {
+        "industry_sector": "Re-rolling Mills & Steel",
+        "grade_or_role": "Grade 5 (Unskilled)",
+        "basic_salary_bdt": 5500,
+        "house_rent_bdt": 2750,
+        "medical_allowance_bdt": 700,
+        "conveyance_bdt": 400,
+        "food_allowance_bdt": 800,
+        "total_minimum_wage_bdt": 10150,
+        "effective_year": "2020-01-01",
+        "gazette_reference": "MWB Gazette Re-rolling 2020"
+      },
+      {
+        "industry_sector": "Security Guard Services",
+        "grade_or_role": "Security Guard (District Level)",
+        "basic_salary_bdt": 4800,
+        "house_rent_bdt": 2400,
+        "medical_allowance_bdt": 500,
+        "conveyance_bdt": 300,
+        "food_allowance_bdt": 600,
+        "total_minimum_wage_bdt": 8600,
+        "effective_year": "2019-07-01",
+        "gazette_reference": "MWB Gazette Security 2019"
+      }
+    ],
+    "overseas_employment_by_country": [
+      {
+        "country": "Saudi Arabia",
+        "year_2021": 457227,
+        "year_2022": 612418,
+        "year_2023": 497674,
+        "total_triennium": 1567319,
+        "share_pct": 50.8,
+        "primary_sectors": "Construction, Maintenance, Domestic, Hospitality"
+      },
+      {
+        "country": "Oman",
+        "year_2021": 53236,
+        "year_2022": 179612,
+        "year_2023": 127883,
+        "total_triennium": 360731,
+        "share_pct": 11.7,
+        "primary_sectors": "Construction, Agriculture, Driving, Trade"
+      },
+      {
+        "country": "Malaysia",
+        "year_2021": 28,
+        "year_2022": 50090,
+        "year_2023": 351683,
+        "total_triennium": 401801,
+        "share_pct": 13,
+        "primary_sectors": "Manufacturing, Plantation, Construction, Services"
+      },
+      {
+        "country": "United Arab Emirates",
+        "year_2021": 29202,
+        "year_2022": 101727,
+        "year_2023": 98422,
+        "total_triennium": 229351,
+        "share_pct": 7.4,
+        "primary_sectors": "Construction, Retail, Security, Facility Management"
+      },
+      {
+        "country": "Qatar",
+        "year_2021": 11158,
+        "year_2022": 24447,
+        "year_2023": 51240,
+        "total_triennium": 86845,
+        "share_pct": 2.8,
+        "primary_sectors": "Construction, Transportation, Services"
+      },
+      {
+        "country": "Kuwait",
+        "year_2021": 1848,
+        "year_2022": 23548,
+        "year_2023": 33140,
+        "total_triennium": 58536,
+        "share_pct": 1.9,
+        "primary_sectors": "Cleaning, Healthcare Support, Domestic, Maintenance"
+      },
+      {
+        "country": "Singapore",
+        "year_2021": 27875,
+        "year_2022": 64383,
+        "year_2023": 53120,
+        "total_triennium": 145378,
+        "share_pct": 4.7,
+        "primary_sectors": "Marine Shipyard, Construction, Process Engineering"
+      },
+      {
+        "country": "Jordan",
+        "year_2021": 13540,
+        "year_2022": 17890,
+        "year_2023": 15640,
+        "total_triennium": 47070,
+        "share_pct": 1.5,
+        "primary_sectors": "Garment Manufacturing (Female Workers)"
+      },
+      {
+        "country": "Italy",
+        "year_2021": 2450,
+        "year_2022": 11840,
+        "year_2023": 16950,
+        "total_triennium": 31240,
+        "share_pct": 1,
+        "primary_sectors": "Seasonal Agriculture, Restaurant, Tourism, Construction"
+      },
+      {
+        "country": "Other Countries",
+        "year_2021": 18880,
+        "year_2022": 39316,
+        "year_2023": 59468,
+        "total_triennium": 117664,
+        "share_pct": 3.8,
+        "primary_sectors": "Various Global Destinatons"
+      }
+    ],
+    "overseas_employment_by_skill": [
+      {
+        "year": 2018,
+        "professional": 3184,
+        "skilled": 318835,
+        "semi_skilled": 114227,
+        "less_skilled": 297893,
+        "total_workers": 734139
+      },
+      {
+        "year": 2019,
+        "professional": 2683,
+        "skilled": 303668,
+        "semi_skilled": 115206,
+        "less_skilled": 278589,
+        "total_workers": 700146
+      },
+      {
+        "year": 2020,
+        "professional": 962,
+        "skilled": 99763,
+        "semi_skilled": 32804,
+        "less_skilled": 84080,
+        "total_workers": 217609
+      },
+      {
+        "year": 2021,
+        "professional": 2194,
+        "skilled": 133486,
+        "semi_skilled": 103233,
+        "less_skilled": 376534,
+        "total_workers": 615447
+      },
+      {
+        "year": 2022,
+        "professional": 3640,
+        "skilled": 252902,
+        "semi_skilled": 160412,
+        "less_skilled": 718335,
+        "total_workers": 1135289
+      },
+      {
+        "year": 2023,
+        "professional": 4820,
+        "skilled": 348120,
+        "semi_skilled": 182400,
+        "less_skilled": 774880,
+        "total_workers": 1310220
+      }
+    ],
+    "sector_wise_employment": [
+      {
+        "year": 2010,
+        "agriculture_pct": 47.5,
+        "industry_pct": 17.6,
+        "services_pct": 34.9,
+        "total_employed_million": 54.1
+      },
+      {
+        "year": 2013,
+        "agriculture_pct": 45.1,
+        "industry_pct": 20.8,
+        "services_pct": 34.1,
+        "total_employed_million": 58.1
+      },
+      {
+        "year": 2015,
+        "agriculture_pct": 42.7,
+        "industry_pct": 20.5,
+        "services_pct": 36.8,
+        "total_employed_million": 59.5
+      },
+      {
+        "year": 2017,
+        "agriculture_pct": 40.6,
+        "industry_pct": 20.4,
+        "services_pct": 39,
+        "total_employed_million": 60.8
+      },
+      {
+        "year": 2022,
+        "agriculture_pct": 45.33,
+        "industry_pct": 17.02,
+        "services_pct": 37.65,
+        "total_employed_million": 70.78
+      },
+      {
+        "year": 2023,
+        "agriculture_pct": 44.2,
+        "industry_pct": 18.1,
+        "services_pct": 37.7,
+        "total_employed_million": 71.3
+      }
+    ],
+    "bsco_occupations": [
+      {
+        "bsco_code": 1,
+        "major_group_title": "Managers",
+        "skill_level": "Level 3-4",
+        "employed_count_thousands": 1950,
+        "share_pct": 2.75,
+        "example_roles": "Chief Executives, General Managers, Production Directors"
+      },
+      {
+        "bsco_code": 2,
+        "major_group_title": "Professionals",
+        "skill_level": "Level 4",
+        "employed_count_thousands": 4120,
+        "share_pct": 5.82,
+        "example_roles": "Software Developers, Doctors, Civil Engineers, University Lecturers"
+      },
+      {
+        "bsco_code": 3,
+        "major_group_title": "Technicians and Associate Professionals",
+        "skill_level": "Level 3",
+        "employed_count_thousands": 2840,
+        "share_pct": 4.01,
+        "example_roles": "Medical Technicians, Electrical Draftsmen, Quality Inspectors"
+      },
+      {
+        "bsco_code": 4,
+        "major_group_title": "Clerical Support Workers",
+        "skill_level": "Level 2",
+        "employed_count_thousands": 2180,
+        "share_pct": 3.08,
+        "example_roles": "Bank Clerks, Data Entry Operators, Secretarial Staff"
+      },
+      {
+        "bsco_code": 5,
+        "major_group_title": "Service and Sales Workers",
+        "skill_level": "Level 2",
+        "employed_count_thousands": 11950,
+        "share_pct": 16.88,
+        "example_roles": "Shop Assistants, Cooks, Security Guards, Transport Conductors"
+      },
+      {
+        "bsco_code": 6,
+        "major_group_title": "Skilled Agricultural, Forestry and Fishery Workers",
+        "skill_level": "Level 2",
+        "employed_count_thousands": 29850,
+        "share_pct": 42.17,
+        "example_roles": "Crop Farmers, Fisherfolk, Dairy Farmers, Poultry Rearers"
+      },
+      {
+        "bsco_code": 7,
+        "major_group_title": "Craft and Related Trades Workers",
+        "skill_level": "Level 2",
+        "employed_count_thousands": 9640,
+        "share_pct": 13.62,
+        "example_roles": "Garment Tailors, Weavers, Carpenters, Masons, Plumbers"
+      },
+      {
+        "bsco_code": 8,
+        "major_group_title": "Plant and Machine Operators and Assemblers",
+        "skill_level": "Level 2",
+        "employed_count_thousands": 4820,
+        "share_pct": 6.81,
+        "example_roles": "Bus/Truck Drivers, Sewing Machine Operators, Textile Loom Operators"
+      },
+      {
+        "bsco_code": 9,
+        "major_group_title": "Elementary Occupations",
+        "skill_level": "Level 1",
+        "employed_count_thousands": 3280,
+        "share_pct": 4.63,
+        "example_roles": "Rickshaw Pullers, Construction Labourers, Refuse Collectors, Messengers"
+      },
+      {
+        "bsco_code": 0,
+        "major_group_title": "Armed Forces Occupations",
+        "skill_level": "Special",
+        "employed_count_thousands": 160,
+        "share_pct": 0.23,
+        "example_roles": "Military and Paramilitary Personnel"
+      }
+    ]
+  },
+  "fisheries": {
+    "fisheries_production_by_division": [
+      {
+        "division": "Dhaka",
+        "inland_capture_mt": 182450,
+        "inland_culture_mt": 645120,
+        "marine_mt": 0,
+        "total_production_mt": 827570,
+        "share_pct": 17.2,
+        "top_producing_districts": "Kishoreganj, Mymensingh, Netrokona, Gazipur"
+      },
+      {
+        "division": "Chattogram",
+        "inland_capture_mt": 215400,
+        "inland_culture_mt": 582100,
+        "marine_mt": 498600,
+        "total_production_mt": 1296100,
+        "share_pct": 26.9,
+        "top_producing_districts": "Cox's Bazar, Chattogram, Chandpur, Cumilla"
+      },
+      {
+        "division": "Rajshahi",
+        "inland_capture_mt": 124300,
+        "inland_culture_mt": 478200,
+        "marine_mt": 0,
+        "total_production_mt": 602500,
+        "share_pct": 12.5,
+        "top_producing_districts": "Naogaon, Natore, Bogura, Rajshahi"
+      },
+      {
+        "division": "Khulna",
+        "inland_capture_mt": 141200,
+        "inland_culture_mt": 435600,
+        "marine_mt": 185400,
+        "total_production_mt": 762200,
+        "share_pct": 15.8,
+        "top_producing_districts": "Satkhira, Khulna, Bagerhat, Jashore"
+      },
+      {
+        "division": "Barishal",
+        "inland_capture_mt": 285400,
+        "inland_culture_mt": 174500,
+        "marine_mt": 82500,
+        "total_production_mt": 542400,
+        "share_pct": 11.3,
+        "top_producing_districts": "Bhola, Patuakhali, Barishal, Barguna"
+      },
+      {
+        "division": "Sylhet",
+        "inland_capture_mt": 194800,
+        "inland_culture_mt": 142300,
+        "marine_mt": 0,
+        "total_production_mt": 337100,
+        "share_pct": 7,
+        "top_producing_districts": "Sunamganj, Habiganj, Moulvibazar, Sylhet"
+      },
+      {
+        "division": "Rangpur",
+        "inland_capture_mt": 74500,
+        "inland_culture_mt": 218400,
+        "marine_mt": 0,
+        "total_production_mt": 292900,
+        "share_pct": 6.1,
+        "top_producing_districts": "Dinajpur, Rangpur, Gaibandha"
+      },
+      {
+        "division": "Mymensingh",
+        "inland_capture_mt": 85600,
+        "inland_culture_mt": 498300,
+        "marine_mt": 0,
+        "total_production_mt": 583900,
+        "share_pct": 12.1,
+        "top_producing_districts": "Mymensingh, Netrokona, Jamalpur"
+      }
+    ],
+    "fish_species": [
+      {
+        "id": "FS-001",
+        "bengali_name": "ইলিশ",
+        "english_name": "Hilsa / Ilish",
+        "scientific_name": "Tenualosa ilisha",
+        "habitat": "Marine & Estuarine (Anadromous)",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "National Fish / Highest Value",
+        "type": "Capture"
+      },
+      {
+        "id": "FS-002",
+        "bengali_name": "রুই",
+        "english_name": "Rohu",
+        "scientific_name": "Labeo rohita",
+        "habitat": "Freshwater (Rivers, Ponds, Beels)",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Major Carp / High Aquaculture",
+        "type": "Culture"
+      },
+      {
+        "id": "FS-003",
+        "bengali_name": "কাতলা",
+        "english_name": "Catla",
+        "scientific_name": "Gibelion catla",
+        "habitat": "Freshwater (Rivers, Ponds, Lakes)",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Major Carp / High Aquaculture",
+        "type": "Culture"
+      },
+      {
+        "id": "FS-004",
+        "bengali_name": "মৃগেল",
+        "english_name": "Mrigal",
+        "scientific_name": "Cirrhinus mrigala",
+        "habitat": "Freshwater (Ponds, Rivers)",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Major Carp / High Aquaculture",
+        "type": "Culture"
+      },
+      {
+        "id": "FS-005",
+        "bengali_name": "কালবাউশ",
+        "english_name": "Orange-fin Labeo / Kalbaush",
+        "scientific_name": "Labeo calbasu",
+        "habitat": "Freshwater (Rivers, Tanks)",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Indigenous Major Carp",
+        "type": "Culture/Capture"
+      },
+      {
+        "id": "FS-006",
+        "bengali_name": "পাঙ্গাশ (দেশি)",
+        "english_name": "Pangas Catfish (Indigenous)",
+        "scientific_name": "Pangasius pangasius",
+        "habitat": "Large Rivers & Estuaries",
+        "iucn_status": "Critically Endangered",
+        "commercial_importance": "High Value / Rare Indigenous",
+        "type": "Capture"
+      },
+      {
+        "id": "FS-007",
+        "bengali_name": "পাঙ্গাশ (থাই)",
+        "english_name": "Striped Catfish (Thai Pangas)",
+        "scientific_name": "Pangasianodon hypophthalmus",
+        "habitat": "Aquaculture Ponds",
+        "iucn_status": "Introduced",
+        "commercial_importance": "Mass Market Commercial",
+        "type": "Culture"
+      },
+      {
+        "id": "FS-008",
+        "bengali_name": "তেলাপিয়া",
+        "english_name": "Nile Tilapia / GIFT",
+        "scientific_name": "Oreochromis niloticus",
+        "habitat": "Ponds, Canals, Brackish",
+        "iucn_status": "Introduced",
+        "commercial_importance": "Mass Commercial Aquaculture",
+        "type": "Culture"
+      },
+      {
+        "id": "FS-009",
+        "bengali_name": "গলদা চিংড়ি",
+        "english_name": "Giant Freshwater Prawn (Golda)",
+        "scientific_name": "Macrobrachium rosenbergii",
+        "habitat": "Freshwater & Estuaries",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Major Export Earner",
+        "type": "Culture/Capture"
+      },
+      {
+        "id": "FS-010",
+        "bengali_name": "বাগদা চিংড়ি",
+        "english_name": "Giant Tiger Shrimp (Bagda)",
+        "scientific_name": "Penaeus monodon",
+        "habitat": "Marine & Coastal Brackish Polders",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Highest Value Seafood Export",
+        "type": "Culture/Capture"
+      },
+      {
+        "id": "FS-011",
+        "bengali_name": "হরিণা চিংড়ি",
+        "english_name": "Brown Shrimp (Horina)",
+        "scientific_name": "Metapenaeus monoceros",
+        "habitat": "Coastal & Marine",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Commercial Shrimp",
+        "type": "Capture"
+      },
+      {
+        "id": "FS-012",
+        "bengali_name": "চাক্কা / চামেলি চিংড়ি",
+        "english_name": "Indian White Shrimp",
+        "scientific_name": "Penaeus indicus",
+        "habitat": "Marine & Coastal",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Export Quality",
+        "type": "Capture/Culture"
+      },
+      {
+        "id": "FS-013",
+        "bengali_name": "মাগুর",
+        "english_name": "Walking Catfish (Magur)",
+        "scientific_name": "Clarias magur",
+        "habitat": "Swamps, Ponds, Ditches",
+        "iucn_status": "Endangered",
+        "commercial_importance": "High Medicinal & Nutritive Value",
+        "type": "Culture/Capture"
+      },
+      {
+        "id": "FS-014",
+        "bengali_name": "শিং",
+        "english_name": "Stinging Catfish (Shing)",
+        "scientific_name": "Heteropneustes fossilis",
+        "habitat": "Wetlands, Beels, Ponds",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "High Nutritive Value",
+        "type": "Culture/Capture"
+      },
+      {
+        "id": "FS-015",
+        "bengali_name": "কৈ",
+        "english_name": "Climbing Perch (Koi)",
+        "scientific_name": "Anabas testudineus",
+        "habitat": "Canals, Beels, Ponds",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "High Value Cultured & Wild",
+        "type": "Culture/Capture"
+      },
+      {
+        "id": "FS-016",
+        "bengali_name": "শোল",
+        "english_name": "Striped Snakehead (Shol)",
+        "scientific_name": "Channa striata",
+        "habitat": "Wetlands, Beels, Rivers",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "High Consumer Demand",
+        "type": "Capture"
+      },
+      {
+        "id": "FS-017",
+        "bengali_name": "গজার",
+        "english_name": "Great Snakehead (Gajar)",
+        "scientific_name": "Channa marulius",
+        "habitat": "Deep Rivers & Haors",
+        "iucn_status": "Endangered",
+        "commercial_importance": "High Value Indigenous",
+        "type": "Capture"
+      },
+      {
+        "id": "FS-018",
+        "bengali_name": "টাকি",
+        "english_name": "Spotted Snakehead (Taki)",
+        "scientific_name": "Channa punctata",
+        "habitat": "Ponds, Ditches, Paddy Fields",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Everyday Household Staple",
+        "type": "Capture"
+      },
+      {
+        "id": "FS-019",
+        "bengali_name": "বোয়াল",
+        "english_name": "Wallago Catfish (Boal)",
+        "scientific_name": "Wallago attu",
+        "habitat": "Rivers, Haors, Reservoirs",
+        "iucn_status": "Vulnerable",
+        "commercial_importance": "Predatory Major Fish",
+        "type": "Capture"
+      },
+      {
+        "id": "FS-020",
+        "bengali_name": "আইড়",
+        "english_name": "Long-whiskered Catfish (Air)",
+        "scientific_name": "Sperata aor",
+        "habitat": "Large River Basins (Padma, Jamuna)",
+        "iucn_status": "Vulnerable",
+        "commercial_importance": "Premium Wild Catfish",
+        "type": "Capture"
+      },
+      {
+        "id": "FS-021",
+        "bengali_name": "চিতল",
+        "english_name": "Clown Knifefish (Chital)",
+        "scientific_name": "Chitala chitala",
+        "habitat": "Rivers, Haors, Beels",
+        "iucn_status": "Endangered",
+        "commercial_importance": "Gourmet Delicacy",
+        "type": "Capture/Culture"
+      },
+      {
+        "id": "FS-022",
+        "bengali_name": "ফলি",
+        "english_name": "Bronze Featherback (Foli)",
+        "scientific_name": "Notopterus notopterus",
+        "habitat": "Rivers, Canals, Ponds",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Common Household Fish",
+        "type": "Capture"
+      },
+      {
+        "id": "FS-023",
+        "bengali_name": "পাবদা",
+        "english_name": "Pabdah Catfish",
+        "scientific_name": "Ompok pabda",
+        "habitat": "Rivers, Inundated Floodplains",
+        "iucn_status": "Endangered",
+        "commercial_importance": "Premium Cultured Delicacy",
+        "type": "Culture/Capture"
+      },
+      {
+        "id": "FS-024",
+        "bengali_name": "গুলশা",
+        "english_name": "Gulsha Tengra",
+        "scientific_name": "Mystus cavasius",
+        "habitat": "Freshwater Wetlands & Rivers",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Popular High-Value Small Fish",
+        "type": "Culture/Capture"
+      },
+      {
+        "id": "FS-025",
+        "bengali_name": "টেংরা",
+        "english_name": "Batasio / Gangetic Tengra",
+        "scientific_name": "Batasio tengana",
+        "habitat": "Rivers and Flowing Waters",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Widely Consumed SIS",
+        "type": "Capture"
+      },
+      {
+        "id": "FS-026",
+        "bengali_name": "বাতাসী",
+        "english_name": "Indian River Shade (Batasi)",
+        "scientific_name": "Pseudeutropius atherinoides",
+        "habitat": "Rivers & Tidal Waters",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Premium Sweetwater SIS",
+        "type": "Capture"
+      },
+      {
+        "id": "FS-027",
+        "bengali_name": "কাজলী",
+        "english_name": "Jamuna Eutropiichthys (Kajoli)",
+        "scientific_name": "Ailia coila",
+        "habitat": "Clear River Channels",
+        "iucn_status": "Vulnerable",
+        "commercial_importance": "High-Demand Delicacy",
+        "type": "Capture"
+      },
+      {
+        "id": "FS-028",
+        "bengali_name": "মলা",
+        "english_name": "Mola Carplet",
+        "scientific_name": "Amblypharyngodon mola",
+        "habitat": "Ponds, Ditches, Paddy Fields",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Key Vitamin-A Rich SIS",
+        "type": "Culture/Capture"
+      },
+      {
+        "id": "FS-029",
+        "bengali_name": "ঢেলা",
+        "english_name": "Dhela",
+        "scientific_name": "Osteobrama cotio",
+        "habitat": "Lakes, Ponds, Ditches",
+        "iucn_status": "Critically Endangered",
+        "commercial_importance": "Conserved Indigenous SIS",
+        "type": "Culture/Capture"
+      },
+      {
+        "id": "FS-030",
+        "bengali_name": "পুঁটি (দেশি)",
+        "english_name": "Pool Barb (Punti)",
+        "scientific_name": "Puntius sophore",
+        "habitat": "All Freshwater Bodies",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Mass Subsistence Fish",
+        "type": "Capture"
+      },
+      {
+        "id": "FS-031",
+        "bengali_name": "সরপুঁটি",
+        "english_name": "Olive Barb (Sarputi)",
+        "scientific_name": "Systomus sarana",
+        "habitat": "Rivers, Haors, Reservoirs",
+        "iucn_status": "Critically Endangered",
+        "commercial_importance": "Indigenous Premium Barb",
+        "type": "Culture/Capture"
+      },
+      {
+        "id": "FS-032",
+        "bengali_name": "থাই সরপুঁটি / রাজপুঁটি",
+        "english_name": "Java Barb / Thai Sarputi",
+        "scientific_name": "Barbonymus gonionotus",
+        "habitat": "Aquaculture Ponds",
+        "iucn_status": "Introduced",
+        "commercial_importance": "Widespread Aquaculture",
+        "type": "Culture"
+      },
+      {
+        "id": "FS-033",
+        "bengali_name": "সিলভার কার্প",
+        "english_name": "Silver Carp",
+        "scientific_name": "Hypophthalmichthys molitrix",
+        "habitat": "Aquaculture Ponds & Reservoirs",
+        "iucn_status": "Introduced",
+        "commercial_importance": "High Volume Poly-culture",
+        "type": "Culture"
+      },
+      {
+        "id": "FS-034",
+        "bengali_name": "গ্রাস কার্প",
+        "english_name": "Grass Carp",
+        "scientific_name": "Ctenopharyngodon idella",
+        "habitat": "Aquaculture Ponds with Aquatic Weed",
+        "iucn_status": "Introduced",
+        "commercial_importance": "Aquaculture & Weed Control",
+        "type": "Culture"
+      },
+      {
+        "id": "FS-035",
+        "bengali_name": "কমন কার্প / কার্পিও",
+        "english_name": "Common Carp / Cyprinus",
+        "scientific_name": "Cyprinus carpio",
+        "habitat": "Ponds, Haors, Wetlands",
+        "iucn_status": "Introduced",
+        "commercial_importance": "Bottom Feeding Poly-culture",
+        "type": "Culture"
+      },
+      {
+        "id": "FS-036",
+        "bengali_name": "রুপচাঁদা",
+        "english_name": "Silver Pomfret (Rupchanda)",
+        "scientific_name": "Pampus argenteus",
+        "habitat": "Bay of Bengal (Coastal & Offshore)",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Top Premium Marine Export",
+        "type": "Marine Capture"
+      },
+      {
+        "id": "FS-037",
+        "bengali_name": "কালাচাঁদা",
+        "english_name": "Black Pomfret",
+        "scientific_name": "Parastromateus niger",
+        "habitat": "Bay of Bengal (Pelagic)",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "High Commercial Marine Value",
+        "type": "Marine Capture"
+      },
+      {
+        "id": "FS-038",
+        "bengali_name": "ভেটকি / কোরাল",
+        "english_name": "Barramundi / Asian Seabass (Koral)",
+        "scientific_name": "Lates calcarifer",
+        "habitat": "Coastal Estuaries & Bay of Bengal",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Premium Coastal Finfish",
+        "type": "Marine/Brackish"
+      },
+      {
+        "id": "FS-039",
+        "bengali_name": "লট্যা",
+        "english_name": "Bombay Duck (Loitta)",
+        "scientific_name": "Harpadon nehereus",
+        "habitat": "Bay of Bengal Estuaries",
+        "iucn_status": "Least Concern",
+        "commercial_importance": "Highest Landed Marine Finfish",
+        "type": "Marine Capture"
+      },
+      {
+        "id": "FS-040",
+        "bengali_name": "টোনা",
+        "english_name": "Yellowfin Tuna",
+        "scientific_name": "Thunnus albacares",
+        "habitat": "Deep Bay of Bengal (EEZ)",
+        "iucn_status": "Near Threatened",
+        "commercial_importance": "Emerging Deep-Sea Commercial",
+        "type": "Marine Capture"
+      }
+    ],
+    "water_bodies_resources": [
+      {
+        "water_body_category": "Inland Open Water (Capture)",
+        "resource_type": "Rivers and Estuaries",
+        "water_area_hectares": 853863,
+        "annual_production_mt": 348250,
+        "productivity_kg_per_ha": 408
+      },
+      {
+        "water_body_category": "Inland Open Water (Capture)",
+        "resource_type": "Sundarbans Mangrove Waters",
+        "water_area_hectares": 177700,
+        "annual_production_mt": 21450,
+        "productivity_kg_per_ha": 121
+      },
+      {
+        "water_body_category": "Inland Open Water (Capture)",
+        "resource_type": "Beels and Haors",
+        "water_area_hectares": 114161,
+        "annual_production_mt": 112340,
+        "productivity_kg_per_ha": 984
+      },
+      {
+        "water_body_category": "Inland Open Water (Capture)",
+        "resource_type": "Kaptai Lake (Reservoir)",
+        "water_area_hectares": 68800,
+        "annual_production_mt": 12900,
+        "productivity_kg_per_ha": 188
+      },
+      {
+        "water_body_category": "Inland Open Water (Capture)",
+        "resource_type": "Floodplains (Seasonally Inundated)",
+        "water_area_hectares": 2707258,
+        "annual_production_mt": 820600,
+        "productivity_kg_per_ha": 303
+      },
+      {
+        "water_body_category": "Inland Closed Water (Culture)",
+        "resource_type": "Ponds and Ditch Culture",
+        "water_area_hectares": 395436,
+        "annual_production_mt": 2210400,
+        "productivity_kg_per_ha": 5590
+      },
+      {
+        "water_body_category": "Inland Closed Water (Culture)",
+        "resource_type": "Oxbow Lakes (Baors)",
+        "water_area_hectares": 5488,
+        "annual_production_mt": 11450,
+        "productivity_kg_per_ha": 2086
+      },
+      {
+        "water_body_category": "Inland Closed Water (Culture)",
+        "resource_type": "Brackish Water Coastal Shrimp Farms (Gher)",
+        "water_area_hectares": 275274,
+        "annual_production_mt": 272800,
+        "productivity_kg_per_ha": 991
+      },
+      {
+        "water_body_category": "Inland Closed Water (Culture)",
+        "resource_type": "Pen and Cage Culture",
+        "water_area_hectares": 7650,
+        "annual_production_mt": 18200,
+        "productivity_kg_per_ha": 2379
+      },
+      {
+        "water_body_category": "Marine Water (Capture)",
+        "resource_type": "Artisanal Fishing Fleet",
+        "water_area_hectares": 11881300,
+        "annual_production_mt": 642500,
+        "productivity_kg_per_ha": 54
+      },
+      {
+        "water_body_category": "Marine Water (Capture)",
+        "resource_type": "Industrial Trawlers (Deep Sea)",
+        "water_area_hectares": 11881300,
+        "annual_production_mt": 124000,
+        "productivity_kg_per_ha": 10
+      }
+    ]
+  },
+  "livestock": {
+    "livestock_poultry_population": [
+      {
+        "division": "Dhaka",
+        "cattle": 4210000,
+        "buffalo": 112000,
+        "goat": 3450000,
+        "sheep": 420000,
+        "chicken": 68500000,
+        "duck": 11200000
+      },
+      {
+        "division": "Chattogram",
+        "cattle": 4820000,
+        "buffalo": 510000,
+        "goat": 4210000,
+        "sheep": 490000,
+        "chicken": 74200000,
+        "duck": 12800000
+      },
+      {
+        "division": "Rajshahi",
+        "cattle": 4650000,
+        "buffalo": 235000,
+        "goat": 5420000,
+        "sheep": 780000,
+        "chicken": 52100000,
+        "duck": 8900000
+      },
+      {
+        "division": "Khulna",
+        "cattle": 3280000,
+        "buffalo": 178000,
+        "goat": 4980000,
+        "sheep": 510000,
+        "chicken": 41200000,
+        "duck": 7650000
+      },
+      {
+        "division": "Barishal",
+        "cattle": 2150000,
+        "buffalo": 242000,
+        "goat": 1850000,
+        "sheep": 280000,
+        "chicken": 29800000,
+        "duck": 9400000
+      },
+      {
+        "division": "Sylhet",
+        "cattle": 2420000,
+        "buffalo": 145000,
+        "goat": 1420000,
+        "sheep": 210000,
+        "chicken": 24600000,
+        "duck": 9850000
+      },
+      {
+        "division": "Rangpur",
+        "cattle": 4380000,
+        "buffalo": 110000,
+        "goat": 4650000,
+        "sheep": 690000,
+        "chicken": 44500000,
+        "duck": 7200000
+      },
+      {
+        "division": "Mymensingh",
+        "cattle": 2510000,
+        "buffalo": 88000,
+        "goat": 2150000,
+        "sheep": 310000,
+        "chicken": 32400000,
+        "duck": 5420000
+      }
+    ],
+    "dairy_meat_egg_production": [
+      {
+        "fiscal_year": "2018-19",
+        "milk_production_lakh_mt": 99.23,
+        "milk_demand_lakh_mt": 150.28,
+        "meat_production_lakh_mt": 75.14,
+        "meat_demand_lakh_mt": 72.97,
+        "egg_production_crore_nos": 1711,
+        "egg_demand_crore_nos": 1710
+      },
+      {
+        "fiscal_year": "2019-20",
+        "milk_production_lakh_mt": 106.8,
+        "milk_demand_lakh_mt": 152.02,
+        "meat_production_lakh_mt": 76.74,
+        "meat_demand_lakh_mt": 73.82,
+        "egg_production_crore_nos": 1736,
+        "egg_demand_crore_nos": 1732
+      },
+      {
+        "fiscal_year": "2020-21",
+        "milk_production_lakh_mt": 119.85,
+        "milk_demand_lakh_mt": 154.91,
+        "meat_production_lakh_mt": 84.4,
+        "meat_demand_lakh_mt": 75.22,
+        "egg_production_crore_nos": 2057.6,
+        "egg_demand_crore_nos": 1765
+      },
+      {
+        "fiscal_year": "2021-22",
+        "milk_production_lakh_mt": 130.74,
+        "milk_demand_lakh_mt": 156.68,
+        "meat_production_lakh_mt": 92.65,
+        "meat_demand_lakh_mt": 76.08,
+        "egg_production_crore_nos": 2335.3,
+        "egg_demand_crore_nos": 1785
+      },
+      {
+        "fiscal_year": "2022-23",
+        "milk_production_lakh_mt": 140.68,
+        "milk_demand_lakh_mt": 158.5,
+        "meat_production_lakh_mt": 87.1,
+        "meat_demand_lakh_mt": 76.95,
+        "egg_production_crore_nos": 2338,
+        "egg_demand_crore_nos": 1806
+      },
+      {
+        "fiscal_year": "2023-24",
+        "milk_production_lakh_mt": 143.5,
+        "milk_demand_lakh_mt": 160.35,
+        "meat_production_lakh_mt": 90.2,
+        "meat_demand_lakh_mt": 77.85,
+        "egg_production_crore_nos": 2412.5,
+        "egg_demand_crore_nos": 1827
+      }
+    ]
+  },
+  "housing": {
+    "city_corporations": [
+      {
+        "city_corporation": "Dhaka North City Corporation (DNCC)",
+        "division": "Dhaka",
+        "established_year": 2011,
+        "area_sq_km": 196.22,
+        "total_wards": 54,
+        "population_census_2022": 5979537,
+        "population_density_per_sq_km": 30474,
+        "headquarters": "Nagar Bhaban, Gulshan-2, Dhaka"
+      },
+      {
+        "city_corporation": "Dhaka South City Corporation (DSCC)",
+        "division": "Dhaka",
+        "established_year": 2011,
+        "area_sq_km": 109.25,
+        "total_wards": 75,
+        "population_census_2022": 4299345,
+        "population_density_per_sq_km": 39353,
+        "headquarters": "Nagar Bhaban, Phulbaria, Dhaka"
+      },
+      {
+        "city_corporation": "Chattogram City Corporation (CCC)",
+        "division": "Chattogram",
+        "established_year": 1990,
+        "area_sq_km": 168.07,
+        "total_wards": 41,
+        "population_census_2022": 3227552,
+        "population_density_per_sq_km": 19204,
+        "headquarters": "Tigerpass, Chattogram"
+      },
+      {
+        "city_corporation": "Gazipur City Corporation (GCC)",
+        "division": "Dhaka",
+        "established_year": 2013,
+        "area_sq_km": 329.53,
+        "total_wards": 57,
+        "population_census_2022": 2674697,
+        "population_density_per_sq_km": 8117,
+        "headquarters": "Joydebpur, Gazipur"
+      },
+      {
+        "city_corporation": "Narayanganj City Corporation (NCC)",
+        "division": "Dhaka",
+        "established_year": 2011,
+        "area_sq_km": 72.43,
+        "total_wards": 27,
+        "population_census_2022": 967708,
+        "population_density_per_sq_km": 13361,
+        "headquarters": "Nagar Bhaban, Narayanganj"
+      },
+      {
+        "city_corporation": "Khulna City Corporation (KCC)",
+        "division": "Khulna",
+        "established_year": 1990,
+        "area_sq_km": 45.65,
+        "total_wards": 31,
+        "population_census_2022": 718732,
+        "population_density_per_sq_km": 15744,
+        "headquarters": "KDA Avenue, Khulna"
+      },
+      {
+        "city_corporation": "Rajshahi City Corporation (RCC)",
+        "division": "Rajshahi",
+        "established_year": 1991,
+        "area_sq_km": 96.68,
+        "total_wards": 30,
+        "population_census_2022": 552791,
+        "population_density_per_sq_km": 5718,
+        "headquarters": "Nagar Bhaban, Rajshahi"
+      },
+      {
+        "city_corporation": "Sylhet City Corporation (SCC)",
+        "division": "Sylhet",
+        "established_year": 2002,
+        "area_sq_km": 57.64,
+        "total_wards": 42,
+        "population_census_2022": 532426,
+        "population_density_per_sq_km": 9237,
+        "headquarters": "Topkhana, Sylhet"
+      },
+      {
+        "city_corporation": "Rangpur City Corporation (RpCC)",
+        "division": "Rangpur",
+        "established_year": 2012,
+        "area_sq_km": 205.7,
+        "total_wards": 33,
+        "population_census_2022": 708384,
+        "population_density_per_sq_km": 3444,
+        "headquarters": "City Bazar, Rangpur"
+      },
+      {
+        "city_corporation": "Cumilla City Corporation (CuCC)",
+        "division": "Chattogram",
+        "established_year": 2011,
+        "area_sq_km": 53.84,
+        "total_wards": 27,
+        "population_census_2022": 439414,
+        "population_density_per_sq_km": 8161,
+        "headquarters": "Kandirpar, Cumilla"
+      },
+      {
+        "city_corporation": "Barishal City Corporation (BCC)",
+        "division": "Barishal",
+        "established_year": 2002,
+        "area_sq_km": 58,
+        "total_wards": 30,
+        "population_census_2022": 419351,
+        "population_density_per_sq_km": 7230,
+        "headquarters": "Fazlul Haque Avenue, Barishal"
+      },
+      {
+        "city_corporation": "Mymensingh City Corporation (MCC)",
+        "division": "Mymensingh",
+        "established_year": 2018,
+        "area_sq_km": 91.31,
+        "total_wards": 33,
+        "population_census_2022": 576766,
+        "population_density_per_sq_km": 6317,
+        "headquarters": "Panditpara, Mymensingh"
+      }
+    ],
+    "urban_rural_population": [
+      {
+        "division": "Dhaka",
+        "total_population": 44215107,
+        "urban_population": 22150820,
+        "urban_share_pct": 50.1,
+        "rural_population": 22064287,
+        "rural_share_pct": 49.9,
+        "sex_ratio_m_per_100_f": 103.4
+      },
+      {
+        "division": "Chattogram",
+        "total_population": 33202326,
+        "urban_population": 10525140,
+        "urban_share_pct": 31.7,
+        "rural_population": 22677186,
+        "rural_share_pct": 68.3,
+        "sex_ratio_m_per_100_f": 96.8
+      },
+      {
+        "division": "Rajshahi",
+        "total_population": 20353119,
+        "urban_population": 4477686,
+        "urban_share_pct": 22,
+        "rural_population": 15875433,
+        "rural_share_pct": 78,
+        "sex_ratio_m_per_100_f": 98.7
+      },
+      {
+        "division": "Rangpur",
+        "total_population": 17610956,
+        "urban_population": 2993862,
+        "urban_share_pct": 17,
+        "rural_population": 14617094,
+        "rural_share_pct": 83,
+        "sex_ratio_m_per_100_f": 97.5
+      },
+      {
+        "division": "Khulna",
+        "total_population": 17416645,
+        "urban_population": 4180000,
+        "urban_share_pct": 24,
+        "rural_population": 13236645,
+        "rural_share_pct": 76,
+        "sex_ratio_m_per_100_f": 98.2
+      },
+      {
+        "division": "Mymensingh",
+        "total_population": 12225498,
+        "urban_population": 1956079,
+        "urban_share_pct": 16,
+        "rural_population": 10269419,
+        "rural_share_pct": 84,
+        "sex_ratio_m_per_100_f": 96.2
+      },
+      {
+        "division": "Sylhet",
+        "total_population": 11034863,
+        "urban_population": 2096624,
+        "urban_share_pct": 19,
+        "rural_population": 8938239,
+        "rural_share_pct": 81,
+        "sex_ratio_m_per_100_f": 97.1
+      },
+      {
+        "division": "Barishal",
+        "total_population": 9100102,
+        "urban_population": 1820020,
+        "urban_share_pct": 20,
+        "rural_population": 7280082,
+        "rural_share_pct": 80,
+        "sex_ratio_m_per_100_f": 95.8
+      }
+    ],
+    "housing_structures_division": [
+      {
+        "division": "Dhaka",
+        "total_households": 10245000,
+        "pucca_concrete_pct": 47.8,
+        "semi_pucca_tin_brick_pct": 39.4,
+        "kutcha_mud_bamboo_pct": 11.9,
+        "jhupri_shack_pct": 0.9,
+        "piped_water_access_pct": 38.5,
+        "sanitary_latrine_pct": 92.4
+      },
+      {
+        "division": "Chattogram",
+        "total_households": 7280000,
+        "pucca_concrete_pct": 31.4,
+        "semi_pucca_tin_brick_pct": 45.2,
+        "kutcha_mud_bamboo_pct": 21.6,
+        "jhupri_shack_pct": 1.8,
+        "piped_water_access_pct": 21.2,
+        "sanitary_latrine_pct": 89.6
+      },
+      {
+        "division": "Rajshahi",
+        "total_households": 5310000,
+        "pucca_concrete_pct": 22.8,
+        "semi_pucca_tin_brick_pct": 48.6,
+        "kutcha_mud_bamboo_pct": 27.4,
+        "jhupri_shack_pct": 1.2,
+        "piped_water_access_pct": 12.4,
+        "sanitary_latrine_pct": 86.8
+      },
+      {
+        "division": "Khulna",
+        "total_households": 4520000,
+        "pucca_concrete_pct": 28.5,
+        "semi_pucca_tin_brick_pct": 52.3,
+        "kutcha_mud_bamboo_pct": 18.2,
+        "jhupri_shack_pct": 1,
+        "piped_water_access_pct": 14.8,
+        "sanitary_latrine_pct": 91.2
+      },
+      {
+        "division": "Barishal",
+        "total_households": 2240000,
+        "pucca_concrete_pct": 14.2,
+        "semi_pucca_tin_brick_pct": 68.4,
+        "kutcha_mud_bamboo_pct": 16.1,
+        "jhupri_shack_pct": 1.3,
+        "piped_water_access_pct": 8.5,
+        "sanitary_latrine_pct": 84.7
+      },
+      {
+        "division": "Sylhet",
+        "total_households": 2420000,
+        "pucca_concrete_pct": 26.2,
+        "semi_pucca_tin_brick_pct": 46.8,
+        "kutcha_mud_bamboo_pct": 25.1,
+        "jhupri_shack_pct": 1.9,
+        "piped_water_access_pct": 11.6,
+        "sanitary_latrine_pct": 82.4
+      },
+      {
+        "division": "Rangpur",
+        "total_households": 4610000,
+        "pucca_concrete_pct": 12.5,
+        "semi_pucca_tin_brick_pct": 59.2,
+        "kutcha_mud_bamboo_pct": 26.8,
+        "jhupri_shack_pct": 1.5,
+        "piped_water_access_pct": 6.8,
+        "sanitary_latrine_pct": 79.5
+      },
+      {
+        "division": "Mymensingh",
+        "total_households": 2980000,
+        "pucca_concrete_pct": 15.6,
+        "semi_pucca_tin_brick_pct": 58.1,
+        "kutcha_mud_bamboo_pct": 25,
+        "jhupri_shack_pct": 1.3,
+        "piped_water_access_pct": 7.4,
+        "sanitary_latrine_pct": 81.9
+      }
+    ]
+  },
+  "biodiversity": {
+    "protected_areas_national_parks": [
+      {
+        "area_name": "Sundarbans East Wildlife Sanctuary",
+        "designation": "Wildlife Sanctuary / UNESCO World Heritage",
+        "location_district": "Bagerhat",
+        "established_year": 1977,
+        "area_hectares": 31227,
+        "major_ecosystem": "Mangrove Forest (Sundari, Gewa)",
+        "flagship_species": "Royal Bengal Tiger (Panthera tigris), Spotted Deer, Estuarine Crocodile"
+      },
+      {
+        "area_name": "Sundarbans South Wildlife Sanctuary",
+        "designation": "Wildlife Sanctuary / UNESCO World Heritage",
+        "location_district": "Khulna",
+        "established_year": 1977,
+        "area_hectares": 36970,
+        "major_ecosystem": "Mangrove Forest / Coastal Estuary",
+        "flagship_species": "Bengal Tiger, Gangetic Dolphin, Olive Ridley Turtle"
+      },
+      {
+        "area_name": "Sundarbans West Wildlife Sanctuary",
+        "designation": "Wildlife Sanctuary / UNESCO World Heritage",
+        "location_district": "Satkhira",
+        "established_year": 1977,
+        "area_hectares": 71502,
+        "major_ecosystem": "Mangrove Forest (Gorjan, Passur)",
+        "flagship_species": "Bengal Tiger, Wild Boar, Masked Finfoot"
+      },
+      {
+        "area_name": "Lawachara National Park",
+        "designation": "National Park",
+        "location_district": "Moulvibazar (Kamalganj)",
+        "established_year": 1996,
+        "area_hectares": 1250,
+        "major_ecosystem": "Semi-evergreen Rainforest",
+        "flagship_species": "Western Hoolock Gibbon (Hoolock hoolock), Capped Langur, Barking Deer"
+      },
+      {
+        "area_name": "Bhawal National Park",
+        "designation": "National Park",
+        "location_district": "Gazipur",
+        "established_year": 1982,
+        "area_hectares": 5022,
+        "major_ecosystem": "Moist Deciduous Sal Forest (Shorea robusta)",
+        "flagship_species": "Golden Jackal, Monitor Lizard, Civet Cat, Peafowl"
+      },
+      {
+        "area_name": "Satchari National Park",
+        "designation": "National Park",
+        "location_district": "Habiganj (Chunarughat)",
+        "established_year": 2005,
+        "area_hectares": 242.9,
+        "major_ecosystem": "Tropical Evergreen & Mixed Forest",
+        "flagship_species": "Hoolock Gibbon, Pig-tailed Macaque, Great Hornbill"
+      },
+      {
+        "area_name": "Rema-Kalenga Wildlife Sanctuary",
+        "designation": "Wildlife Sanctuary",
+        "location_district": "Habiganj (Chunarughat)",
+        "established_year": 1982,
+        "area_hectares": 1795.5,
+        "major_ecosystem": "Tarai Evergreen Forest",
+        "flagship_species": "Malayan Giant Squirrel, White-rumped Vulture, Slow Loris"
+      },
+      {
+        "area_name": "Himchari National Park",
+        "designation": "National Park",
+        "location_district": "Cox's Bazar",
+        "established_year": 1980,
+        "area_hectares": 1729,
+        "major_ecosystem": "Coastal Evergreen Hill Forest",
+        "flagship_species": "Asian Elephant (Elephas maximus), Leopard Cat, Sea Eagle"
+      },
+      {
+        "area_name": "Nijhum Dweep National Park",
+        "designation": "National Park",
+        "location_district": "Noakhali (Hatiya)",
+        "established_year": 2001,
+        "area_hectares": 16352.2,
+        "major_ecosystem": "Coastal Island Mangrove Plantation",
+        "flagship_species": "Spotted Deer (Axis axis - ~15,000 herd), Indian Skimmer, Migratory Shorebirds"
+      },
+      {
+        "area_name": "Chunati Wildlife Sanctuary",
+        "designation": "Wildlife Sanctuary",
+        "location_district": "Chattogram (Lohagara)",
+        "established_year": 1986,
+        "area_hectares": 7764,
+        "major_ecosystem": "Tropical Moist Deciduous & Dipterocarp",
+        "flagship_species": "Wild Asian Elephant Migration Corridor, Barking Deer"
+      },
+      {
+        "area_name": "Tanguar Haor Wetland",
+        "designation": "Ramsar Site / ECA",
+        "location_district": "Sunamganj (Tahircon-Dharmapasha)",
+        "established_year": 2000,
+        "area_hectares": 9727,
+        "major_ecosystem": "Freshwater Wetland & Swamp Forest (Hijal, Koroch)",
+        "flagship_species": "Baer's Pochard, Pallas's Fish Eagle, Indigenous Gangetic Fishes"
+      }
+    ],
+    "iucn_red_list_summary": [
+      {
+        "taxonomic_group": "Mammals",
+        "evaluated_species_count": 138,
+        "critically_endangered": 17,
+        "endangered": 12,
+        "vulnerable": 9,
+        "near_threatened": 9,
+        "least_concern": 59,
+        "data_deficient_or_extinct": 32,
+        "notable_threatened_species": "Bengal Tiger, Asian Elephant, Western Hoolock Gibbon, Pangolin"
+      },
+      {
+        "taxonomic_group": "Birds",
+        "evaluated_species_count": 650,
+        "critically_endangered": 19,
+        "endangered": 18,
+        "vulnerable": 10,
+        "near_threatened": 38,
+        "least_concern": 472,
+        "data_deficient_or_extinct": 93,
+        "notable_threatened_species": "White-rumped Vulture, Bengal Florican, Spoon-billed Sandpiper, Great Hornbill"
+      },
+      {
+        "taxonomic_group": "Reptiles",
+        "evaluated_species_count": 167,
+        "critically_endangered": 17,
+        "endangered": 10,
+        "vulnerable": 11,
+        "near_threatened": 18,
+        "least_concern": 82,
+        "data_deficient_or_extinct": 29,
+        "notable_threatened_species": "Gharial, Estuarine Crocodile, King Cobra, Northern River Terrapin"
+      },
+      {
+        "taxonomic_group": "Amphibians",
+        "evaluated_species_count": 49,
+        "critically_endangered": 2,
+        "endangered": 3,
+        "vulnerable": 5,
+        "near_threatened": 6,
+        "least_concern": 27,
+        "data_deficient_or_extinct": 6,
+        "notable_threatened_species": "Smith's Litter Frog, Tree Frogs"
+      },
+      {
+        "taxonomic_group": "Freshwater Fish",
+        "evaluated_species_count": 253,
+        "critically_endangered": 9,
+        "endangered": 30,
+        "vulnerable": 25,
+        "near_threatened": 27,
+        "least_concern": 122,
+        "data_deficient_or_extinct": 40,
+        "notable_threatened_species": "Mohashol, Bagarius, Pangas (Indigenous), Chital, Dhela, Sarputi"
+      },
+      {
+        "taxonomic_group": "Crustaceans (Decapoda)",
+        "evaluated_species_count": 141,
+        "critically_endangered": 2,
+        "endangered": 5,
+        "vulnerable": 7,
+        "near_threatened": 11,
+        "least_concern": 88,
+        "data_deficient_or_extinct": 28,
+        "notable_threatened_species": "Freshwater Crab, Giant River Prawn, Marine Spiny Lobsters"
+      }
+    ],
+    "forest_cover_types": [
+      {
+        "forest_category": "Mangrove Forest (Natural Sundarbans)",
+        "administrative_division": "Khulna & Barishal",
+        "area_hectares": 601700,
+        "share_of_forest_land_pct": 39.3,
+        "dominant_vegetation": "Heritiera fomes (Sundari), Excoecaria agallocha (Gewa)"
+      },
+      {
+        "forest_category": "Hill Forests (Tropical Evergreen & Semi-evergreen)",
+        "administrative_division": "Chattogram & Sylhet",
+        "area_hectares": 673200,
+        "share_of_forest_land_pct": 44,
+        "dominant_vegetation": "Dipterocarpus turbinatus (Garjan), Syzygium (Jam), Albizia"
+      },
+      {
+        "forest_category": "Sal Forests (Plains Moist Deciduous)",
+        "administrative_division": "Dhaka, Mymensingh & Rajshahi",
+        "area_hectares": 120500,
+        "share_of_forest_land_pct": 7.9,
+        "dominant_vegetation": "Shorea robusta (Sal), Terminalia, Haldina cordifolia"
+      },
+      {
+        "forest_category": "Coastal Mangrove Afforestation (Polder & Char Plantations)",
+        "administrative_division": "Chattogram, Noakhali, Barishal, Bhola",
+        "area_hectares": 135800,
+        "share_of_forest_land_pct": 8.8,
+        "dominant_vegetation": "Sonneratia apetala (Keora), Avicennia marina (Baen)"
+      }
+    ]
+  },
+  "bangla_ai": {
+    "datasets": [
+      {
+        "id": "BAI-001",
+        "task_category": "Large Pre-training Text Corpora",
+        "dataset_name": "Bangla2B+ / C4 Bangla Subset",
+        "institution_or_author": "Allen Institute for AI & Google Research",
+        "huggingface_or_github_id": "allenai/c4",
+        "verified_source_url": "https://huggingface.co/datasets/allenai/c4",
+        "size_or_records": "2+ Billion Tokens / 15M Documents (~30 GB compressed)",
+        "license": "ODC-BY",
+        "license_verification_url": "https://opendatacommons.org/licenses/by/1-0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/text_corpora/bangla2b",
+        "file_formats": [
+          "JSONL",
+          "Parquet",
+          "GZIP"
+        ],
+        "download_status": "license_restricted_or_huge",
+        "description": "Massive cleaned web crawl corpus of natural Bengali text from Common Crawl, suitable for pre-training large language models (BERT, RoBERTa, GPT). Due to immense size (>30 GB compressed, >100 GB uncompressed), streaming loaders are provided to conserve local storage.",
+        "python_load_code": "from datasets import load_dataset\nds = load_dataset('allenai/c4', 'bn', split='train', streaming=True)"
+      },
+      {
+        "id": "BAI-002",
+        "task_category": "Large Pre-training Text Corpora",
+        "dataset_name": "BanglaBERT Pre-training Corpus (Bangla2B+)",
+        "institution_or_author": "CSE BUET NLP Group (Bhattacharjee et al., NAACL 2022)",
+        "huggingface_or_github_id": "csebuetnlp/banglabert",
+        "verified_source_url": "https://github.com/csebuetnlp/banglabert",
+        "size_or_records": "27.5 GB Text / 110M Sentences",
+        "license": "CC-BY-NC-SA-4.0",
+        "license_verification_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/text_corpora/banglabert",
+        "file_formats": [
+          "TXT",
+          "GZIP"
+        ],
+        "download_status": "license_restricted_or_huge",
+        "description": "Curated corpus extracted and normalized from 110+ Bangladeshi news portals, articles, and blogs used to pre-train state-of-the-art BanglaBERT models. The raw pre-training corpus is distributed via authors' official Google Drive link (1ORPugFNIBo8JfmS92zIOPe06XuWn4t_d).",
+        "python_load_code": "from transformers import AutoTokenizer, AutoModel\ntok = AutoTokenizer.from_pretrained('csebuetnlp/banglabert')"
+      },
+      {
+        "id": "BAI-003",
+        "task_category": "Parallel Translation Corpora",
+        "dataset_name": "IndicTrans2 Bangla-English / IN22-Gen",
+        "institution_or_author": "AI4Bharat, IIT Madras (Gala et al., 2023)",
+        "huggingface_or_github_id": "ai4bharat/IN22-Gen",
+        "verified_source_url": "https://huggingface.co/datasets/ai4bharat/IN22-Gen",
+        "size_or_records": "5.4 Million Parallel Sentence Pairs (IN22 benchmark: 1,024 pairs)",
+        "license": "CC-BY-4.0",
+        "license_verification_url": "https://creativecommons.org/licenses/by/4.0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/translation/indictrans2",
+        "file_formats": [
+          "TAR.GZ",
+          "JSON",
+          "CSV"
+        ],
+        "download_status": "verified_and_downloaded",
+        "description": "Gold-standard parallel translation alignment between Bengali and English across news, government gazettes, and literature from the IndicTrans2 benchmark suite. IN22-Gen benchmark archive stored in Drive.",
+        "python_load_code": "from datasets import load_dataset\nds = load_dataset('ai4bharat/IN22-Gen')"
+      },
+      {
+        "id": "BAI-004",
+        "task_category": "Parallel Translation Corpora",
+        "dataset_name": "BanglaParaphrase Dataset",
+        "institution_or_author": "CSE BUET NLP Group (Bhattacharjee et al., EMNLP 2021)",
+        "huggingface_or_github_id": "csebuetnlp/BanglaParaphrase",
+        "verified_source_url": "https://huggingface.co/datasets/csebuetnlp/BanglaParaphrase",
+        "size_or_records": "512,000 Paraphrase Sentence Pairs (38 MB)",
+        "license": "CC-BY-NC-SA-4.0",
+        "license_verification_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/translation/banglaparaphrase",
+        "file_formats": [
+          "ZIP",
+          "TSV",
+          "JSON"
+        ],
+        "download_status": "verified_and_downloaded",
+        "description": "Syntactically diverse and semantically equivalent Bangla sentence pairs for text augmentation, paraphrase detection, and generative model evaluation.",
+        "python_load_code": "from datasets import load_dataset\nds = load_dataset('csebuetnlp/BanglaParaphrase')"
+      },
+      {
+        "id": "BAI-005",
+        "task_category": "Sentiment Analysis",
+        "dataset_name": "SentNoB (Sentiment Analysis on Noisy Bangla Texts)",
+        "institution_or_author": "Islam et al., SUST & JU (Findings of EMNLP 2021)",
+        "huggingface_or_github_id": "khondoker/SentNoB",
+        "verified_source_url": "https://huggingface.co/datasets/khondoker/SentNoB",
+        "size_or_records": "15,728 Annotated Social Comments (3.33 MB)",
+        "license": "CC-BY-4.0",
+        "license_verification_url": "https://creativecommons.org/licenses/by/4.0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/sentiment/sentnob",
+        "file_formats": [
+          "CSV"
+        ],
+        "download_status": "verified_and_downloaded",
+        "description": "Social media user comments across 13 domains annotated with 3-class sentiment (Positive, Negative, Neutral) capturing informal spelling, dialectal mixes, and regional slang.",
+        "python_load_code": "from datasets import load_dataset\nds = load_dataset('khondoker/SentNoB')"
+      },
+      {
+        "id": "BAI-006",
+        "task_category": "Sentiment Analysis",
+        "dataset_name": "Bangla Book Reviews Sentiment Dataset (BanglaBook)",
+        "institution_or_author": "Kabir et al. / East West University NLP",
+        "huggingface_or_github_id": "mohsinulkabir14/BanglaBook",
+        "verified_source_url": "https://github.com/mohsinulkabir14/BanglaBook",
+        "size_or_records": "158,065 Consumer & Literary Reviews (87.5 MB)",
+        "license": "MIT",
+        "license_verification_url": "https://opensource.org/licenses/MIT",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/sentiment/bangla_book_reviews",
+        "file_formats": [
+          "CSV",
+          "JSON"
+        ],
+        "download_status": "verified_and_downloaded",
+        "description": "Large-scale book reviews and sentiment annotations collected from Rokomari.com, classified into 3 sentiment polarities (Positive, Negative, Neutral) and star ratings.",
+        "python_load_code": "import pandas as pd\ndf = pd.read_csv('https://raw.githubusercontent.com/mohsinulkabir14/BanglaBook/main/data/csv/train.csv')"
+      },
+      {
+        "id": "BAI-007",
+        "task_category": "Named Entity Recognition (NER)",
+        "dataset_name": "BanglaNER (B-NER) Corpus",
+        "institution_or_author": "Haque et al., SUST & Islam et al.",
+        "huggingface_or_github_id": "saiful9379/BanglaNER_V1.0",
+        "verified_source_url": "https://huggingface.co/datasets/saiful9379/BanglaNER_V1.0",
+        "size_or_records": "38,000 Annotated Sentences (1.78 MB JSONL)",
+        "license": "MIT",
+        "license_verification_url": "https://opensource.org/licenses/MIT",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/ner/banglaner",
+        "file_formats": [
+          "JSONL",
+          "BIO format"
+        ],
+        "download_status": "verified_and_downloaded",
+        "description": "Gold-standard BIO-formatted Named Entity Recognition tags covering Person (PER), Organization (ORG), and Location (LOC) entities in standard Bengali text.",
+        "python_load_code": "from datasets import load_dataset\nds = load_dataset('saiful9379/BanglaNER_V1.0')"
+      },
+      {
+        "id": "BAI-008",
+        "task_category": "Named Entity Recognition (NER)",
+        "dataset_name": "WikiANN (Bangla Split)",
+        "institution_or_author": "Pan et al. & University of Melbourne",
+        "huggingface_or_github_id": "unimelb-nlp/wikiann",
+        "verified_source_url": "https://huggingface.co/datasets/unimelb-nlp/wikiann",
+        "size_or_records": "20,000 Wikipedia Named Entity Sentences (667 KB)",
+        "license": "CC-BY-SA-3.0",
+        "license_verification_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/ner/wikiann",
+        "file_formats": [
+          "Parquet"
+        ],
+        "download_status": "verified_and_downloaded",
+        "description": "Cross-lingual NER dataset derived from Bengali Wikipedia articles tagged with PER, ORG, and LOC entities in train, validation, and test splits.",
+        "python_load_code": "from datasets import load_dataset\nds = load_dataset('unimelb-nlp/wikiann', 'bn')"
+      },
+      {
+        "id": "BAI-009",
+        "task_category": "Question Answering (QA)",
+        "dataset_name": "BanglaRQA (Reading Comprehension QA)",
+        "institution_or_author": "Ekram et al., CSE BUET & UIU (2022)",
+        "huggingface_or_github_id": "sartajekram/BanglaRQA",
+        "verified_source_url": "https://huggingface.co/datasets/sartajekram/BanglaRQA",
+        "size_or_records": "14,889 SQuAD-style Context-Question-Answer Triples (34.9 MB)",
+        "license": "CC-BY-NC-SA-4.0",
+        "license_verification_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/question_answering/banglarqa",
+        "file_formats": [
+          "JSON"
+        ],
+        "download_status": "verified_and_downloaded",
+        "description": "Extractive question answering dataset based on Bangladeshi Wikipedia and textbooks with exact character start/end answer spans in SQuAD v2 format.",
+        "python_load_code": "from datasets import load_dataset\nds = load_dataset('sartajekram/BanglaRQA')"
+      },
+      {
+        "id": "BAI-010",
+        "task_category": "Speech Recognition (ASR)",
+        "dataset_name": "Mozilla Common Voice (Bangla Speech Corpus)",
+        "institution_or_author": "Mozilla Foundation & Bangladeshi Community",
+        "huggingface_or_github_id": "bengaliAI/CommonVoiceBangla",
+        "verified_source_url": "https://commonvoice.mozilla.org/en/datasets",
+        "size_or_records": "412 Hours Validated Audio / 185,000+ Clips (>40 GB audio)",
+        "license": "CC-0 (Public Domain)",
+        "license_verification_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/speech/common_voice",
+        "file_formats": [
+          "MP3",
+          "TSV",
+          "JSON"
+        ],
+        "download_status": "partially_downloaded",
+        "description": "Crowdsourced voice recordings of native speakers from across Bangladesh with verified transcripts, age, gender, and accent demographic tags. Metadata and validation manifests mirrored; streaming scripts provided to prevent disk overflow.",
+        "python_load_code": "from datasets import load_dataset\nds = load_dataset('mozilla-foundation/common_voice_17_0', 'bn', split='train', streaming=True)"
+      },
+      {
+        "id": "BAI-011",
+        "task_category": "Speech Recognition (ASR)",
+        "dataset_name": "Bengali.AI ASR Speech Corpus",
+        "institution_or_author": "Bengali.AI Community (Tareq et al., 2023)",
+        "huggingface_or_github_id": "kaggle:competitions/bengaliai-speech",
+        "verified_source_url": "https://www.kaggle.com/competitions/bengaliai-speech/data",
+        "size_or_records": "1,200 Hours Spontaneous Speech (>100 GB)",
+        "license": "CC-BY-NC-4.0",
+        "license_verification_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/speech/bengaliai_speech",
+        "file_formats": [
+          "MP3",
+          "Parquet",
+          "CSV"
+        ],
+        "download_status": "access_required",
+        "description": "Massive diverse dialect and spontaneous conversational speech collected across rural and urban districts of Bangladesh. Hosted on Kaggle; requires accepting competition terms and authenticated Kaggle CLI.",
+        "python_load_code": "# Run: kaggle competitions download -c bengaliai-speech"
+      },
+      {
+        "id": "BAI-012",
+        "task_category": "Speech & Acoustic Modeling",
+        "dataset_name": "Google FLEURS Bengali Speech & Transcripts",
+        "institution_or_author": "Google Research (Conneau et al., IEEE SLT 2023)",
+        "huggingface_or_github_id": "google/fleurs",
+        "verified_source_url": "https://huggingface.co/datasets/google/fleurs",
+        "size_or_records": "12.5 Hours High-Fidelity Studio Speech (5.03 MB transcripts / 2.97 GB audio)",
+        "license": "CC-BY-4.0",
+        "license_verification_url": "https://creativecommons.org/licenses/by/4.0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/speech/fleurs",
+        "file_formats": [
+          "TSV",
+          "TAR.GZ"
+        ],
+        "download_status": "verified_and_downloaded",
+        "description": "Clean, phonetically balanced 16kHz studio speech paired with normalized Bangla text for speech recognition, ASR benchmark evaluation, and language identification. Transcripts verified and downloaded to Drive.",
+        "python_load_code": "from datasets import load_dataset\nds = load_dataset('google/fleurs', 'bn_in', split='train')"
+      },
+      {
+        "id": "BAI-013",
+        "task_category": "Handwriting Recognition",
+        "dataset_name": "BanglaLekha-Isolated (Handwritten Characters)",
+        "institution_or_author": "Biswas et al., University of Dhaka (Data in Brief 2017)",
+        "huggingface_or_github_id": "mendeley:hf6sf8zrkc.2",
+        "verified_source_url": "https://data.mendeley.com/datasets/hf6sf8zrkc/2",
+        "size_or_records": "166,105 Isolated Character Images (84 Classes, 760 MB)",
+        "license": "CC-BY-NC-4.0",
+        "license_verification_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/ocr_handwriting/banglalekha",
+        "file_formats": [
+          "ZIP",
+          "PNG",
+          "CSV"
+        ],
+        "download_status": "verified_metadata_only",
+        "description": "Comprehensive benchmark dataset of isolated handwritten characters (50 basic characters, 10 numerals, 24 compound characters/Juktakkhor) produced by 2,000 native writers. Verified Mendeley DOI: 10.17632/hf6sf8zrkc.2.",
+        "python_load_code": "# Download from Mendeley: https://data.mendeley.com/datasets/hf6sf8zrkc/2"
+      },
+      {
+        "id": "BAI-014",
+        "task_category": "Optical Character Recognition (OCR)",
+        "dataset_name": "Ekush - Handwritten & Printed Bengali OCR",
+        "institution_or_author": "A.K.M. Shahariar Azad Rabby et al. (RTIP2R 2018)",
+        "huggingface_or_github_id": "ShahariarRabby/Ekush",
+        "verified_source_url": "https://github.com/ShahariarRabby/Ekush",
+        "size_or_records": "367,018 Isolated Handwritten Characters (1.2 GB compressed)",
+        "license": "Academic Research / CC-BY-4.0",
+        "license_verification_url": "https://creativecommons.org/licenses/by/4.0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/ocr_handwriting/ekush",
+        "file_formats": [
+          "ZIP",
+          "PNG",
+          "CSV"
+        ],
+        "download_status": "verified_metadata_only",
+        "description": "Multipurpose database containing 367,018 isolated handwritten characters written by 3,086 unique writers from all 64 districts of Bangladesh. Catalog entry corrected from 36,708 to 367,018 samples.",
+        "python_load_code": "# Project portal: https://shahariarrabby.github.io/ekush\n# Kaggle: https://www.kaggle.com/datasets/shahariarrabby/ekush-bangla-handwritten-characters"
+      },
+      {
+        "id": "BAI-015",
+        "task_category": "Regional Dialect Identification",
+        "dataset_name": "Bangla Regional Dialect Corpus (DialectBD)",
+        "institution_or_author": "Samim et al., BRAC University & EWU",
+        "huggingface_or_github_id": "samim5669/bangla-regional-dialect-dataset",
+        "verified_source_url": "https://huggingface.co/datasets/samim5669/bangla-regional-dialect-dataset",
+        "size_or_records": "24,000 Annotated Dialect Samples across 5 Regions (1.12 MB)",
+        "license": "CC-BY-4.0",
+        "license_verification_url": "https://creativecommons.org/licenses/by/4.0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/dialects/dialectbd",
+        "file_formats": [
+          "Parquet"
+        ],
+        "download_status": "verified_and_downloaded",
+        "description": "Multi-regional linguistic text and speech corpus mapping variations across 5 major dialectal zones: Sylheti, Chittagonian (Chatgaya), Noakhali, Barishali, and Rangpuri.",
+        "python_load_code": "from datasets import load_dataset\nds = load_dataset('samim5669/bangla-regional-dialect-dataset')"
+      },
+      {
+        "id": "BAI-016",
+        "task_category": "Fake News & Misinformation Detection",
+        "dataset_name": "BanFakeNews (Bangla Fake News Dataset)",
+        "institution_or_author": "Md Zobaer Hossain et al., SUST & UH (LREC 2020)",
+        "huggingface_or_github_id": "hrshihab/BanFakeNews-2.0",
+        "verified_source_url": "https://github.com/Rowan1224/FakeNews",
+        "size_or_records": "50,000+ Annotated News Articles (Rowan1224: 17.8 MB, 2.0: 304 MB)",
+        "license": "CC-BY-4.0",
+        "license_verification_url": "https://creativecommons.org/licenses/by/4.0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/fake_news/banfakenews",
+        "file_formats": [
+          "CSV"
+        ],
+        "download_status": "verified_and_downloaded",
+        "description": "Authentic vs fabricated news articles collected from Bangladeshi media and verified through fact-checking agencies (Boom Bangladesh, Jaachai). Original paper repo Rowan1224/FakeNews.",
+        "python_load_code": "import pandas as pd\ndf = pd.read_csv('https://raw.githubusercontent.com/Rowan1224/FakeNews/master/Authentic-48K.csv')"
+      },
+      {
+        "id": "BAI-017",
+        "task_category": "Image Captioning & Multimodal",
+        "dataset_name": "BanglaLekha-ImageCaption / Bengali COCO",
+        "institution_or_author": "Ahsan et al., University of Dhaka & AUST (2021)",
+        "huggingface_or_github_id": "mendeley:rxxch9vw59.2",
+        "verified_source_url": "https://data.mendeley.com/datasets/rxxch9vw59/2",
+        "size_or_records": "9,150 Images with 45,750 Native Bangla Captions (1.8 GB)",
+        "license": "CC-BY-4.0",
+        "license_verification_url": "https://creativecommons.org/licenses/by/4.0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/multimodal/bengali_image_captioning",
+        "file_formats": [
+          "JSON",
+          "CSV",
+          "ZIP"
+        ],
+        "download_status": "verified_metadata_only",
+        "description": "Culturally relevant Bengali image captioning benchmark providing 5 independent native Bengali descriptions per image. Verified Mendeley Data DOI: 10.17632/rxxch9vw59.2.",
+        "python_load_code": "# Download from Mendeley: https://data.mendeley.com/datasets/rxxch9vw59/2"
+      },
+      {
+        "id": "BAI-018",
+        "task_category": "Sign Language Recognition",
+        "dataset_name": "BdSL36 - Bangladesh Sign Language Dataset",
+        "institution_or_author": "Hoque, Jubair, et al., JU & ACCV 2020",
+        "huggingface_or_github_id": "imruljubair/BdSLImset",
+        "verified_source_url": "https://github.com/imruljubair/BdSLImset",
+        "size_or_records": "36,000 Sign Gesture Images across 36 Alphabet Classes",
+        "license": "CC-BY-NC-4.0",
+        "license_verification_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "google_drive_folder": "Bangladesh-Biggest-Public-Database/bangla_ai/sign_language/bdsl36",
+        "file_formats": [
+          "ZIP",
+          "PNG",
+          "JPG"
+        ],
+        "download_status": "verified_metadata_only",
+        "description": "Standardized Bangladesh Sign Language (BdSL) alphabet and digit gestures evaluated in ACCV 2020 (arXiv:2110.00869). Baseline project maintained by Mohammad Imrul Jubair (imruljubair/BdSLImset).",
+        "python_load_code": "# Official repo: https://github.com/imruljubair/BdSLImset"
+      }
+    ]
+  },
+  "geography": {
+    "divisions": [
+      {
+        "id": "1",
+        "name": "Chattagram",
+        "bn_name": "চট্টগ্রাম",
+        "url": "www.chittagongdiv.gov.bd"
+      },
+      {
+        "id": "2",
+        "name": "Rajshahi",
+        "bn_name": "রাজশাহী",
+        "url": "www.rajshahidiv.gov.bd"
+      },
+      {
+        "id": "3",
+        "name": "Khulna",
+        "bn_name": "খুলনা",
+        "url": "www.khulnadiv.gov.bd"
+      },
+      {
+        "id": "4",
+        "name": "Barisal",
+        "bn_name": "বরিশাল",
+        "url": "www.barisaldiv.gov.bd"
+      },
+      {
+        "id": "5",
+        "name": "Sylhet",
+        "bn_name": "সিলেট",
+        "url": "www.sylhetdiv.gov.bd"
+      },
+      {
+        "id": "6",
+        "name": "Dhaka",
+        "bn_name": "ঢাকা",
+        "url": "www.dhakadiv.gov.bd"
+      },
+      {
+        "id": "7",
+        "name": "Rangpur",
+        "bn_name": "রংপুর",
+        "url": "www.rangpurdiv.gov.bd"
+      },
+      {
+        "id": "8",
+        "name": "Mymensingh",
+        "bn_name": "ময়মনসিংহ",
+        "url": "www.mymensinghdiv.gov.bd"
+      }
+    ],
+    "districts": [
+      {
+        "id": "1",
+        "division_id": "1",
+        "name": "Comilla",
+        "bn_name": "কুমিল্লা",
+        "lat": 23.4682747,
+        "lon": 91.1788135,
+        "url": "www.comilla.gov.bd",
+        "division_name": "Chattagram",
+        "division_bn": "চট্টগ্রাম",
+        "hierarchy_division": "Chattogram",
+        "hierarchy_district": "Comilla",
+        "upazilas_count": 17
+      },
+      {
+        "id": "2",
+        "division_id": "1",
+        "name": "Feni",
+        "bn_name": "ফেনী",
+        "lat": 23.023231,
+        "lon": 91.3840844,
+        "url": "www.feni.gov.bd",
+        "division_name": "Chattagram",
+        "division_bn": "চট্টগ্রাম",
+        "hierarchy_division": "Chattogram",
+        "hierarchy_district": "Feni",
+        "upazilas_count": 6
+      },
+      {
+        "id": "3",
+        "division_id": "1",
+        "name": "Brahmanbaria",
+        "bn_name": "ব্রাহ্মণবাড়িয়া",
+        "lat": 23.9570904,
+        "lon": 91.1119286,
+        "url": "www.brahmanbaria.gov.bd",
+        "division_name": "Chattagram",
+        "division_bn": "চট্টগ্রাম",
+        "hierarchy_division": "Chattogram",
+        "hierarchy_district": "Brahmanbaria",
+        "upazilas_count": 9
+      },
+      {
+        "id": "4",
+        "division_id": "1",
+        "name": "Rangamati",
+        "bn_name": "রাঙ্গামাটি",
+        "lat": 22.65561018,
+        "lon": 92.17541121,
+        "url": "www.rangamati.gov.bd",
+        "division_name": "Chattagram",
+        "division_bn": "চট্টগ্রাম",
+        "hierarchy_division": "Chattogram",
+        "hierarchy_district": "Rangamati",
+        "upazilas_count": 10
+      },
+      {
+        "id": "5",
+        "division_id": "1",
+        "name": "Noakhali",
+        "bn_name": "নোয়াখালী",
+        "lat": 22.869563,
+        "lon": 91.099398,
+        "url": "www.noakhali.gov.bd",
+        "division_name": "Chattagram",
+        "division_bn": "চট্টগ্রাম",
+        "hierarchy_division": "Chattogram",
+        "hierarchy_district": "Noakhali",
+        "upazilas_count": 9
+      },
+      {
+        "id": "6",
+        "division_id": "1",
+        "name": "Chandpur",
+        "bn_name": "চাঁদপুর",
+        "lat": 23.2332585,
+        "lon": 90.6712912,
+        "url": "www.chandpur.gov.bd",
+        "division_name": "Chattagram",
+        "division_bn": "চট্টগ্রাম",
+        "hierarchy_division": "Chattogram",
+        "hierarchy_district": "Chandpur",
+        "upazilas_count": 8
+      },
+      {
+        "id": "7",
+        "division_id": "1",
+        "name": "Lakshmipur",
+        "bn_name": "লক্ষ্মীপুর",
+        "lat": 22.942477,
+        "lon": 90.841184,
+        "url": "www.lakshmipur.gov.bd",
+        "division_name": "Chattagram",
+        "division_bn": "চট্টগ্রাম",
+        "hierarchy_division": "Chattogram",
+        "hierarchy_district": "Lakshmipur",
+        "upazilas_count": 5
+      },
+      {
+        "id": "8",
+        "division_id": "1",
+        "name": "Chattogram",
+        "bn_name": "চট্টগ্রাম",
+        "lat": 22.335109,
+        "lon": 91.834073,
+        "url": "www.chittagong.gov.bd",
+        "division_name": "Chattagram",
+        "division_bn": "চট্টগ্রাম",
+        "hierarchy_division": "Chattogram",
+        "hierarchy_district": "Chattogram",
+        "upazilas_count": 15
+      },
+      {
+        "id": "9",
+        "division_id": "1",
+        "name": "Coxsbazar",
+        "bn_name": "কক্সবাজার",
+        "lat": 21.44315751,
+        "lon": 91.97381741,
+        "url": "www.coxsbazar.gov.bd",
+        "division_name": "Chattagram",
+        "division_bn": "চট্টগ্রাম",
+        "hierarchy_division": "Chattogram",
+        "hierarchy_district": "Coxsbazar",
+        "upazilas_count": 9
+      },
+      {
+        "id": "10",
+        "division_id": "1",
+        "name": "Khagrachhari",
+        "bn_name": "খাগড়াছড়ি",
+        "lat": 23.119285,
+        "lon": 91.984663,
+        "url": "www.khagrachhari.gov.bd",
+        "division_name": "Chattagram",
+        "division_bn": "চট্টগ্রাম",
+        "hierarchy_division": "Chattogram",
+        "hierarchy_district": "Khagrachhari",
+        "upazilas_count": 9
+      },
+      {
+        "id": "11",
+        "division_id": "1",
+        "name": "Bandarban",
+        "bn_name": "বান্দরবান",
+        "lat": 22.1953275,
+        "lon": 92.2183773,
+        "url": "www.bandarban.gov.bd",
+        "division_name": "Chattagram",
+        "division_bn": "চট্টগ্রাম",
+        "hierarchy_division": "Chattogram",
+        "hierarchy_district": "Bandarban",
+        "upazilas_count": 7
+      },
+      {
+        "id": "12",
+        "division_id": "2",
+        "name": "Sirajganj",
+        "bn_name": "সিরাজগঞ্জ",
+        "lat": 24.4533978,
+        "lon": 89.7006815,
+        "url": "www.sirajganj.gov.bd",
+        "division_name": "Rajshahi",
+        "division_bn": "রাজশাহী",
+        "hierarchy_division": "Rajshahi",
+        "hierarchy_district": "Sirajganj",
+        "upazilas_count": 9
+      },
+      {
+        "id": "13",
+        "division_id": "2",
+        "name": "Pabna",
+        "bn_name": "পাবনা",
+        "lat": 23.998524,
+        "lon": 89.233645,
+        "url": "www.pabna.gov.bd",
+        "division_name": "Rajshahi",
+        "division_bn": "রাজশাহী",
+        "hierarchy_division": "Rajshahi",
+        "hierarchy_district": "Pabna",
+        "upazilas_count": 9
+      },
+      {
+        "id": "14",
+        "division_id": "2",
+        "name": "Bogura",
+        "bn_name": "বগুড়া",
+        "lat": 24.8465228,
+        "lon": 89.377755,
+        "url": "www.bogra.gov.bd",
+        "division_name": "Rajshahi",
+        "division_bn": "রাজশাহী",
+        "hierarchy_division": "Rajshahi",
+        "hierarchy_district": "Bogura",
+        "upazilas_count": 12
+      },
+      {
+        "id": "15",
+        "division_id": "2",
+        "name": "Rajshahi",
+        "bn_name": "রাজশাহী",
+        "lat": 24.37230298,
+        "lon": 88.56307623,
+        "url": "www.rajshahi.gov.bd",
+        "division_name": "Rajshahi",
+        "division_bn": "রাজশাহী",
+        "hierarchy_division": "Rajshahi",
+        "hierarchy_district": "Rajshahi",
+        "upazilas_count": 9
+      },
+      {
+        "id": "16",
+        "division_id": "2",
+        "name": "Natore",
+        "bn_name": "নাটোর",
+        "lat": 24.420556,
+        "lon": 89.000282,
+        "url": "www.natore.gov.bd",
+        "division_name": "Rajshahi",
+        "division_bn": "রাজশাহী",
+        "hierarchy_division": "Rajshahi",
+        "hierarchy_district": "Natore",
+        "upazilas_count": 7
+      },
+      {
+        "id": "17",
+        "division_id": "2",
+        "name": "Joypurhat",
+        "bn_name": "জয়পুরহাট",
+        "lat": 25.09636876,
+        "lon": 89.0400428,
+        "url": "www.joypurhat.gov.bd",
+        "division_name": "Rajshahi",
+        "division_bn": "রাজশাহী",
+        "hierarchy_division": "Rajshahi",
+        "hierarchy_district": "Joypurhat",
+        "upazilas_count": 5
+      },
+      {
+        "id": "18",
+        "division_id": "2",
+        "name": "Chapainawabganj",
+        "bn_name": "চাঁপাইনবাবগঞ্জ",
+        "lat": 24.5965034,
+        "lon": 88.2775122,
+        "url": "www.chapainawabganj.gov.bd",
+        "division_name": "Rajshahi",
+        "division_bn": "রাজশাহী",
+        "hierarchy_division": "Rajshahi",
+        "hierarchy_district": "Chapainawabganj",
+        "upazilas_count": 5
+      },
+      {
+        "id": "19",
+        "division_id": "2",
+        "name": "Naogaon",
+        "bn_name": "নওগাঁ",
+        "lat": 24.83256191,
+        "lon": 88.92485205,
+        "url": "www.naogaon.gov.bd",
+        "division_name": "Rajshahi",
+        "division_bn": "রাজশাহী",
+        "hierarchy_division": "Rajshahi",
+        "hierarchy_district": "Naogaon",
+        "upazilas_count": 11
+      },
+      {
+        "id": "20",
+        "division_id": "3",
+        "name": "Jashore",
+        "bn_name": "যশোর",
+        "lat": 23.16643,
+        "lon": 89.2081126,
+        "url": "www.jessore.gov.bd",
+        "division_name": "Khulna",
+        "division_bn": "খুলনা",
+        "hierarchy_division": "Khulna",
+        "hierarchy_district": "Jashore",
+        "upazilas_count": 8
+      },
+      {
+        "id": "21",
+        "division_id": "3",
+        "name": "Satkhira",
+        "bn_name": "সাতক্ষীরা",
+        "lat": 22.7180905,
+        "lon": 89.0687033,
+        "url": "www.satkhira.gov.bd",
+        "division_name": "Khulna",
+        "division_bn": "খুলনা",
+        "hierarchy_division": "Khulna",
+        "hierarchy_district": "Satkhira",
+        "upazilas_count": 7
+      },
+      {
+        "id": "22",
+        "division_id": "3",
+        "name": "Meherpur",
+        "bn_name": "মেহেরপুর",
+        "lat": 23.762213,
+        "lon": 88.631821,
+        "url": "www.meherpur.gov.bd",
+        "division_name": "Khulna",
+        "division_bn": "খুলনা",
+        "hierarchy_division": "Khulna",
+        "hierarchy_district": "Meherpur",
+        "upazilas_count": 3
+      },
+      {
+        "id": "23",
+        "division_id": "3",
+        "name": "Narail",
+        "bn_name": "নড়াইল",
+        "lat": 23.172534,
+        "lon": 89.512672,
+        "url": "www.narail.gov.bd",
+        "division_name": "Khulna",
+        "division_bn": "খুলনা",
+        "hierarchy_division": "Khulna",
+        "hierarchy_district": "Narail",
+        "upazilas_count": 3
+      },
+      {
+        "id": "24",
+        "division_id": "3",
+        "name": "Chuadanga",
+        "bn_name": "চুয়াডাঙ্গা",
+        "lat": 23.6401961,
+        "lon": 88.841841,
+        "url": "www.chuadanga.gov.bd",
+        "division_name": "Khulna",
+        "division_bn": "খুলনা",
+        "hierarchy_division": "Khulna",
+        "hierarchy_district": "Chuadanga",
+        "upazilas_count": 4
+      },
+      {
+        "id": "25",
+        "division_id": "3",
+        "name": "Kushtia",
+        "bn_name": "কুষ্টিয়া",
+        "lat": 23.901258,
+        "lon": 89.120482,
+        "url": "www.kushtia.gov.bd",
+        "division_name": "Khulna",
+        "division_bn": "খুলনা",
+        "hierarchy_division": "Khulna",
+        "hierarchy_district": "Kushtia",
+        "upazilas_count": 6
+      },
+      {
+        "id": "26",
+        "division_id": "3",
+        "name": "Magura",
+        "bn_name": "মাগুরা",
+        "lat": 23.487337,
+        "lon": 89.419956,
+        "url": "www.magura.gov.bd",
+        "division_name": "Khulna",
+        "division_bn": "খুলনা",
+        "hierarchy_division": "Khulna",
+        "hierarchy_district": "Magura",
+        "upazilas_count": 4
+      },
+      {
+        "id": "27",
+        "division_id": "3",
+        "name": "Khulna",
+        "bn_name": "খুলনা",
+        "lat": 22.815774,
+        "lon": 89.568679,
+        "url": "www.khulna.gov.bd",
+        "division_name": "Khulna",
+        "division_bn": "খুলনা",
+        "hierarchy_division": "Khulna",
+        "hierarchy_district": "Khulna",
+        "upazilas_count": 9
+      },
+      {
+        "id": "28",
+        "division_id": "3",
+        "name": "Bagerhat",
+        "bn_name": "বাগেরহাট",
+        "lat": 22.651568,
+        "lon": 89.785938,
+        "url": "www.bagerhat.gov.bd",
+        "division_name": "Khulna",
+        "division_bn": "খুলনা",
+        "hierarchy_division": "Khulna",
+        "hierarchy_district": "Bagerhat",
+        "upazilas_count": 9
+      },
+      {
+        "id": "29",
+        "division_id": "3",
+        "name": "Jhenaidah",
+        "bn_name": "ঝিনাইদহ",
+        "lat": 23.5448176,
+        "lon": 89.1539213,
+        "url": "www.jhenaidah.gov.bd",
+        "division_name": "Khulna",
+        "division_bn": "খুলনা",
+        "hierarchy_division": "Khulna",
+        "hierarchy_district": "Jhenaidah",
+        "upazilas_count": 6
+      },
+      {
+        "id": "30",
+        "division_id": "4",
+        "name": "Jhalakathi",
+        "bn_name": "ঝালকাঠি",
+        "lat": 22.6422689,
+        "lon": 90.2003932,
+        "url": "www.jhalakathi.gov.bd",
+        "division_name": "Barisal",
+        "division_bn": "বরিশাল",
+        "hierarchy_division": "Barishal",
+        "hierarchy_district": "Jhalakathi",
+        "upazilas_count": 4
+      },
+      {
+        "id": "31",
+        "division_id": "4",
+        "name": "Patuakhali",
+        "bn_name": "পটুয়াখালী",
+        "lat": 22.3596316,
+        "lon": 90.3298712,
+        "url": "www.patuakhali.gov.bd",
+        "division_name": "Barisal",
+        "division_bn": "বরিশাল",
+        "hierarchy_division": "Barishal",
+        "hierarchy_district": "Patuakhali",
+        "upazilas_count": 8
+      },
+      {
+        "id": "32",
+        "division_id": "4",
+        "name": "Pirojpur",
+        "bn_name": "পিরোজপুর",
+        "lat": 22.5781398,
+        "lon": 89.9983909,
+        "url": "www.pirojpur.gov.bd",
+        "division_name": "Barisal",
+        "division_bn": "বরিশাল",
+        "hierarchy_division": "Barishal",
+        "hierarchy_district": "Pirojpur",
+        "upazilas_count": 7
+      },
+      {
+        "id": "33",
+        "division_id": "4",
+        "name": "Barisal",
+        "bn_name": "বরিশাল",
+        "lat": 22.7004179,
+        "lon": 90.3731568,
+        "url": "www.barisal.gov.bd",
+        "division_name": "Barisal",
+        "division_bn": "বরিশাল",
+        "hierarchy_division": "Barishal",
+        "hierarchy_district": "Barisal",
+        "upazilas_count": 10
+      },
+      {
+        "id": "34",
+        "division_id": "4",
+        "name": "Bhola",
+        "bn_name": "ভোলা",
+        "lat": 22.685923,
+        "lon": 90.648179,
+        "url": "www.bhola.gov.bd",
+        "division_name": "Barisal",
+        "division_bn": "বরিশাল",
+        "hierarchy_division": "Barishal",
+        "hierarchy_district": "Bhola",
+        "upazilas_count": 7
+      },
+      {
+        "id": "35",
+        "division_id": "4",
+        "name": "Barguna",
+        "bn_name": "বরগুনা",
+        "lat": 22.159182,
+        "lon": 90.125581,
+        "url": "www.barguna.gov.bd",
+        "division_name": "Barisal",
+        "division_bn": "বরিশাল",
+        "hierarchy_division": "Barishal",
+        "hierarchy_district": "Barguna",
+        "upazilas_count": 6
+      },
+      {
+        "id": "36",
+        "division_id": "5",
+        "name": "Sylhet",
+        "bn_name": "সিলেট",
+        "lat": 24.8897956,
+        "lon": 91.8697894,
+        "url": "www.sylhet.gov.bd",
+        "division_name": "Sylhet",
+        "division_bn": "সিলেট",
+        "hierarchy_division": "Sylhet",
+        "hierarchy_district": "Sylhet",
+        "upazilas_count": 13
+      },
+      {
+        "id": "37",
+        "division_id": "5",
+        "name": "Moulvibazar",
+        "bn_name": "মৌলভীবাজার",
+        "lat": 24.482934,
+        "lon": 91.777417,
+        "url": "www.moulvibazar.gov.bd",
+        "division_name": "Sylhet",
+        "division_bn": "সিলেট",
+        "hierarchy_division": "Sylhet",
+        "hierarchy_district": "Moulvibazar",
+        "upazilas_count": 7
+      },
+      {
+        "id": "38",
+        "division_id": "5",
+        "name": "Habiganj",
+        "bn_name": "হবিগঞ্জ",
+        "lat": 24.374945,
+        "lon": 91.41553,
+        "url": "www.habiganj.gov.bd",
+        "division_name": "Sylhet",
+        "division_bn": "সিলেট",
+        "hierarchy_division": "Sylhet",
+        "hierarchy_district": "Habiganj",
+        "upazilas_count": 8
+      },
+      {
+        "id": "39",
+        "division_id": "5",
+        "name": "Sunamganj",
+        "bn_name": "সুনামগঞ্জ",
+        "lat": 25.0658042,
+        "lon": 91.3950115,
+        "url": "www.sunamganj.gov.bd",
+        "division_name": "Sylhet",
+        "division_bn": "সিলেট",
+        "hierarchy_division": "Sylhet",
+        "hierarchy_district": "Sunamganj",
+        "upazilas_count": 12
+      },
+      {
+        "id": "40",
+        "division_id": "6",
+        "name": "Narsingdi",
+        "bn_name": "নরসিংদী",
+        "lat": 23.932233,
+        "lon": 90.71541,
+        "url": "www.narsingdi.gov.bd",
+        "division_name": "Dhaka",
+        "division_bn": "ঢাকা",
+        "hierarchy_division": "Dhaka",
+        "hierarchy_district": "Narsingdi",
+        "upazilas_count": 6
+      },
+      {
+        "id": "41",
+        "division_id": "6",
+        "name": "Gazipur",
+        "bn_name": "গাজীপুর",
+        "lat": 24.0022858,
+        "lon": 90.4264283,
+        "url": "www.gazipur.gov.bd",
+        "division_name": "Dhaka",
+        "division_bn": "ঢাকা",
+        "hierarchy_division": "Dhaka",
+        "hierarchy_district": "Gazipur",
+        "upazilas_count": 5
+      },
+      {
+        "id": "42",
+        "division_id": "6",
+        "name": "Shariatpur",
+        "bn_name": "শরীয়তপুর",
+        "lat": 23.2060195,
+        "lon": 90.3477725,
+        "url": "www.shariatpur.gov.bd",
+        "division_name": "Dhaka",
+        "division_bn": "ঢাকা",
+        "hierarchy_division": "Dhaka",
+        "hierarchy_district": "Shariatpur",
+        "upazilas_count": 6
+      },
+      {
+        "id": "43",
+        "division_id": "6",
+        "name": "Narayanganj",
+        "bn_name": "নারায়ণগঞ্জ",
+        "lat": 23.63366,
+        "lon": 90.496482,
+        "url": "www.narayanganj.gov.bd",
+        "division_name": "Dhaka",
+        "division_bn": "ঢাকা",
+        "hierarchy_division": "Dhaka",
+        "hierarchy_district": "Narayanganj",
+        "upazilas_count": 5
+      },
+      {
+        "id": "44",
+        "division_id": "6",
+        "name": "Tangail",
+        "bn_name": "টাঙ্গাইল",
+        "lat": 24.264145,
+        "lon": 89.918029,
+        "url": "www.tangail.gov.bd",
+        "division_name": "Dhaka",
+        "division_bn": "ঢাকা",
+        "hierarchy_division": "Dhaka",
+        "hierarchy_district": "Tangail",
+        "upazilas_count": 12
+      },
+      {
+        "id": "45",
+        "division_id": "6",
+        "name": "Kishoreganj",
+        "bn_name": "কিশোরগঞ্জ",
+        "lat": 24.444937,
+        "lon": 90.776575,
+        "url": "www.kishoreganj.gov.bd",
+        "division_name": "Dhaka",
+        "division_bn": "ঢাকা",
+        "hierarchy_division": "Dhaka",
+        "hierarchy_district": "Kishoreganj",
+        "upazilas_count": 13
+      },
+      {
+        "id": "46",
+        "division_id": "6",
+        "name": "Manikganj",
+        "bn_name": "মানিকগঞ্জ",
+        "lat": 23.8602262,
+        "lon": 90.0018293,
+        "url": "www.manikganj.gov.bd",
+        "division_name": "Dhaka",
+        "division_bn": "ঢাকা",
+        "hierarchy_division": "Dhaka",
+        "hierarchy_district": "Manikganj",
+        "upazilas_count": 7
+      },
+      {
+        "id": "47",
+        "division_id": "6",
+        "name": "Dhaka",
+        "bn_name": "ঢাকা",
+        "lat": 23.7115253,
+        "lon": 90.4111451,
+        "url": "www.dhaka.gov.bd",
+        "division_name": "Dhaka",
+        "division_bn": "ঢাকা",
+        "hierarchy_division": "Dhaka",
+        "hierarchy_district": "Dhaka",
+        "upazilas_count": 5
+      },
+      {
+        "id": "48",
+        "division_id": "6",
+        "name": "Munshiganj",
+        "bn_name": "মুন্সিগঞ্জ",
+        "lat": 23.5435742,
+        "lon": 90.5354327,
+        "url": "www.munshiganj.gov.bd",
+        "division_name": "Dhaka",
+        "division_bn": "ঢাকা",
+        "hierarchy_division": "Dhaka",
+        "hierarchy_district": "Munshiganj",
+        "upazilas_count": 6
+      },
+      {
+        "id": "49",
+        "division_id": "6",
+        "name": "Rajbari",
+        "bn_name": "রাজবাড়ী",
+        "lat": 23.7574305,
+        "lon": 89.6444665,
+        "url": "www.rajbari.gov.bd",
+        "division_name": "Dhaka",
+        "division_bn": "ঢাকা",
+        "hierarchy_division": "Dhaka",
+        "hierarchy_district": "Rajbari",
+        "upazilas_count": 5
+      },
+      {
+        "id": "50",
+        "division_id": "6",
+        "name": "Madaripur",
+        "bn_name": "মাদারীপুর",
+        "lat": 23.164102,
+        "lon": 90.1896805,
+        "url": "www.madaripur.gov.bd",
+        "division_name": "Dhaka",
+        "division_bn": "ঢাকা",
+        "hierarchy_division": "Dhaka",
+        "hierarchy_district": "Madaripur",
+        "upazilas_count": 5
+      },
+      {
+        "id": "51",
+        "division_id": "6",
+        "name": "Gopalganj",
+        "bn_name": "গোপালগঞ্জ",
+        "lat": 23.0050857,
+        "lon": 89.8266059,
+        "url": "www.gopalganj.gov.bd",
+        "division_name": "Dhaka",
+        "division_bn": "ঢাকা",
+        "hierarchy_division": "Dhaka",
+        "hierarchy_district": "Gopalganj",
+        "upazilas_count": 5
+      },
+      {
+        "id": "52",
+        "division_id": "6",
+        "name": "Faridpur",
+        "bn_name": "ফরিদপুর",
+        "lat": 23.6070822,
+        "lon": 89.8429406,
+        "url": "www.faridpur.gov.bd",
+        "division_name": "Dhaka",
+        "division_bn": "ঢাকা",
+        "hierarchy_division": "Dhaka",
+        "hierarchy_district": "Faridpur",
+        "upazilas_count": 9
+      },
+      {
+        "id": "53",
+        "division_id": "7",
+        "name": "Panchagarh",
+        "bn_name": "পঞ্চগড়",
+        "lat": 26.3411,
+        "lon": 88.5541606,
+        "url": "www.panchagarh.gov.bd",
+        "division_name": "Rangpur",
+        "division_bn": "রংপুর",
+        "hierarchy_division": "Rangpur",
+        "hierarchy_district": "Panchagarh",
+        "upazilas_count": 5
+      },
+      {
+        "id": "54",
+        "division_id": "7",
+        "name": "Dinajpur",
+        "bn_name": "দিনাজপুর",
+        "lat": 25.6217061,
+        "lon": 88.6354504,
+        "url": "www.dinajpur.gov.bd",
+        "division_name": "Rangpur",
+        "division_bn": "রংপুর",
+        "hierarchy_division": "Rangpur",
+        "hierarchy_district": "Dinajpur",
+        "upazilas_count": 13
+      },
+      {
+        "id": "55",
+        "division_id": "7",
+        "name": "Lalmonirhat",
+        "bn_name": "লালমনিরহাট",
+        "lat": 25.9165451,
+        "lon": 89.4532409,
+        "url": "www.lalmonirhat.gov.bd",
+        "division_name": "Rangpur",
+        "division_bn": "রংপুর",
+        "hierarchy_division": "Rangpur",
+        "hierarchy_district": "Lalmonirhat",
+        "upazilas_count": 5
+      },
+      {
+        "id": "56",
+        "division_id": "7",
+        "name": "Nilphamari",
+        "bn_name": "নীলফামারী",
+        "lat": 25.931794,
+        "lon": 88.856006,
+        "url": "www.nilphamari.gov.bd",
+        "division_name": "Rangpur",
+        "division_bn": "রংপুর",
+        "hierarchy_division": "Rangpur",
+        "hierarchy_district": "Nilphamari",
+        "upazilas_count": 6
+      },
+      {
+        "id": "57",
+        "division_id": "7",
+        "name": "Gaibandha",
+        "bn_name": "গাইবান্ধা",
+        "lat": 25.328751,
+        "lon": 89.528088,
+        "url": "www.gaibandha.gov.bd",
+        "division_name": "Rangpur",
+        "division_bn": "রংপুর",
+        "hierarchy_division": "Rangpur",
+        "hierarchy_district": "Gaibandha",
+        "upazilas_count": 7
+      },
+      {
+        "id": "58",
+        "division_id": "7",
+        "name": "Thakurgaon",
+        "bn_name": "ঠাকুরগাঁও",
+        "lat": 26.0336945,
+        "lon": 88.4616834,
+        "url": "www.thakurgaon.gov.bd",
+        "division_name": "Rangpur",
+        "division_bn": "রংপুর",
+        "hierarchy_division": "Rangpur",
+        "hierarchy_district": "Thakurgaon",
+        "upazilas_count": 5
+      },
+      {
+        "id": "59",
+        "division_id": "7",
+        "name": "Rangpur",
+        "bn_name": "রংপুর",
+        "lat": 25.7558096,
+        "lon": 89.244462,
+        "url": "www.rangpur.gov.bd",
+        "division_name": "Rangpur",
+        "division_bn": "রংপুর",
+        "hierarchy_division": "Rangpur",
+        "hierarchy_district": "Rangpur",
+        "upazilas_count": 8
+      },
+      {
+        "id": "60",
+        "division_id": "7",
+        "name": "Kurigram",
+        "bn_name": "কুড়িগ্রাম",
+        "lat": 25.805445,
+        "lon": 89.636174,
+        "url": "www.kurigram.gov.bd",
+        "division_name": "Rangpur",
+        "division_bn": "রংপুর",
+        "hierarchy_division": "Rangpur",
+        "hierarchy_district": "Kurigram",
+        "upazilas_count": 9
+      },
+      {
+        "id": "61",
+        "division_id": "8",
+        "name": "Sherpur",
+        "bn_name": "শেরপুর",
+        "lat": 25.0204933,
+        "lon": 90.0152966,
+        "url": "www.sherpur.gov.bd",
+        "division_name": "Mymensingh",
+        "division_bn": "ময়মনসিংহ",
+        "hierarchy_division": "Mymensingh",
+        "hierarchy_district": "Sherpur",
+        "upazilas_count": 5
+      },
+      {
+        "id": "62",
+        "division_id": "8",
+        "name": "Mymensingh",
+        "bn_name": "ময়মনসিংহ",
+        "lat": 24.746567,
+        "lon": 90.4072093,
+        "url": "www.mymensingh.gov.bd",
+        "division_name": "Mymensingh",
+        "division_bn": "ময়মনসিংহ",
+        "hierarchy_division": "Mymensingh",
+        "hierarchy_district": "Mymensingh",
+        "upazilas_count": 13
+      },
+      {
+        "id": "63",
+        "division_id": "8",
+        "name": "Jamalpur",
+        "bn_name": "জামালপুর",
+        "lat": 24.937533,
+        "lon": 89.937775,
+        "url": "www.jamalpur.gov.bd",
+        "division_name": "Mymensingh",
+        "division_bn": "ময়মনসিংহ",
+        "hierarchy_division": "Mymensingh",
+        "hierarchy_district": "Jamalpur",
+        "upazilas_count": 7
+      },
+      {
+        "id": "64",
+        "division_id": "8",
+        "name": "Netrokona",
+        "bn_name": "নেত্রকোণা",
+        "lat": 24.870955,
+        "lon": 90.727887,
+        "url": "www.netrokona.gov.bd",
+        "division_name": "Mymensingh",
+        "division_bn": "ময়মনসিংহ",
+        "hierarchy_division": "Mymensingh",
+        "hierarchy_district": "Netrokona",
+        "upazilas_count": 10
+      }
+    ]
+  }
+}

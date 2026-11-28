@@ -1,0 +1,1197 @@
+{
+  "generated_at": "2026-11-28T00:46:49.225Z",
+  "total_datasets": 42,
+  "datasets": [
+    {
+      "id": "bangla_ai_catalog",
+      "dataset_name": "Bangla AI & Machine Learning Research Datasets Catalog",
+      "country": "Bangladesh",
+      "category": "Bangla AI & Machine Learning",
+      "subcategory": "NLP, Speech & Computer Vision Hub",
+      "description": "Curated index of 18 premier open-source datasets for Bengali artificial intelligence research covering NLP corpora, speech recognition, machine translation, OCR, sentiment, and dialects.",
+      "source": "Hugging Face, BUET, SUST, AI4Bharat, and Mozilla Common Voice",
+      "source_url": "https://huggingface.co/models?language=bn",
+      "license": "Various Open-Source Licenses (MIT, CC-BY-4.0, Apache-2.0)",
+      "last_updated": "2026-11-20",
+      "record_count": 18,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "Bangla",
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "bangla_ai",
+      "json_path": "bangla_ai/bangla_ai_datasets_catalog.json",
+      "csv_path": "bangla_ai/bangla_ai_datasets_catalog.csv",
+      "json_size_kb": 19.5,
+      "csv_size_kb": 8.9,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/bangla_ai/bangla_ai_datasets_catalog.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/bangla_ai/bangla_ai_datasets_catalog.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/bangla_ai/bangla_ai_datasets_catalog.csv"
+    },
+    {
+      "id": "biodiversity_forest_cover",
+      "dataset_name": "Forest Land Classification & Area Coverage of Bangladesh",
+      "country": "Bangladesh",
+      "category": "Environment & Biodiversity",
+      "subcategory": "Forestry",
+      "description": "Distribution of Hill Forests, Natural Sundarbans, Inland Sal Forests, and Coastal Plantations with geographic area in hectares and forest types.",
+      "source": "Bangladesh Forest Department (BFD) & FAO National Forest Assessment",
+      "source_url": "https://bforest.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 4,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "biodiversity",
+      "json_path": "biodiversity/forest_cover_types.json",
+      "csv_path": "biodiversity/forest_cover_types.csv",
+      "json_size_kb": 1.2,
+      "csv_size_kb": 0.7,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/biodiversity/forest_cover_types.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/biodiversity/forest_cover_types.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/biodiversity/forest_cover_types.csv"
+    },
+    {
+      "id": "biodiversity_protected_areas",
+      "dataset_name": "National Parks and Wildlife Sanctuaries of Bangladesh (BFD)",
+      "country": "Bangladesh",
+      "category": "Environment & Biodiversity",
+      "subcategory": "Protected Areas",
+      "description": "Gazetted National Parks, Wildlife Sanctuaries, and Ramsar wetland reserves in Bangladesh with area in hectares, location, ecosystem type, and indicator wildlife species.",
+      "source": "Bangladesh Forest Department (BFD), Ministry of Environment, Forest and Climate Change",
+      "source_url": "https://bforest.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 11,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "biodiversity",
+      "json_path": "biodiversity/protected_areas_national_parks.json",
+      "csv_path": "biodiversity/protected_areas_national_parks.csv",
+      "json_size_kb": 3.9,
+      "csv_size_kb": 2,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/biodiversity/protected_areas_national_parks.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/biodiversity/protected_areas_national_parks.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/biodiversity/protected_areas_national_parks.csv"
+    },
+    {
+      "id": "biodiversity_red_list",
+      "dataset_name": "IUCN Bangladesh Red List Threatened Species Summary",
+      "country": "Bangladesh",
+      "category": "Environment & Biodiversity",
+      "subcategory": "Endangered Species",
+      "description": "Evaluation of extinction risk across Mammals, Birds, Reptiles, Amphibians, and Freshwater Fishes categorized under IUCN Red List criteria.",
+      "source": "IUCN Bangladesh & Department of Environment (DoE)",
+      "source_url": "https://www.iucn.org/bangladesh",
+      "license": "Creative Commons Attribution (CC-BY 4.0)",
+      "last_updated": "2026-11-20",
+      "record_count": 6,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "biodiversity",
+      "json_path": "biodiversity/iucn_red_list_summary.json",
+      "csv_path": "biodiversity/iucn_red_list_summary.csv",
+      "json_size_kb": 2.1,
+      "csv_size_kb": 0.7,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/biodiversity/iucn_red_list_summary.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/biodiversity/iucn_red_list_summary.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/biodiversity/iucn_red_list_summary.csv"
+    },
+    {
+      "id": "disasters_cyclone_shelters",
+      "dataset_name": "Coastal Multi-Purpose Cyclone Shelters & Capacity by District",
+      "country": "Bangladesh",
+      "category": "Rivers, Floods & Natural Disasters",
+      "subcategory": "Emergency Infrastructure",
+      "description": "Inventory of multi-purpose cyclone shelters, human sheltering capacity, and livestock safety mounds (Killa) across frontline vulnerable coastal districts.",
+      "source": "Department of Disaster Management (DDM), Ministry of Disaster Management and Relief",
+      "source_url": "https://modmr.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 9,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "District",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "disasters",
+      "json_path": "disasters/cyclone_shelters_by_district.json",
+      "csv_path": "disasters/cyclone_shelters_by_district.csv",
+      "json_size_kb": 2.1,
+      "csv_size_kb": 0.7,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/disasters/cyclone_shelters_by_district.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/disasters/cyclone_shelters_by_district.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/disasters/cyclone_shelters_by_district.csv"
+    },
+    {
+      "id": "disasters_historical_cyclones",
+      "dataset_name": "Catastrophic Historical Tropical Cyclones of Bangladesh (1970-2024)",
+      "country": "Bangladesh",
+      "category": "Rivers, Floods & Natural Disasters",
+      "subcategory": "Cyclones & Marine Disasters",
+      "description": "Historical chronicle of major severe cyclonic storms hitting the Bangladesh coast with landfall dates, peak wind speeds (km/h), storm surge heights (meters), and fatalities.",
+      "source": "Bangladesh Meteorological Department (BMD) & Ministry of Disaster Management and Relief (MoDMR)",
+      "source_url": "https://bmd.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 7,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "disasters",
+      "json_path": "disasters/historical_cyclones.json",
+      "csv_path": "disasters/historical_cyclones.csv",
+      "json_size_kb": 2.7,
+      "csv_size_kb": 1.3,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/disasters/historical_cyclones.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/disasters/historical_cyclones.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/disasters/historical_cyclones.csv"
+    },
+    {
+      "id": "disasters_major_rivers",
+      "dataset_name": "Major River Systems & Transboundary Basins of Bangladesh",
+      "country": "Bangladesh",
+      "category": "Rivers, Floods & Natural Disasters",
+      "subcategory": "Hydrography & River Networks",
+      "description": "Geographical and hydrological parameters of Bangladesh's primary rivers (Padma, Jamuna, Meghna, Teesta, Surma, Karnaphuli) with transboundary entry points and peak discharge.",
+      "source": "Bangladesh Water Development Board (BWDB) & Joint Rivers Commission (JRC)",
+      "source_url": "https://bwdb.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 10,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English",
+        "Bangla"
+      ],
+      "verification_status": "verified",
+      "category_dir": "disasters",
+      "json_path": "disasters/major_rivers.json",
+      "csv_path": "disasters/major_rivers.csv",
+      "json_size_kb": 3.7,
+      "csv_size_kb": 1.6,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/disasters/major_rivers.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/disasters/major_rivers.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/disasters/major_rivers.csv"
+    },
+    {
+      "id": "disasters_water_level_stations",
+      "dataset_name": "Critical River Water Level & Danger Level Monitoring Stations",
+      "country": "Bangladesh",
+      "category": "Rivers, Floods & Natural Disasters",
+      "subcategory": "Flood Early Warning",
+      "description": "Key flood forecasting stations across the Ganges, Brahmaputra, and Meghna basins with designated Danger Levels (m PWD) and Recorded Highest Flood Levels (RFL).",
+      "source": "Flood Forecasting and Warning Centre (FFWC), Bangladesh Water Development Board (BWDB)",
+      "source_url": "http://www.ffwc.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 8,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "Station-based",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "disasters",
+      "json_path": "disasters/water_level_stations.json",
+      "csv_path": "disasters/water_level_stations.csv",
+      "json_size_kb": 2,
+      "csv_size_kb": 0.7,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/disasters/water_level_stations.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/disasters/water_level_stations.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/disasters/water_level_stations.csv"
+    },
+    {
+      "id": "employment_bmet_country",
+      "dataset_name": "Overseas Employment Outflow by Destination Country (BMET)",
+      "country": "Bangladesh",
+      "category": "Employment",
+      "subcategory": "Migration & Overseas Workers",
+      "description": "Annual outflow of Bangladeshi migrant workers to major destination countries in the Middle East, Southeast Asia, and Europe.",
+      "source": "Bureau of Manpower, Employment and Training (BMET)",
+      "source_url": "http://www.bmet.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 10,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "International",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "employment",
+      "json_path": "employment/overseas_employment_by_country.json",
+      "csv_path": "employment/overseas_employment_by_country.csv",
+      "json_size_kb": 2.4,
+      "csv_size_kb": 0.9,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/employment/overseas_employment_by_country.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/overseas_employment_by_country.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/overseas_employment_by_country.csv"
+    },
+    {
+      "id": "employment_bmet_skills",
+      "dataset_name": "Overseas Migrant Workers by Skill Category (2018-2023)",
+      "country": "Bangladesh",
+      "category": "Employment",
+      "subcategory": "Migration & Skills",
+      "description": "Classification of overseas workers deployed through BMET into Professional, Skilled, Semi-Skilled, and Less-Skilled classifications.",
+      "source": "Bureau of Manpower, Employment and Training (BMET)",
+      "source_url": "http://www.bmet.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 6,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "employment",
+      "json_path": "employment/overseas_employment_by_skill.json",
+      "csv_path": "employment/overseas_employment_by_skill.csv",
+      "json_size_kb": 1,
+      "csv_size_kb": 0.3,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/employment/overseas_employment_by_skill.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/overseas_employment_by_skill.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/overseas_employment_by_skill.csv"
+    },
+    {
+      "id": "employment_bsco_occupations",
+      "dataset_name": "Bangladesh Standard Classification of Occupations (BSCO)",
+      "country": "Bangladesh",
+      "category": "Employment",
+      "subcategory": "Occupational Classification",
+      "description": "10 major occupational groups based on BSCO-12 with corresponding ISCO skill level mappings, employment counts, and common role titles.",
+      "source": "Bangladesh Bureau of Statistics (BBS) & ILO",
+      "source_url": "https://bbs.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 10,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "employment",
+      "json_path": "employment/bsco_occupations.json",
+      "csv_path": "employment/bsco_occupations.csv",
+      "json_size_kb": 2.6,
+      "csv_size_kb": 1.2,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/employment/bsco_occupations.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/bsco_occupations.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/bsco_occupations.csv"
+    },
+    {
+      "id": "employment_lfs_indicators",
+      "dataset_name": "Bangladesh Labor Force Survey (LFS) Key Indicators",
+      "country": "Bangladesh",
+      "category": "Employment",
+      "subcategory": "Labor Force",
+      "description": "Comprehensive national, gender, and urban-rural labor force indicators including working-age population, labor force participation, unemployment rate, and informal employment.",
+      "source": "Bangladesh Bureau of Statistics (BBS)",
+      "source_url": "https://bbs.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 9,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "employment",
+      "json_path": "employment/labor_force_key_indicators.json",
+      "csv_path": "employment/labor_force_key_indicators.csv",
+      "json_size_kb": 1.9,
+      "csv_size_kb": 0.7,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/employment/labor_force_key_indicators.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/labor_force_key_indicators.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/labor_force_key_indicators.csv"
+    },
+    {
+      "id": "employment_minimum_wages",
+      "dataset_name": "Official Minimum Wage Structures by Industry",
+      "country": "Bangladesh",
+      "category": "Employment",
+      "subcategory": "Wages & Labor Law",
+      "description": "Gazetted monthly minimum wage schedules across key industries including Readymade Garments (Grades 1 to 5), Tannery, Ship-breaking, Pharmaceuticals, Tea Gardens, and Security Services.",
+      "source": "Minimum Wage Board, Ministry of Labour and Employment (MoLE)",
+      "source_url": "https://mole.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 11,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "employment",
+      "json_path": "employment/minimum_wages_by_industry.json",
+      "csv_path": "employment/minimum_wages_by_industry.csv",
+      "json_size_kb": 4.3,
+      "csv_size_kb": 1.4,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/employment/minimum_wages_by_industry.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/minimum_wages_by_industry.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/minimum_wages_by_industry.csv"
+    },
+    {
+      "id": "employment_sector_wise",
+      "dataset_name": "Historical Sector-wise Employment Distribution (2010-2023)",
+      "country": "Bangladesh",
+      "category": "Employment",
+      "subcategory": "Economic Structure",
+      "description": "Percentage distribution and aggregate worker headcounts across Agriculture, Industry, and Services sectors over major LFS survey rounds.",
+      "source": "Bangladesh Bureau of Statistics (BBS)",
+      "source_url": "https://bbs.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 6,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "employment",
+      "json_path": "employment/sector_wise_employment.json",
+      "csv_path": "employment/sector_wise_employment.csv",
+      "json_size_kb": 0.9,
+      "csv_size_kb": 0.2,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/employment/sector_wise_employment.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/sector_wise_employment.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/sector_wise_employment.csv"
+    },
+    {
+      "id": "energy_distribution_utilities",
+      "dataset_name": "Electricity Distribution Utilities Coverage and Performance",
+      "country": "Bangladesh",
+      "category": "Energy & Utilities",
+      "subcategory": "Distribution & Grid",
+      "description": "Comparative operational metrics for BREB, DPDC, DESCO, NESCO, WZPDCL, and BPDB covering customer numbers, peak demand (MW), and system losses.",
+      "source": "Power Division, Ministry of Power, Energy and Mineral Resources",
+      "source_url": "https://powerdivision.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 6,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "energy",
+      "json_path": "energy/electricity_distribution_utilities.json",
+      "csv_path": "energy/electricity_distribution_utilities.csv",
+      "json_size_kb": 1.7,
+      "csv_size_kb": 0.8,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/energy/electricity_distribution_utilities.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/energy/electricity_distribution_utilities.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/energy/electricity_distribution_utilities.csv"
+    },
+    {
+      "id": "energy_fuel_mix",
+      "dataset_name": "National Power Generation Installed Capacity by Fuel Type",
+      "country": "Bangladesh",
+      "category": "Energy & Utilities",
+      "subcategory": "Fuel Mix",
+      "description": "Composition of national installed grid power capacity across Gas, Furnace Oil, Coal, Indian Cross-Border Imports, Hydro, and Renewables.",
+      "source": "Bangladesh Power Development Board (BPDB) & Power Division",
+      "source_url": "https://bpdb.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 7,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "energy",
+      "json_path": "energy/generation_fuel_mix.json",
+      "csv_path": "energy/generation_fuel_mix.csv",
+      "json_size_kb": 1.4,
+      "csv_size_kb": 0.7,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/energy/generation_fuel_mix.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/energy/generation_fuel_mix.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/energy/generation_fuel_mix.csv"
+    },
+    {
+      "id": "energy_natural_gas_fields",
+      "dataset_name": "Major Producing Natural Gas Fields of Bangladesh (Petrobangla)",
+      "country": "Bangladesh",
+      "category": "Energy & Utilities",
+      "subcategory": "Natural Gas Resources",
+      "description": "Daily natural gas extraction volumes (MMCFD), discovery years, and operating companies across primary gas fields in the Surma and Bengal basins.",
+      "source": "Bangladesh Oil, Gas and Mineral Corporation (Petrobangla)",
+      "source_url": "https://petrobangla.org.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 8,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "energy",
+      "json_path": "energy/natural_gas_fields.json",
+      "csv_path": "energy/natural_gas_fields.csv",
+      "json_size_kb": 2.4,
+      "csv_size_kb": 1,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/energy/natural_gas_fields.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/energy/natural_gas_fields.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/energy/natural_gas_fields.csv"
+    },
+    {
+      "id": "energy_power_plants",
+      "dataset_name": "Major Power Plants of Bangladesh & Generation Capacity",
+      "country": "Bangladesh",
+      "category": "Energy & Utilities",
+      "subcategory": "Power Generation",
+      "description": "Grid-connected thermal, combined cycle, coal, hydro, and nuclear power stations in Bangladesh with installed and derated capacity (MW), fuel type, and operator.",
+      "source": "Bangladesh Power Development Board (BPDB)",
+      "source_url": "https://bpdb.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 10,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "energy",
+      "json_path": "energy/power_plants.json",
+      "csv_path": "energy/power_plants.csv",
+      "json_size_kb": 3.5,
+      "csv_size_kb": 1.5,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/energy/power_plants.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/energy/power_plants.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/energy/power_plants.csv"
+    },
+    {
+      "id": "fisheries_fish_species",
+      "dataset_name": "Bangladesh Commercial & Indigenous Fish Species Catalog",
+      "country": "Bangladesh",
+      "category": "Fisheries",
+      "subcategory": "Biodiversity & Taxonomy",
+      "description": "Catalog of 40 prominent commercial, indigenous freshwater, and marine fish species in Bangladesh with scientific classification, habitat, and IUCN Bangladesh conservation status.",
+      "source": "Department of Fisheries (DoF) & IUCN Bangladesh",
+      "source_url": "https://fisheries.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 40,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "Bangla",
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "fisheries",
+      "json_path": "fisheries/fish_species.json",
+      "csv_path": "fisheries/fish_species.csv",
+      "json_size_kb": 13.1,
+      "csv_size_kb": 5.8,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/fisheries/fish_species.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/fisheries/fish_species.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/fisheries/fish_species.csv"
+    },
+    {
+      "id": "fisheries_production_division",
+      "dataset_name": "Fisheries Production by Administrative Division",
+      "country": "Bangladesh",
+      "category": "Fisheries",
+      "subcategory": "Production Statistics",
+      "description": "Annual fisheries harvest by 8 administrative divisions disaggregated by inland capture, inland culture, and marine sources in Metric Tons.",
+      "source": "Department of Fisheries (DoF) Yearbook of Fisheries Statistics / BBS",
+      "source_url": "https://fisheries.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 8,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "Division",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "fisheries",
+      "json_path": "fisheries/fisheries_production_by_division.json",
+      "csv_path": "fisheries/fisheries_production_by_division.csv",
+      "json_size_kb": 2,
+      "csv_size_kb": 0.7,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/fisheries/fisheries_production_by_division.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/fisheries/fisheries_production_by_division.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/fisheries/fisheries_production_by_division.csv"
+    },
+    {
+      "id": "fisheries_water_bodies",
+      "dataset_name": "Fisheries Resources and Water Body Areas of Bangladesh",
+      "country": "Bangladesh",
+      "category": "Fisheries",
+      "subcategory": "Water Resources",
+      "description": "Inventory of inland open water (rivers, beels, haors, floodplains) and closed culture waters (ponds, baors, coastal shrimp farms) with water area in hectares and average annual catch.",
+      "source": "Department of Fisheries (DoF) & Bangladesh Water Development Board (BWDB)",
+      "source_url": "https://fisheries.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 11,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "fisheries",
+      "json_path": "fisheries/water_bodies_resources.json",
+      "csv_path": "fisheries/water_bodies_resources.csv",
+      "json_size_kb": 2.5,
+      "csv_size_kb": 0.9,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/fisheries/water_bodies_resources.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/fisheries/water_bodies_resources.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/fisheries/water_bodies_resources.csv"
+    },
+    {
+      "id": "housing_city_corporations",
+      "dataset_name": "Bangladesh 12 City Corporations Profile & Census Metrics",
+      "country": "Bangladesh",
+      "category": "Housing & Urban Development",
+      "subcategory": "City Corporations",
+      "description": "Administrative profiles of all 12 City Corporations of Bangladesh including land area, ward count, Census 2022 population counts, and population density.",
+      "source": "Local Government Division (LGD) & Bangladesh Bureau of Statistics (BBS)",
+      "source_url": "https://lgd.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 12,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "City Corporation",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "housing",
+      "json_path": "housing/city_corporations.json",
+      "csv_path": "housing/city_corporations.csv",
+      "json_size_kb": 3.6,
+      "csv_size_kb": 1.2,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/housing/city_corporations.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/housing/city_corporations.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/housing/city_corporations.csv"
+    },
+    {
+      "id": "housing_structures",
+      "dataset_name": "Housing Structure Types & Sanitation Access by Division (Census 2022)",
+      "country": "Bangladesh",
+      "category": "Housing & Urban Development",
+      "subcategory": "Household & Housing Quality",
+      "description": "Distribution of dwelling structure types (Pucca, Semi-Pucca, Kutcha, Jhupri) along with piped water access and sanitary toilet coverage across 8 divisions.",
+      "source": "Population and Housing Census 2022, Bangladesh Bureau of Statistics (BBS)",
+      "source_url": "https://bbs.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 8,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "Division",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "housing",
+      "json_path": "housing/housing_structures_division.json",
+      "csv_path": "housing/housing_structures_division.csv",
+      "json_size_kb": 2.2,
+      "csv_size_kb": 0.5,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/housing/housing_structures_division.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/housing/housing_structures_division.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/housing/housing_structures_division.csv"
+    },
+    {
+      "id": "housing_urban_rural",
+      "dataset_name": "Urban and Rural Population Distribution by Division (Census 2022)",
+      "country": "Bangladesh",
+      "category": "Housing & Urban Development",
+      "subcategory": "Urbanization",
+      "description": "Urban and rural population counts, percentage urbanization rate, and sex ratio disaggregated by administrative division.",
+      "source": "Population and Housing Census 2022, Bangladesh Bureau of Statistics (BBS)",
+      "source_url": "https://bbs.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 8,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "Division",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "housing",
+      "json_path": "housing/urban_rural_population.json",
+      "csv_path": "housing/urban_rural_population.csv",
+      "json_size_kb": 1.9,
+      "csv_size_kb": 0.5,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/housing/urban_rural_population.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/housing/urban_rural_population.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/housing/urban_rural_population.csv"
+    },
+    {
+      "id": "infrastructure_bridges_tunnels",
+      "dataset_name": "Major Landmark Bridges and Underwater Tunnels of Bangladesh",
+      "country": "Bangladesh",
+      "category": "Roads & Infrastructure",
+      "subcategory": "Bridges & Tunnels",
+      "description": "Technical specifications and operational data for Bangladesh's signature bridges and tunnels (Padma Bridge, Jamuna Bridge, Karnaphuli Tunnel, Mukterpur, Payra, Rupsha).",
+      "source": "Bangladesh Bridge Authority (BBA) & Roads and Highways Department (RHD)",
+      "source_url": "https://bba.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 8,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "infrastructure",
+      "json_path": "infrastructure/major_bridges_tunnels.json",
+      "csv_path": "infrastructure/major_bridges_tunnels.csv",
+      "json_size_kb": 3.2,
+      "csv_size_kb": 1.5,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/infrastructure/major_bridges_tunnels.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/major_bridges_tunnels.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/major_bridges_tunnels.csv"
+    },
+    {
+      "id": "infrastructure_national_highways",
+      "dataset_name": "Bangladesh National Highways Network (RHD)",
+      "country": "Bangladesh",
+      "category": "Roads & Infrastructure",
+      "subcategory": "Highways",
+      "description": "Inventory of primary national highways (N1 through N8) designated by the Roads and Highways Department with route alignments, lengths in km, and lane configurations.",
+      "source": "Roads and Highways Department (RHD), Ministry of Road Transport and Bridges",
+      "source_url": "https://rhd.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 8,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "infrastructure",
+      "json_path": "infrastructure/national_highways.json",
+      "csv_path": "infrastructure/national_highways.csv",
+      "json_size_kb": 3.1,
+      "csv_size_kb": 1.8,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/infrastructure/national_highways.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/national_highways.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/national_highways.csv"
+    },
+    {
+      "id": "infrastructure_ports",
+      "dataset_name": "Seaports, Major River Ports, and Land Ports Directory",
+      "country": "Bangladesh",
+      "category": "Roads & Infrastructure",
+      "subcategory": "Ports & Connectivity",
+      "description": "Operational directory of international maritime seaports (Chattogram, Mongla, Payra, Matarbari), inland river ports (BIWTA), and primary trade land ports (BLPA).",
+      "source": "Chittagong Port Authority (CPA), BIWTA, and Bangladesh Land Port Authority (BLPA)",
+      "source_url": "https://cpa.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 10,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "infrastructure",
+      "json_path": "infrastructure/ports_terminals.json",
+      "csv_path": "infrastructure/ports_terminals.csv",
+      "json_size_kb": 3.6,
+      "csv_size_kb": 1.8,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/infrastructure/ports_terminals.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/ports_terminals.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/ports_terminals.csv"
+    },
+    {
+      "id": "infrastructure_railways",
+      "dataset_name": "Bangladesh Railway Network Track Infrastructure",
+      "country": "Bangladesh",
+      "category": "Roads & Infrastructure",
+      "subcategory": "Railways",
+      "description": "Track gauge breakdown, route kilometer length, divisional structure, and station counts across East and West operational railway zones.",
+      "source": "Bangladesh Railway (BR) Information Book",
+      "source_url": "https://railway.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 2,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "infrastructure",
+      "json_path": "infrastructure/railway_network_zones.json",
+      "csv_path": "infrastructure/railway_network_zones.csv",
+      "json_size_kb": 0.7,
+      "csv_size_kb": 0.4,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/infrastructure/railway_network_zones.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/railway_network_zones.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/railway_network_zones.csv"
+    },
+    {
+      "id": "livestock_population",
+      "dataset_name": "Livestock and Poultry Population by Division",
+      "country": "Bangladesh",
+      "category": "Livestock",
+      "subcategory": "Population Census",
+      "description": "Population count of cattle, buffalo, goat, sheep, fowl/chicken, and duck across 8 administrative divisions of Bangladesh.",
+      "source": "Department of Livestock Services (DLS), Ministry of Fisheries & Livestock / BBS Agriculture Census",
+      "source_url": "https://dls.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 8,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "Division",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "livestock",
+      "json_path": "livestock/livestock_poultry_population.json",
+      "csv_path": "livestock/livestock_poultry_population.csv",
+      "json_size_kb": 1.4,
+      "csv_size_kb": 0.5,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/livestock/livestock_poultry_population.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/livestock/livestock_poultry_population.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/livestock/livestock_poultry_population.csv"
+    },
+    {
+      "id": "livestock_production_trends",
+      "dataset_name": "National Dairy, Meat and Egg Production Trends (2018-2024)",
+      "country": "Bangladesh",
+      "category": "Livestock",
+      "subcategory": "Production & Food Security",
+      "description": "Historical time-series of national milk (lakh MT), meat (lakh MT), and egg (crore nos) production vs domestic demand benchmarks.",
+      "source": "Department of Livestock Services (DLS) Annual Report",
+      "source_url": "https://dls.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 6,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "livestock",
+      "json_path": "livestock/dairy_meat_egg_production.json",
+      "csv_path": "livestock/dairy_meat_egg_production.csv",
+      "json_size_kb": 1.6,
+      "csv_size_kb": 0.4,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/livestock/dairy_meat_egg_production.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/livestock/dairy_meat_egg_production.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/livestock/dairy_meat_egg_production.csv"
+    },
+    {
+      "id": "trade_balance_trends",
+      "dataset_name": "Bangladesh Macro Trade Balance & Remittance Series",
+      "country": "Bangladesh",
+      "category": "Trade & International Commerce",
+      "subcategory": "Macro Trade",
+      "description": "Annual time series of merchandise exports, imports, trade deficit, remittance receipts, and current account balances in Million USD.",
+      "source": "Export Promotion Bureau (EPB) & Bangladesh Bank Statistics Department",
+      "source_url": "https://epb.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 6,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "trade",
+      "json_path": "trade/trade_balance_trends.json",
+      "csv_path": "trade/trade_balance_trends.csv",
+      "json_size_kb": 1.7,
+      "csv_size_kb": 0.5,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/trade/trade_balance_trends.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/trade_balance_trends.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/trade_balance_trends.csv"
+    },
+    {
+      "id": "trade_epz_performance",
+      "dataset_name": "Bangladesh Export Processing Zones (EPZ) Operational Profile",
+      "country": "Bangladesh",
+      "category": "Trade & International Commerce",
+      "subcategory": "Special Economic Zones",
+      "description": "Operational statistics of 8 national EPZs governed by BEPZA: land area (acres), operating foreign/joint-venture enterprises, cumulative investment, export volume, and direct employment.",
+      "source": "Bangladesh Export Processing Zones Authority (BEPZA)",
+      "source_url": "https://bepza.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 8,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "trade",
+      "json_path": "trade/epz_performance.json",
+      "csv_path": "trade/epz_performance.csv",
+      "json_size_kb": 2.3,
+      "csv_size_kb": 0.7,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/trade/epz_performance.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/epz_performance.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/epz_performance.csv"
+    },
+    {
+      "id": "trade_export_commodities",
+      "dataset_name": "Major Merchandise Export Commodities by HS Chapter",
+      "country": "Bangladesh",
+      "category": "Trade & International Commerce",
+      "subcategory": "Export Products",
+      "description": "Composition of Bangladesh export basket disaggregated by Harmonized System (HS) chapters (Knitwear, Woven, Jute, Leather, Frozen Seafood, Pharmaceuticals) with export earnings.",
+      "source": "Export Promotion Bureau (EPB), Ministry of Commerce",
+      "source_url": "https://epb.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 9,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "National",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "trade",
+      "json_path": "trade/export_commodities_hs.json",
+      "csv_path": "trade/export_commodities_hs.csv",
+      "json_size_kb": 2.5,
+      "csv_size_kb": 1,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/trade/export_commodities_hs.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/export_commodities_hs.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/export_commodities_hs.csv"
+    },
+    {
+      "id": "trade_export_destinations",
+      "dataset_name": "Country-wise Export Destinations & Trade Regimes",
+      "country": "Bangladesh",
+      "category": "Trade & International Commerce",
+      "subcategory": "Export Markets",
+      "description": "Top trading partner destinations for Bangladesh exports (USA, Germany, UK, Spain, France, Japan, India) with trade volumes and prevailing tariff preferences (EBA/GSP/SAFTA).",
+      "source": "Export Promotion Bureau (EPB)",
+      "source_url": "https://epb.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "last_updated": "2026-11-20",
+      "record_count": 11,
+      "format": [
+        "JSON",
+        "CSV"
+      ],
+      "geographic_coverage": "International",
+      "language": [
+        "English"
+      ],
+      "verification_status": "verified",
+      "category_dir": "trade",
+      "json_path": "trade/export_destinations.json",
+      "csv_path": "trade/export_destinations.csv",
+      "json_size_kb": 2.4,
+      "csv_size_kb": 0.8,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/trade/export_destinations.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/export_destinations.json",
+      "raw_csv_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/export_destinations.csv"
+    },
+    {
+      "id": "core_geography_divisions",
+      "dataset_name": "Bangladesh 8 Administrative Divisions",
+      "category": "Geography & GIS",
+      "category_dir": "geography",
+      "subcategory": "Administrative Boundaries",
+      "description": "Official 8 administrative divisions of Bangladesh with Bengali names and government portal URLs.",
+      "source": "Cabinet Division & Bangladesh National Portal",
+      "source_url": "https://bangladesh.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "record_count": 8,
+      "format": [
+        "JSON"
+      ],
+      "geographic_coverage": "National",
+      "verification_status": "verified",
+      "json_path": "geography/divisions.json",
+      "json_size_kb": 1,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/geography/divisions.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/geography/divisions.json"
+    },
+    {
+      "id": "core_geography_districts",
+      "dataset_name": "Bangladesh 64 Districts with Coordinates",
+      "category": "Geography & GIS",
+      "category_dir": "geography",
+      "subcategory": "Districts & GIS",
+      "description": "All 64 districts mapped with latitude/longitude coordinates, Bengali names, division links, and official portals.",
+      "source": "Bangladesh National Portal & GeoBoundaries",
+      "source_url": "https://bangladesh.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "record_count": 64,
+      "format": [
+        "JSON"
+      ],
+      "geographic_coverage": "District",
+      "verification_status": "verified",
+      "json_path": "geography/districts.json",
+      "json_size_kb": 17.7,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/geography/districts.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/geography/districts.json"
+    },
+    {
+      "id": "core_geography_city_corporations",
+      "dataset_name": "City Corporations Directory (GIS)",
+      "category": "Geography & GIS",
+      "category_dir": "geography",
+      "subcategory": "Urban Administration",
+      "description": "Structured directory of Bangladesh City Corporations with administrative metadata.",
+      "source": "Local Government Division (LGD)",
+      "source_url": "https://lgd.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "record_count": 12,
+      "format": [
+        "JSON"
+      ],
+      "geographic_coverage": "City Corporation",
+      "verification_status": "verified",
+      "json_path": "geography/city_corporations.json",
+      "json_size_kb": 3.1,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/geography/city_corporations.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/geography/city_corporations.json"
+    },
+    {
+      "id": "core_banking_banks",
+      "dataset_name": "Scheduled Banks of Bangladesh",
+      "category": "Banking & Finance",
+      "category_dir": "banking",
+      "subcategory": "Central & Scheduled Banks",
+      "description": "Comprehensive directory of scheduled banks operating in Bangladesh regulated by Bangladesh Bank.",
+      "source": "Bangladesh Bank",
+      "source_url": "https://www.bb.org.bd/",
+      "license": "Open Public Data",
+      "record_count": 62,
+      "format": [
+        "JSON"
+      ],
+      "geographic_coverage": "National",
+      "verification_status": "verified",
+      "json_path": "banking/banks.json",
+      "json_size_kb": 9.1,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/banking/banks.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/banking/banks.json"
+    },
+    {
+      "id": "core_banking_mfs",
+      "dataset_name": "Mobile Financial Services (MFS) Providers",
+      "category": "Banking & Finance",
+      "category_dir": "banking",
+      "subcategory": "Digital Finance",
+      "description": "Licensed Mobile Financial Service providers (bKash, Nagad, Rocket, etc.) and operator details.",
+      "source": "Bangladesh Bank Payment Systems Department",
+      "source_url": "https://www.bb.org.bd/",
+      "license": "Open Public Data",
+      "record_count": 13,
+      "format": [
+        "JSON"
+      ],
+      "geographic_coverage": "National",
+      "verification_status": "verified",
+      "json_path": "banking/mfs_providers.json",
+      "json_size_kb": 2,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/banking/mfs_providers.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/banking/mfs_providers.json"
+    },
+    {
+      "id": "core_economy_gdp",
+      "dataset_name": "GDP & Economic Growth Indicators (BBS)",
+      "category": "Economy & Macro",
+      "category_dir": "economy",
+      "subcategory": "National Accounts",
+      "description": "Official Bangladesh Bureau of Statistics (BBS) GDP growth and macro release datasets.",
+      "source": "Bangladesh Bureau of Statistics (BBS)",
+      "source_url": "https://bbs.gov.bd/",
+      "license": "Open Government Data Bangladesh",
+      "record_count": 3,
+      "format": [
+        "JSON"
+      ],
+      "geographic_coverage": "National",
+      "verification_status": "verified",
+      "json_path": "economy/macro_indicators/gdp_and_growth.json",
+      "json_size_kb": 0.8,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/economy/macro_indicators/gdp_and_growth.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/economy/macro_indicators/gdp_and_growth.json"
+    },
+    {
+      "id": "core_islamic_surahs",
+      "dataset_name": "Quran Surahs Catalog",
+      "category": "Islamic Knowledge",
+      "category_dir": "Islamic",
+      "subcategory": "Quran Metadata",
+      "description": "Structured catalog of all 114 Surahs of the Holy Quran with revelation type, ayah counts, and titles.",
+      "source": "Community Open Islamic Archive",
+      "source_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/Islamic",
+      "license": "MIT",
+      "record_count": 114,
+      "format": [
+        "JSON"
+      ],
+      "geographic_coverage": "Global",
+      "verification_status": "verified",
+      "json_path": "Islamic/surahs_catalog.json",
+      "json_size_kb": 24.9,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/Islamic/surahs_catalog.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Islamic/surahs_catalog.json"
+    },
+    {
+      "id": "core_islamic_hadith",
+      "dataset_name": "Hadith Books Catalog",
+      "category": "Islamic Knowledge",
+      "category_dir": "Islamic",
+      "subcategory": "Hadith Collections",
+      "description": "Catalog of major Hadith compilations with book indexes and chapter counts.",
+      "source": "Community Open Islamic Archive",
+      "source_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/Islamic",
+      "license": "MIT",
+      "record_count": 6,
+      "format": [
+        "JSON"
+      ],
+      "geographic_coverage": "Global",
+      "verification_status": "verified",
+      "json_path": "Islamic/hadith_books_catalog.json",
+      "json_size_kb": 5.4,
+      "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/blob/main/Islamic/hadith_books_catalog.json",
+      "raw_json_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Islamic/hadith_books_catalog.json"
+    }
+  ]
+}

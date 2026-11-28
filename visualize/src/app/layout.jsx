@@ -1,44 +1,39 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'Bangladesh Biggest Public Database — National Open Data Portal & Bangla AI Hub',
+  title: 'Bangladesh Biggest Public Database — National Statistics, Open Data & Bangla AI Hub',
   description:
-    'Explore 32 national open data categories, 53,700+ files, 494 Upazilas, interactive National Analytics, 18 Bangla AI & ML benchmarks, 93.9K+ Land Khatians & 2.33 TB Mouza Maps.',
+    'Explore 32 national open data categories, structured sub-categories, live national statistics, 494 Upazilas, 18 Bangla AI & ML benchmarks, and 93.9K+ Land Khatians directly inside one interactive portal.',
   keywords: [
     'Bangladesh Open Data',
     'Bangladesh Public Database',
+    'Bangladesh Statistics',
     'Bangla AI Datasets',
     'Bangladesh GIS',
     'Upazila Explorer',
     'Mouza Maps',
     'BBS Statistics',
   ],
-  openGraph: {
-    title: 'Bangladesh Biggest Public Database — National Open Data Portal',
-    description:
-      '32 categorized open data repositories, 494 Upazilas, National Analytics, Bangla AI Hub & 2.33 TB Google Drive Archive.',
-    type: 'website',
-  },
 };
 
 const themeInitScript = `
   (function() {
     try {
-      var saved = localStorage.getItem('bd_theme');
-      if (saved === 'light') {
-        document.documentElement.classList.remove('dark');
-      } else {
+      var saved = localStorage.getItem('bd_theme_mode');
+      if (saved === 'dark') {
         document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
       }
     } catch (e) {
-      document.documentElement.classList.add('dark');
+      document.documentElement.classList.remove('dark');
     }
   })();
 `;
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="dark" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -48,7 +43,7 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
         />
       </head>
-      <body className="bg-[#F8FAF9] text-slate-900 dark:bg-[#060A09] dark:text-zinc-100 font-sans antialiased selection:bg-emerald-500/20 selection:text-emerald-700 dark:selection:text-emerald-300">
+      <body className="bg-[#F8FAFC] text-slate-900 dark:bg-[#060A09] dark:text-zinc-100 font-sans antialiased selection:bg-emerald-500/20 selection:text-emerald-700 dark:selection:text-emerald-300">
         {children}
       </body>
     </html>

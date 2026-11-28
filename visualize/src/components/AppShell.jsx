@@ -5,22 +5,11 @@ import {
   Search,
   Sun,
   Moon,
-  HardDrive,
-  Database,
-  ExternalLink,
   RefreshCw,
   Menu,
   X,
-  FileText,
 } from 'lucide-react';
-import {
-  DRIVE_ROOT_URL,
-  EBOOK_LIBRARY_URL,
-  GITHUB_REPO_URL,
-  MAPS_DRIVE_ROOT_URL,
-  MOUZAMAP_PORTAL_URL,
-  NAV_ITEMS,
-} from '../lib/constants';
+import { NAV_ITEMS } from '../lib/constants';
 import { slugify, formatNumber } from '../lib/formatters';
 import HomeView from './HomeView';
 import CatalogView from './CatalogView';
@@ -39,7 +28,7 @@ export default function AppShell() {
   const [loading, setLoading] = useState(true);
 
   const [activeView, setActiveView] = useState('home');
-  const [catalogFilter, setCatalogFilter] = useState('');
+  const [catalogTarget, setCatalogTarget] = useState({ category: '', subcategory: '' });
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   // Upazila Explorer state
@@ -59,22 +48,23 @@ export default function AppShell() {
   const [activeModalItem, setActiveModalItem] = useState(null);
   const [previewDataset, setPreviewDataset] = useState(null);
 
-  // Theme
-  const [isDark, setIsDark] = useState(true);
+  // Default White / Light Mode
+  const [isDark, setIsDark] = useState(false);
 
   useEffect(() => {
-    const saved = typeof window !== 'undefined' ? window.localStorage.getItem('bd_theme') : null;
-    if (saved) setIsDark(saved === 'dark');
+    const saved = typeof window !== 'undefined' ? window.localStorage.getItem('bd_theme_mode') : null;
+    if (saved === 'dark') setIsDark(true);
+    else setIsDark(false);
   }, []);
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
     if (isDark) {
       document.documentElement.classList.add('dark');
-      window.localStorage.setItem('bd_theme', 'dark');
+      window.localStorage.setItem('bd_theme_mode', 'dark');
     } else {
       document.documentElement.classList.remove('dark');
-      window.localStorage.setItem('bd_theme', 'light');
+      window.localStorage.setItem('bd_theme_mode', 'light');
     }
   }, [isDark]);
 
@@ -188,14 +178,14 @@ export default function AppShell() {
     [overview]
   );
 
-  const handleSelectCategory = useCallback((catName) => {
-    setCatalogFilter(catName || '');
+  const handleOpenCategory = useCallback((catName, subCatId = '') => {
+    setCatalogTarget({ category: catName || '', subcategory: subCatId || '' });
     setActiveView('catalog');
+    setMobileMenuOpen(false);
     if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
   const handleNavigate = useCallback((view) => {
-    if (view !== 'catalog') setCatalogFilter('');
     setActiveView(view);
     setMobileMenuOpen(false);
     if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -203,22 +193,22 @@ export default function AppShell() {
 
   if (loading || !overview) {
     return (
-      <div className="min-h-screen bg-[#F8FAF9] dark:bg-[#060A09] flex flex-col items-center justify-center text-slate-700 dark:text-zinc-300 px-4 text-center">
-        <RefreshCw className="w-10 h-10 animate-spin text-emerald-500 mb-4" />
+      <div className="min-h-screen bg-[#F8FAFC] dark:bg-[#060A09] flex flex-col items-center justify-center text-slate-700 dark:text-zinc-300 px-4 text-center">
+        <RefreshCw className="w-10 h-10 animate-spin text-emerald-600 dark:text-emerald-400 mb-4" />
         <h2 className="text-xl font-display font-bold text-slate-900 dark:text-white">
           Loading Bangladesh Public Database...
         </h2>
         <p className="text-xs sm:text-sm text-slate-500 dark:text-zinc-400 mt-1">
-          Initializing 32 categories, 494 upazilas &amp; national analytics
+          Initializing 32 categories, sub-categories, 494 upazilas &amp; national statistics
         </p>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-[#F8FAF9] dark:bg-[#060A09] text-slate-900 dark:text-zinc-100 flex flex-col">
+    <div className="min-h-screen bg-[#F8FAFC] dark:bg-[#060A09] text-slate-900 dark:text-zinc-100 flex flex-col">
       {/* Sticky Glassmorphic Header */}
-      <header className="sticky top-0 z-40 glass-header bg-white/85 dark:bg-[#060A09]/85 border-b border-slate-200/80 dark:border-[#1B2A24]">
+      <header className="sticky top-0 z-40 glass-header bg-white/90 dark:bg-[#060A09]/85 border-b border-slate-200 dark:border-[#1B2A24]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
           {/* Brand */}
           <button
@@ -233,13 +223,13 @@ export default function AppShell() {
                 Bangladesh Public Database
               </div>
               <div className="text-[10px] font-mono text-slate-500 dark:text-zinc-400 hidden sm:block">
-                {overview.stats?.total_categories || 32} Categories • 494 Upazilas • 2.33 TB Archive
+                {overview.stats?.total_categories || 32} Categories • {overview.stats?.total_subcategories || 130}+ Sub-Categories • 494 Upazilas
               </div>
             </div>
           </button>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-1 bg-slate-100/90 dark:bg-[#0D1412] p-1 rounded-xl border border-slate-200/80 dark:border-[#1B2A24]">
+          <nav className="hidden lg:flex items-center gap-1 bg-slate-100 dark:bg-[#0D1412] p-1 rounded-xl border border-slate-200 dark:border-[#1B2A24]">
             {NAV_ITEMS.map((item) => {
               const active = activeView === item.id;
               return (
@@ -258,46 +248,36 @@ export default function AppShell() {
             })}
           </nav>
 
-          {/* Right Controls */}
+          {/* Right Controls: Search & Theme Toggle */}
           <div className="flex items-center gap-2">
             <button
               onClick={() => setSearchOpen(true)}
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-[#0D1412] dark:hover:bg-[#16231F] border border-slate-200 dark:border-[#1B2A24] text-xs font-semibold text-slate-700 dark:text-zinc-300 transition-colors"
               title="Global Search (Ctrl+K)"
             >
-              <Search className="w-3.5 h-3.5 text-emerald-500" />
+              <Search className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
               <span className="hidden sm:inline">Search</span>
               <kbd className="hidden md:inline px-1.5 py-0.5 rounded text-[10px] font-mono bg-white dark:bg-[#060A09] border border-slate-200 dark:border-zinc-800 text-slate-500">
                 ⌘K
               </kbd>
             </button>
 
-            <a
-              href={overview.stats?.drive_root_url || DRIVE_ROOT_URL}
-              target="_blank"
-              rel="noreferrer"
-              className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 text-xs font-bold transition-colors"
-            >
-              <HardDrive className="w-3.5 h-3.5" />
-              <span className="hidden xl:inline">Drive</span>
-            </a>
-
-            <a
-              href={GITHUB_REPO_URL}
-              target="_blank"
-              rel="noreferrer"
-              className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-[#0D1412] dark:hover:bg-[#16231F] text-slate-700 dark:text-zinc-200 border border-slate-200 dark:border-[#1B2A24] text-xs font-bold transition-colors"
-            >
-              <Database className="w-3.5 h-3.5" />
-              <span className="hidden xl:inline">GitHub</span>
-            </a>
-
             <button
               onClick={() => setIsDark(!isDark)}
               aria-label="Toggle color theme"
-              className="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-[#0D1412] dark:hover:bg-[#16231F] border border-slate-200 dark:border-[#1B2A24] text-slate-700 dark:text-zinc-200 transition-colors"
+              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-[#0D1412] dark:hover:bg-[#16231F] border border-slate-200 dark:border-[#1B2A24] text-xs font-semibold text-slate-700 dark:text-zinc-200 transition-colors"
             >
-              {isDark ? <Sun className="w-4 h-4 text-amber-400" /> : <Moon className="w-4 h-4 text-slate-700" />}
+              {isDark ? (
+                <>
+                  <Sun className="w-4 h-4 text-amber-400" />
+                  <span className="hidden xl:inline">Light</span>
+                </>
+              ) : (
+                <>
+                  <Moon className="w-4 h-4 text-slate-700" />
+                  <span className="hidden xl:inline">Dark</span>
+                </>
+              )}
             </button>
 
             <button
@@ -340,16 +320,17 @@ export default function AppShell() {
             onNavigate={handleNavigate}
             onOpenSearch={() => setSearchOpen(true)}
             onJumpToUpazila={jumpToUpazila}
-            onSelectCategory={handleSelectCategory}
+            onOpenCategory={handleOpenCategory}
           />
         )}
 
         {activeView === 'catalog' && (
           <CatalogView
             overview={overview}
-            datasetsCatalog={datasetsCatalog}
-            initialCategoryFilter={catalogFilter}
-            onPreviewDataset={setPreviewDataset}
+            analyticsBundle={analyticsBundle}
+            initialCategory={catalogTarget.category}
+            initialSubcategory={catalogTarget.subcategory}
+            onOpenUpazilaExplorer={() => handleNavigate('explorer')}
           />
         )}
 
@@ -387,7 +368,7 @@ export default function AppShell() {
         )}
       </main>
 
-      {/* Rich Footer */}
+      {/* In-Website Footer */}
       <footer className="border-t border-slate-200 dark:border-[#1B2A24] bg-white dark:bg-[#060A09] mt-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 md:grid-cols-4 gap-6 text-xs">
           <div className="md:col-span-2 space-y-2">
@@ -396,13 +377,13 @@ export default function AppShell() {
               Bangladesh Biggest Public Database
             </div>
             <p className="text-slate-500 dark:text-zinc-400 max-w-md leading-relaxed">
-              Community-maintained national open data portal aggregating {overview.stats?.total_categories || 32} categories, {formatNumber(overview.stats?.total_repo_files || 53718)} structured files, 494 Upazila directories, and a 2.33 TB Google Drive archive under the MIT License.
+              Interactive open data portal featuring {overview.stats?.total_categories || 32} national categories, {overview.stats?.total_subcategories || 130}+ structured sub-categories, {formatNumber(overview.stats?.total_repo_files || 53718)} files, and 494 Upazila directories — browsable right inside this website.
             </p>
           </div>
 
           <div className="space-y-2">
             <div className="font-bold text-slate-900 dark:text-white uppercase tracking-wider text-[11px]">
-              Explore Portal
+              Explore Inside Portal
             </div>
             <div className="flex flex-col gap-1.5 text-slate-600 dark:text-zinc-400">
               {NAV_ITEMS.map((item) => (
@@ -419,24 +400,18 @@ export default function AppShell() {
 
           <div className="space-y-2">
             <div className="font-bold text-slate-900 dark:text-white uppercase tracking-wider text-[11px]">
-              Ecosystem &amp; Mirrors
+              Quick Categories
             </div>
             <div className="flex flex-col gap-1.5 text-slate-600 dark:text-zinc-400">
-              <a href={GITHUB_REPO_URL} target="_blank" rel="noreferrer" className="hover:text-emerald-500 inline-flex items-center gap-1">
-                GitHub Repository <ExternalLink className="w-3 h-3" />
-              </a>
-              <a href={DRIVE_ROOT_URL} target="_blank" rel="noreferrer" className="hover:text-emerald-500 inline-flex items-center gap-1">
-                Google Drive Mirror <ExternalLink className="w-3 h-3" />
-              </a>
-              <a href={MAPS_DRIVE_ROOT_URL} target="_blank" rel="noreferrer" className="hover:text-emerald-500 inline-flex items-center gap-1">
-                2.33 TB Mouza Maps <ExternalLink className="w-3 h-3" />
-              </a>
-              <a href={MOUZAMAP_PORTAL_URL} target="_blank" rel="noreferrer" className="hover:text-emerald-500 inline-flex items-center gap-1">
-                free.mouzamap.tech <ExternalLink className="w-3 h-3" />
-              </a>
-              <a href={EBOOK_LIBRARY_URL} target="_blank" rel="noreferrer" className="hover:text-emerald-500 inline-flex items-center gap-1">
-                <FileText className="w-3 h-3" /> Bangladesh eBook Library <ExternalLink className="w-3 h-3" />
-              </a>
+              {['energy', 'trade', 'education', 'healthcare', 'banking', 'bangla_ai'].map((cat) => (
+                <button
+                  key={cat}
+                  onClick={() => handleOpenCategory(cat)}
+                  className="text-left hover:text-emerald-600 dark:hover:text-emerald-400 capitalize transition-colors"
+                >
+                  {cat.replace('_', ' ')}
+                </button>
+              ))}
             </div>
           </div>
         </div>
@@ -450,7 +425,7 @@ export default function AppShell() {
         analyticsBundle={analyticsBundle}
         searchIndex={searchIndex}
         searchIndexLoading={searchIndexLoading}
-        onSelectCategory={handleSelectCategory}
+        onSelectCategory={(catName) => handleOpenCategory(catName)}
         onJumpToUpazila={jumpToUpazila}
         onSelectAIHub={() => handleNavigate('ai-hub')}
         onOpenEntityModal={setActiveModalItem}

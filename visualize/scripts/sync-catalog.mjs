@@ -7,6 +7,7 @@ const __dirname = path.dirname(__filename)
 const VISUALIZE_DIR = path.resolve(__dirname, '..')
 const REPO_ROOT = path.resolve(VISUALIZE_DIR, '..')
 const PUBLIC_DATA_DIR = path.join(VISUALIZE_DIR, 'public', 'data')
+const CATEGORIES_OUT_DIR = path.join(PUBLIC_DATA_DIR, 'categories')
 
 const GITHUB_REPO = 'https://github.com/salman-anik/Bangladesh-Biggest-Public-Database'
 const GITHUB_RAW_BASE = 'https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main'
@@ -33,6 +34,16 @@ const NEW_CATEGORIES = new Set([
   'housing',
   'biodiversity',
   'bangla_ai',
+])
+
+const UPAZILA_INDEXED_CATEGORIES = new Set([
+  'education',
+  'healthcare',
+  'banking',
+  'emergency',
+  'geography',
+  'land',
+  'governance',
 ])
 
 const CATEGORY_META = {
@@ -154,7 +165,7 @@ const CATEGORY_META = {
   land: {
     title: 'Land Khatians & 2.33 TB Maps',
     domain: 'Geography & Land',
-    description: '93,953+ digitized survey Khatians (CS/SA/RS/BS), 171K+ Mouzas & 226K+ Mouza Maps (2.33 TB Google Drive archive).',
+    description: '93,953+ digitized survey Khatians (CS/SA/RS/BS), 171K+ Mouzas & 226K+ Mouza Maps (2.33 TB archive).',
   },
   law: {
     title: 'Law & Constitution',
@@ -196,6 +207,101 @@ const CATEGORY_META = {
     domain: 'People & Governance',
     description: 'UGC approved public, private & international universities with departments, locations & official web portals.',
   },
+}
+
+// Structured sub-categories for flat categories so EVERY category has meaningful sub-categories
+const FLAT_SUBCATEGORIES = {
+  energy: [
+    { id: 'power_plants', title: 'Power Plants', files: ['power_plants.json', 'power_plants.csv'] },
+    { id: 'generation_fuel_mix', title: 'Generation Fuel Mix', files: ['generation_fuel_mix.json', 'generation_fuel_mix.csv'] },
+    { id: 'natural_gas_fields', title: 'Natural Gas Fields', files: ['natural_gas_fields.json', 'natural_gas_fields.csv'] },
+    { id: 'distribution_utilities', title: 'Distribution Utilities', files: ['electricity_distribution_utilities.json', 'electricity_distribution_utilities.csv'] },
+  ],
+  trade: [
+    { id: 'trade_balance', title: 'Trade Balance & Remittances', files: ['trade_balance_trends.json', 'trade_balance_trends.csv'] },
+    { id: 'export_commodities', title: 'Export Commodities (HS)', files: ['export_commodities_hs.json', 'export_commodities_hs.csv'] },
+    { id: 'export_destinations', title: 'Export Destinations', files: ['export_destinations.json', 'export_destinations.csv'] },
+    { id: 'epz_performance', title: 'EPZ Performance', files: ['epz_performance.json', 'epz_performance.csv'] },
+  ],
+  disasters: [
+    { id: 'historical_cyclones', title: 'Historical Cyclones', files: ['historical_cyclones.json', 'historical_cyclones.csv'] },
+    { id: 'cyclone_shelters', title: 'Cyclone Shelters', files: ['cyclone_shelters_by_district.json', 'cyclone_shelters_by_district.csv'] },
+    { id: 'major_rivers', title: 'Major River Systems', files: ['major_rivers.json', 'major_rivers.csv'] },
+    { id: 'water_level_stations', title: 'Water Level Stations', files: ['water_level_stations.json', 'water_level_stations.csv'] },
+  ],
+  fisheries: [
+    { id: 'division_production', title: 'Division Production', files: ['fisheries_production_by_division.json', 'fisheries_production_by_division.csv'] },
+    { id: 'fish_species', title: 'Fish Species (40)', files: ['fish_species.json', 'fish_species.csv'] },
+    { id: 'water_bodies', title: 'Water Bodies & Resources', files: ['water_bodies_resources.json', 'water_bodies_resources.csv'] },
+  ],
+  livestock: [
+    { id: 'population', title: 'Livestock & Poultry Population', files: ['livestock_poultry_population.json', 'livestock_poultry_population.csv'] },
+    { id: 'production_trends', title: 'Dairy, Meat & Egg Production', files: ['dairy_meat_egg_production.json', 'dairy_meat_egg_production.csv'] },
+  ],
+  employment: [
+    { id: 'lfs_indicators', title: 'Labor Force Survey (LFS)', files: ['labor_force_key_indicators.json', 'labor_force_key_indicators.csv'] },
+    { id: 'minimum_wages', title: 'Minimum Wages by Industry', files: ['minimum_wages_by_industry.json', 'minimum_wages_by_industry.csv'] },
+    { id: 'overseas_country', title: 'Overseas Migration (Country)', files: ['overseas_employment_by_country.json', 'overseas_employment_by_country.csv'] },
+    { id: 'overseas_skill', title: 'Overseas Migration (Skill)', files: ['overseas_employment_by_skill.json', 'overseas_employment_by_skill.csv'] },
+    { id: 'sector_wise', title: 'Sector-wise Employment', files: ['sector_wise_employment.json', 'sector_wise_employment.csv'] },
+    { id: 'bsco_occupations', title: 'BSCO Occupations', files: ['bsco_occupations.json', 'bsco_occupations.csv'] },
+  ],
+  infrastructure: [
+    { id: 'national_highways', title: 'National Highways (N1–N8)', files: ['national_highways.json', 'national_highways.csv'] },
+    { id: 'bridges_tunnels', title: 'Bridges & Tunnels', files: ['major_bridges_tunnels.json', 'major_bridges_tunnels.csv'] },
+    { id: 'ports_terminals', title: 'Ports & Terminals', files: ['ports_terminals.json', 'ports_terminals.csv'] },
+    { id: 'railway_zones', title: 'Railway Network Zones', files: ['railway_network_zones.json', 'railway_network_zones.csv'] },
+  ],
+  housing: [
+    { id: 'city_corporations', title: '12 City Corporations', files: ['city_corporations.json', 'city_corporations.csv'] },
+    { id: 'housing_structures', title: 'Housing Structures', files: ['housing_structures_division.json', 'housing_structures_division.csv'] },
+    { id: 'urban_rural', title: 'Urban & Rural Population', files: ['urban_rural_population.json', 'urban_rural_population.csv'] },
+  ],
+  biodiversity: [
+    { id: 'protected_areas', title: 'National Parks & Sanctuaries', files: ['protected_areas_national_parks.json', 'protected_areas_national_parks.csv'] },
+    { id: 'red_list', title: 'IUCN Red List Summary', files: ['iucn_red_list_summary.json', 'iucn_red_list_summary.csv'] },
+    { id: 'forest_cover', title: 'Forest Cover Types', files: ['forest_cover_types.json', 'forest_cover_types.csv'] },
+  ],
+  bangla_ai: [
+    { id: 'all_benchmarks', title: 'All Bangla AI Benchmarks', files: ['bangla_ai_datasets_catalog.json', 'bangla_ai_datasets_catalog.csv', 'manifest.json'] },
+    { id: 'nlp_corpora', title: 'NLP & Text Corpora', files: ['bangla_ai_datasets_catalog.json'], filter_hint: 'Corpora' },
+    { id: 'speech_asr', title: 'Speech & ASR', files: ['bangla_ai_datasets_catalog.json'], filter_hint: 'Speech' },
+    { id: 'ocr_vision', title: 'OCR & Vision', files: ['bangla_ai_datasets_catalog.json'], filter_hint: 'Recognition' },
+    { id: 'translation_dialects', title: 'Translation & Dialects', files: ['bangla_ai_datasets_catalog.json'], filter_hint: 'Translation' },
+  ],
+}
+
+const SUBFOLDER_TITLE_OVERRIDES = {
+  by_bank: 'By Scheduled Bank',
+  by_sector: 'By Industry Sector',
+  by_category: 'By Category',
+  by_company: 'By Pharma Company',
+  by_form: 'By Dosage Form',
+  by_ministry: 'By Ministry',
+  by_route: 'By Transport Route',
+  by_division: 'By Division',
+  by_station: 'By Weather Station',
+  divisions: 'By Division & District',
+  public: 'Public Universities',
+  private: 'Private Universities',
+  international: 'International Universities',
+  acts_by_category: 'Acts by Category',
+  criminal_codes: 'Criminal Codes',
+  constitution: 'Constitution',
+  glossary: 'Legal Glossary',
+  macro_indicators: 'Macro Indicators',
+  national_accounts: 'National Accounts',
+  crop_reports: 'Crop Reports',
+  dae_resources: 'DAE Portal Resources',
+  aqi_by_city: 'AQI by City',
+  aqi_by_year: 'AQI by Year',
+  water_quality: 'Water Quality',
+  constituencies_by_range: 'Constituencies by Range',
+  political_parties: 'Political Parties',
+  agromet: 'Agromet Stations',
+  humidity_normals: 'Humidity Normals',
+  temperature_by_decade: 'Temperature by Decade',
+  geojson: 'GeoJSON Boundaries',
 }
 
 const METADATA_FILE_MAPPING = {
@@ -371,7 +477,16 @@ function readJson(filePath) {
 }
 
 function writeJson(filePath, data) {
+  fs.mkdirSync(path.dirname(filePath), { recursive: true })
   fs.writeFileSync(filePath, JSON.stringify(data, null, 2) + '\n', 'utf8')
+}
+
+function humanizeTitle(slug) {
+  if (SUBFOLDER_TITLE_OVERRIDES[slug]) return SUBFOLDER_TITLE_OVERRIDES[slug]
+  return String(slug || '')
+    .replace(/\.(json|csv|geojson)$/i, '')
+    .replace(/[_-]+/g, ' ')
+    .replace(/\b\w/g, (c) => c.toUpperCase())
 }
 
 function walkDirStats(dirPath) {
@@ -395,6 +510,132 @@ function walkDirStats(dirPath) {
     }
   }
   return { fileCount, subfolderCount, totalBytes }
+}
+
+function collectDataFilesRecursive(dirPath, relPrefix, limit = 120) {
+  const results = []
+  let totalCount = 0
+
+  function walk(currDir, currRel) {
+    const entries = fs
+      .readdirSync(currDir, { withFileTypes: true })
+      .sort((a, b) => a.name.localeCompare(b.name))
+
+    for (const entry of entries) {
+      if (entry.name.startsWith('.')) continue
+      const full = path.join(currDir, entry.name)
+      const rel = `${currRel}/${entry.name}`
+      if (entry.isDirectory()) {
+        walk(full, rel)
+      } else if (entry.isFile()) {
+        const lower = entry.name.toLowerCase()
+        if (lower === 'index.json' || lower === 'readme.md') continue
+        if (lower.endsWith('.json') || lower.endsWith('.csv') || lower.endsWith('.geojson')) {
+          totalCount += 1
+          if (results.length < limit) {
+            const sizeBytes = fs.statSync(full).size
+            const ext = path.extname(entry.name).slice(1).toLowerCase()
+            results.push({
+              name: entry.name,
+              title: humanizeTitle(entry.name),
+              path: rel,
+              size_kb: Number((sizeBytes / 1024).toFixed(1)),
+              ext,
+              raw_url: `${GITHUB_RAW_BASE}/${rel.split('/').map(encodeURIComponent).join('/')}`,
+            })
+          }
+        }
+      }
+    }
+  }
+
+  walk(dirPath, relPrefix)
+  return { files: results, totalCount }
+}
+
+function buildFileEntry(dirName, fileName) {
+  const full = path.join(REPO_ROOT, dirName, fileName)
+  if (!fs.existsSync(full)) return null
+  const sizeBytes = fs.statSync(full).size
+  const ext = path.extname(fileName).slice(1).toLowerCase()
+  const rel = `${dirName}/${fileName}`
+  return {
+    name: fileName,
+    title: humanizeTitle(fileName),
+    path: rel,
+    size_kb: Number((sizeBytes / 1024).toFixed(1)),
+    ext,
+    raw_url: `${GITHUB_RAW_BASE}/${rel.split('/').map(encodeURIComponent).join('/')}`,
+  }
+}
+
+function buildCategorySubcategories(dirName, dirPath, entries) {
+  const subcategories = []
+
+  // Check if flat category has explicit sub-categories
+  if (FLAT_SUBCATEGORIES[dirName]) {
+    for (const spec of FLAT_SUBCATEGORIES[dirName]) {
+      const files = spec.files.map((fn) => buildFileEntry(dirName, fn)).filter(Boolean)
+      if (files.length > 0) {
+        subcategories.push({
+          id: spec.id,
+          title: spec.title,
+          file_count: files.length,
+          filter_hint: spec.filter_hint || null,
+          files,
+        })
+      }
+    }
+    if (subcategories.length > 0) return subcategories
+  }
+
+  // Otherwise build from root data files + subfolders
+  const rootDataFiles = entries
+    .filter((e) => e.isFile() && !e.name.startsWith('.'))
+    .map((e) => e.name)
+    .filter((fn) => {
+      const lower = fn.toLowerCase()
+      return (
+        lower !== 'index.json' &&
+        (lower.endsWith('.json') || lower.endsWith('.csv') || lower.endsWith('.geojson'))
+      )
+    })
+    .sort()
+    .map((fn) => buildFileEntry(dirName, fn))
+    .filter(Boolean)
+
+  if (rootDataFiles.length > 0) {
+    subcategories.push({
+      id: 'master_datasets',
+      title: 'Master & Overview Datasets',
+      file_count: rootDataFiles.length,
+      filter_hint: null,
+      files: rootDataFiles,
+    })
+  }
+
+  const subDirs = entries
+    .filter((e) => e.isDirectory() && !e.name.startsWith('.'))
+    .sort((a, b) => a.name.localeCompare(b.name))
+
+  for (const sd of subDirs) {
+    const collected = collectDataFilesRecursive(
+      path.join(dirPath, sd.name),
+      `${dirName}/${sd.name}`,
+      120
+    )
+    if (collected.totalCount > 0) {
+      subcategories.push({
+        id: sd.name,
+        title: humanizeTitle(sd.name),
+        file_count: collected.totalCount,
+        filter_hint: null,
+        files: collected.files,
+      })
+    }
+  }
+
+  return subcategories
 }
 
 function normalizePlaceName(name) {
@@ -439,8 +680,8 @@ function main() {
   const driveMirror = readJson(path.join(REPO_ROOT, 'drive_mirror.json'))
 
   const existingCatMap = new Map((overview.categories || []).map((c) => [c.name, c]))
+  fs.mkdirSync(CATEGORIES_OUT_DIR, { recursive: true })
 
-  // Scan all category directories in repo root
   const rootDirs = fs
     .readdirSync(REPO_ROOT, { withFileTypes: true })
     .filter((d) => d.isDirectory() && !EXCLUDED_DIRS.has(d.name))
@@ -449,6 +690,7 @@ function main() {
 
   const categories = []
   let totalRepoFiles = 0
+  let totalSubcategoriesCount = 0
 
   for (const dirName of rootDirs) {
     const dirPath = path.join(REPO_ROOT, dirName)
@@ -481,6 +723,9 @@ function main() {
       })
       .sort((a, b) => a.name.localeCompare(b.name))
 
+    const subcategories = buildCategorySubcategories(dirName, dirPath, entries)
+    totalSubcategoriesCount += subcategories.length
+
     const existing = existingCatMap.get(dirName)
     const meta = CATEGORY_META[dirName] || {}
     const driveUrl =
@@ -488,23 +733,45 @@ function main() {
       existing?.drive_folder_url ||
       null
 
-    categories.push({
+    const catDetail = {
       name: dirName,
       title: meta.title || existing?.title || dirName,
       domain: meta.domain || 'People & Governance',
       description: meta.description || existing?.description || `Structured datasets for ${dirName}.`,
       is_new: NEW_CATEGORIES.has(dirName),
-      drive_folder_url: driveUrl,
-      github_url: `${GITHUB_REPO}/tree/main/${dirName}`,
+      has_upazila_explorer: UPAZILA_INDEXED_CATEGORIES.has(dirName),
       total_files: dirStats.fileCount,
       total_subfolders: dirStats.subfolderCount,
       total_size_mb: Number((dirStats.totalBytes / (1024 * 1024)).toFixed(2)),
+      subcategories,
+    }
+
+    // Write per-category JSON index for 100% in-website browsing
+    writeJson(path.join(CATEGORIES_OUT_DIR, `${dirName}.json`), catDetail)
+
+    categories.push({
+      name: catDetail.name,
+      title: catDetail.title,
+      domain: catDetail.domain,
+      description: catDetail.description,
+      is_new: catDetail.is_new,
+      has_upazila_explorer: catDetail.has_upazila_explorer,
+      drive_folder_url: driveUrl,
+      github_url: `${GITHUB_REPO}/tree/main/${dirName}`,
+      total_files: catDetail.total_files,
+      total_subfolders: catDetail.total_subfolders,
+      total_size_mb: catDetail.total_size_mb,
+      subcategories: subcategories.map((s) => ({
+        id: s.id,
+        title: s.title,
+        file_count: s.file_count,
+      })),
       subfolders,
       root_files,
     })
   }
 
-  // Build datasets_catalog.json from metadata/*.json + core datasets
+  // Build datasets_catalog.json
   const metadataDir = path.join(REPO_ROOT, 'metadata')
   const metadataFiles = fs
     .readdirSync(metadataDir)
@@ -561,23 +828,21 @@ function main() {
     }
   }
 
-  // Update overview.json (preserving hierarchy and original stats)
   overview.categories = categories
   overview.stats = {
     ...overview.stats,
     total_categories: categories.length,
+    total_subcategories: totalSubcategoriesCount,
     total_repo_files: totalRepoFiles,
     total_verified_datasets: catalogEntries.length,
   }
   writeJson(overviewPath, overview)
 
-  // Write datasets_catalog.json
-  const datasetsCatalog = {
+  writeJson(path.join(PUBLIC_DATA_DIR, 'datasets_catalog.json'), {
     generated_at: new Date().toISOString(),
     total_datasets: catalogEntries.length,
     datasets: catalogEntries,
-  }
-  writeJson(path.join(PUBLIC_DATA_DIR, 'datasets_catalog.json'), datasetsCatalog)
+  })
 
   // Match geography/districts.json to overview.hierarchy
   const divisions = readJson(path.join(REPO_ROOT, 'geography', 'divisions.json'))
@@ -608,7 +873,6 @@ function main() {
     }
   })
 
-  // Build analytics_bundle.json
   const analyticsBundle = {
     generated_at: new Date().toISOString(),
     energy: {
@@ -700,12 +964,9 @@ function main() {
 
   writeJson(path.join(PUBLIC_DATA_DIR, 'analytics_bundle.json'), analyticsBundle)
 
-  const ovSize = (fs.statSync(overviewPath).size / 1024).toFixed(1)
-  const catSize = (fs.statSync(path.join(PUBLIC_DATA_DIR, 'datasets_catalog.json')).size / 1024).toFixed(1)
-  const anaSize = (fs.statSync(path.join(PUBLIC_DATA_DIR, 'analytics_bundle.json')).size / 1024).toFixed(1)
-
-  console.log(`Synced ${categories.length} categories (${totalRepoFiles} files).`)
-  console.log(`Generated overview.json (${ovSize} KB), datasets_catalog.json (${catSize} KB, ${catalogEntries.length} datasets), analytics_bundle.json (${anaSize} KB).`)
+  console.log(
+    `Synced ${categories.length} categories, ${totalSubcategoriesCount} sub-categories (${totalRepoFiles} files).`
+  )
 }
 
 main()

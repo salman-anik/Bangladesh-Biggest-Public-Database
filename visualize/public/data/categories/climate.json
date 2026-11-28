@@ -1,0 +1,901 @@
+{
+  "name": "climate",
+  "title": "Climate & Weather",
+  "domain": "Nature & Agriculture",
+  "description": "BMD historical weather station records (rainfall, temperature, humidity normals) by Division, District & decades.",
+  "is_new": false,
+  "has_upazila_explorer": false,
+  "total_files": 120,
+  "total_subfolders": 13,
+  "total_size_mb": 1.46,
+  "subcategories": [
+    {
+      "id": "master_datasets",
+      "title": "Master & Overview Datasets",
+      "file_count": 3,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "agromet_stations.json",
+          "title": "Agromet Stations",
+          "path": "climate/agromet_stations.json",
+          "size_kb": 0.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/agromet_stations.json"
+        },
+        {
+          "name": "humidity_normals.json",
+          "title": "Humidity Normals",
+          "path": "climate/humidity_normals.json",
+          "size_kb": 11.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/humidity_normals.json"
+        },
+        {
+          "name": "temperature_history.json",
+          "title": "Temperature History",
+          "path": "climate/temperature_history.json",
+          "size_kb": 333.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/temperature_history.json"
+        }
+      ]
+    },
+    {
+      "id": "agromet",
+      "title": "Agromet Stations",
+      "file_count": 1,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "agromet_stations.json",
+          "title": "Agromet Stations",
+          "path": "climate/agromet/agromet_stations.json",
+          "size_kb": 0.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/agromet/agromet_stations.json"
+        }
+      ]
+    },
+    {
+      "id": "by_division",
+      "title": "By Division",
+      "file_count": 47,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "barisal.json",
+          "title": "Barisal",
+          "path": "climate/by_division/Barishal/barisal.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Barishal/barisal.json"
+        },
+        {
+          "name": "barishal.json",
+          "title": "Barishal",
+          "path": "climate/by_division/Barishal/barishal.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Barishal/barishal.json"
+        },
+        {
+          "name": "bhola.json",
+          "title": "Bhola",
+          "path": "climate/by_division/Barishal/bhola.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Barishal/bhola.json"
+        },
+        {
+          "name": "khepupara.json",
+          "title": "Khepupara",
+          "path": "climate/by_division/Barishal/khepupara.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Barishal/khepupara.json"
+        },
+        {
+          "name": "patuakhali.json",
+          "title": "Patuakhali",
+          "path": "climate/by_division/Barishal/patuakhali.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Barishal/patuakhali.json"
+        },
+        {
+          "name": "ambagan_ctg.json",
+          "title": "Ambagan Ctg",
+          "path": "climate/by_division/Chattogram/ambagan_ctg.json",
+          "size_kb": 0.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Chattogram/ambagan_ctg.json"
+        },
+        {
+          "name": "chandpur.json",
+          "title": "Chandpur",
+          "path": "climate/by_division/Chattogram/chandpur.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Chattogram/chandpur.json"
+        },
+        {
+          "name": "chittagong.json",
+          "title": "Chittagong",
+          "path": "climate/by_division/Chattogram/chittagong.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Chattogram/chittagong.json"
+        },
+        {
+          "name": "comilla.json",
+          "title": "Comilla",
+          "path": "climate/by_division/Chattogram/comilla.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Chattogram/comilla.json"
+        },
+        {
+          "name": "cox_s_bazar.json",
+          "title": "Cox S Bazar",
+          "path": "climate/by_division/Chattogram/cox_s_bazar.json",
+          "size_kb": 0.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Chattogram/cox_s_bazar.json"
+        },
+        {
+          "name": "cumilla.json",
+          "title": "Cumilla",
+          "path": "climate/by_division/Chattogram/cumilla.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Chattogram/cumilla.json"
+        },
+        {
+          "name": "feni.json",
+          "title": "Feni",
+          "path": "climate/by_division/Chattogram/feni.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Chattogram/feni.json"
+        },
+        {
+          "name": "hatiya.json",
+          "title": "Hatiya",
+          "path": "climate/by_division/Chattogram/hatiya.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Chattogram/hatiya.json"
+        },
+        {
+          "name": "kutubdia.json",
+          "title": "Kutubdia",
+          "path": "climate/by_division/Chattogram/kutubdia.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Chattogram/kutubdia.json"
+        },
+        {
+          "name": "maijdi_court.json",
+          "title": "Maijdi Court",
+          "path": "climate/by_division/Chattogram/maijdi_court.json",
+          "size_kb": 0.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Chattogram/maijdi_court.json"
+        },
+        {
+          "name": "rangamati.json",
+          "title": "Rangamati",
+          "path": "climate/by_division/Chattogram/rangamati.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Chattogram/rangamati.json"
+        },
+        {
+          "name": "sandwip.json",
+          "title": "Sandwip",
+          "path": "climate/by_division/Chattogram/sandwip.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Chattogram/sandwip.json"
+        },
+        {
+          "name": "sitakunda.json",
+          "title": "Sitakunda",
+          "path": "climate/by_division/Chattogram/sitakunda.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Chattogram/sitakunda.json"
+        },
+        {
+          "name": "teknaf.json",
+          "title": "Teknaf",
+          "path": "climate/by_division/Chattogram/teknaf.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Chattogram/teknaf.json"
+        },
+        {
+          "name": "dhaka.json",
+          "title": "Dhaka",
+          "path": "climate/by_division/Dhaka/dhaka.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Dhaka/dhaka.json"
+        },
+        {
+          "name": "faridpur.json",
+          "title": "Faridpur",
+          "path": "climate/by_division/Dhaka/faridpur.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Dhaka/faridpur.json"
+        },
+        {
+          "name": "gopalganj.json",
+          "title": "Gopalganj",
+          "path": "climate/by_division/Dhaka/gopalganj.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Dhaka/gopalganj.json"
+        },
+        {
+          "name": "joydebpur.json",
+          "title": "Joydebpur",
+          "path": "climate/by_division/Dhaka/joydebpur.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Dhaka/joydebpur.json"
+        },
+        {
+          "name": "madaripur.json",
+          "title": "Madaripur",
+          "path": "climate/by_division/Dhaka/madaripur.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Dhaka/madaripur.json"
+        },
+        {
+          "name": "tangail.json",
+          "title": "Tangail",
+          "path": "climate/by_division/Dhaka/tangail.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Dhaka/tangail.json"
+        },
+        {
+          "name": "chuadanga.json",
+          "title": "Chuadanga",
+          "path": "climate/by_division/Khulna/chuadanga.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Khulna/chuadanga.json"
+        },
+        {
+          "name": "jessore.json",
+          "title": "Jessore",
+          "path": "climate/by_division/Khulna/jessore.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Khulna/jessore.json"
+        },
+        {
+          "name": "khulna.json",
+          "title": "Khulna",
+          "path": "climate/by_division/Khulna/khulna.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Khulna/khulna.json"
+        },
+        {
+          "name": "kumarkhali.json",
+          "title": "Kumarkhali",
+          "path": "climate/by_division/Khulna/kumarkhali.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Khulna/kumarkhali.json"
+        },
+        {
+          "name": "mongla.json",
+          "title": "Mongla",
+          "path": "climate/by_division/Khulna/mongla.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Khulna/mongla.json"
+        },
+        {
+          "name": "satkhira.json",
+          "title": "Satkhira",
+          "path": "climate/by_division/Khulna/satkhira.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Khulna/satkhira.json"
+        },
+        {
+          "name": "mymensingh.json",
+          "title": "Mymensingh",
+          "path": "climate/by_division/Mymensingh/mymensingh.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Mymensingh/mymensingh.json"
+        },
+        {
+          "name": "netrokona.json",
+          "title": "Netrokona",
+          "path": "climate/by_division/Mymensingh/netrokona.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Mymensingh/netrokona.json"
+        },
+        {
+          "name": "badalgachhi.json",
+          "title": "Badalgachhi",
+          "path": "climate/by_division/Rajshahi/badalgachhi.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Rajshahi/badalgachhi.json"
+        },
+        {
+          "name": "bogra.json",
+          "title": "Bogra",
+          "path": "climate/by_division/Rajshahi/bogra.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Rajshahi/bogra.json"
+        },
+        {
+          "name": "bogura.json",
+          "title": "Bogura",
+          "path": "climate/by_division/Rajshahi/bogura.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Rajshahi/bogura.json"
+        },
+        {
+          "name": "ishurdi.json",
+          "title": "Ishurdi",
+          "path": "climate/by_division/Rajshahi/ishurdi.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Rajshahi/ishurdi.json"
+        },
+        {
+          "name": "rajshahi.json",
+          "title": "Rajshahi",
+          "path": "climate/by_division/Rajshahi/rajshahi.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Rajshahi/rajshahi.json"
+        },
+        {
+          "name": "tarash.json",
+          "title": "Tarash",
+          "path": "climate/by_division/Rajshahi/tarash.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Rajshahi/tarash.json"
+        },
+        {
+          "name": "dimla.json",
+          "title": "Dimla",
+          "path": "climate/by_division/Rangpur/dimla.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Rangpur/dimla.json"
+        },
+        {
+          "name": "dinajpur.json",
+          "title": "Dinajpur",
+          "path": "climate/by_division/Rangpur/dinajpur.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Rangpur/dinajpur.json"
+        },
+        {
+          "name": "rajarhat.json",
+          "title": "Rajarhat",
+          "path": "climate/by_division/Rangpur/rajarhat.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Rangpur/rajarhat.json"
+        },
+        {
+          "name": "rangpur.json",
+          "title": "Rangpur",
+          "path": "climate/by_division/Rangpur/rangpur.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Rangpur/rangpur.json"
+        },
+        {
+          "name": "sayedpur.json",
+          "title": "Sayedpur",
+          "path": "climate/by_division/Rangpur/sayedpur.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Rangpur/sayedpur.json"
+        },
+        {
+          "name": "sreemangal.json",
+          "title": "Sreemangal",
+          "path": "climate/by_division/Sylhet/sreemangal.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Sylhet/sreemangal.json"
+        },
+        {
+          "name": "srimangal.json",
+          "title": "Srimangal",
+          "path": "climate/by_division/Sylhet/srimangal.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Sylhet/srimangal.json"
+        },
+        {
+          "name": "sylhet.json",
+          "title": "Sylhet",
+          "path": "climate/by_division/Sylhet/sylhet.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_division/Sylhet/sylhet.json"
+        }
+      ]
+    },
+    {
+      "id": "by_station",
+      "title": "By Weather Station",
+      "file_count": 48,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "ambagan_ctg.json",
+          "title": "Ambagan Ctg",
+          "path": "climate/by_station/ambagan_ctg.json",
+          "size_kb": 0.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/ambagan_ctg.json"
+        },
+        {
+          "name": "badalgachhi.json",
+          "title": "Badalgachhi",
+          "path": "climate/by_station/badalgachhi.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/badalgachhi.json"
+        },
+        {
+          "name": "barisal.json",
+          "title": "Barisal",
+          "path": "climate/by_station/barisal.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/barisal.json"
+        },
+        {
+          "name": "barishal.json",
+          "title": "Barishal",
+          "path": "climate/by_station/barishal.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/barishal.json"
+        },
+        {
+          "name": "bhola.json",
+          "title": "Bhola",
+          "path": "climate/by_station/bhola.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/bhola.json"
+        },
+        {
+          "name": "bogra.json",
+          "title": "Bogra",
+          "path": "climate/by_station/bogra.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/bogra.json"
+        },
+        {
+          "name": "bogura.json",
+          "title": "Bogura",
+          "path": "climate/by_station/bogura.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/bogura.json"
+        },
+        {
+          "name": "chandpur.json",
+          "title": "Chandpur",
+          "path": "climate/by_station/chandpur.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/chandpur.json"
+        },
+        {
+          "name": "chittagong.json",
+          "title": "Chittagong",
+          "path": "climate/by_station/chittagong.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/chittagong.json"
+        },
+        {
+          "name": "chuadanga.json",
+          "title": "Chuadanga",
+          "path": "climate/by_station/chuadanga.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/chuadanga.json"
+        },
+        {
+          "name": "comilla.json",
+          "title": "Comilla",
+          "path": "climate/by_station/comilla.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/comilla.json"
+        },
+        {
+          "name": "country.json",
+          "title": "Country",
+          "path": "climate/by_station/country.json",
+          "size_kb": 0.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/country.json"
+        },
+        {
+          "name": "cox_s_bazar.json",
+          "title": "Cox S Bazar",
+          "path": "climate/by_station/cox_s_bazar.json",
+          "size_kb": 0.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/cox_s_bazar.json"
+        },
+        {
+          "name": "cumilla.json",
+          "title": "Cumilla",
+          "path": "climate/by_station/cumilla.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/cumilla.json"
+        },
+        {
+          "name": "dhaka.json",
+          "title": "Dhaka",
+          "path": "climate/by_station/dhaka.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/dhaka.json"
+        },
+        {
+          "name": "dimla.json",
+          "title": "Dimla",
+          "path": "climate/by_station/dimla.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/dimla.json"
+        },
+        {
+          "name": "dinajpur.json",
+          "title": "Dinajpur",
+          "path": "climate/by_station/dinajpur.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/dinajpur.json"
+        },
+        {
+          "name": "faridpur.json",
+          "title": "Faridpur",
+          "path": "climate/by_station/faridpur.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/faridpur.json"
+        },
+        {
+          "name": "feni.json",
+          "title": "Feni",
+          "path": "climate/by_station/feni.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/feni.json"
+        },
+        {
+          "name": "gopalganj.json",
+          "title": "Gopalganj",
+          "path": "climate/by_station/gopalganj.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/gopalganj.json"
+        },
+        {
+          "name": "hatiya.json",
+          "title": "Hatiya",
+          "path": "climate/by_station/hatiya.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/hatiya.json"
+        },
+        {
+          "name": "ishurdi.json",
+          "title": "Ishurdi",
+          "path": "climate/by_station/ishurdi.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/ishurdi.json"
+        },
+        {
+          "name": "jessore.json",
+          "title": "Jessore",
+          "path": "climate/by_station/jessore.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/jessore.json"
+        },
+        {
+          "name": "joydebpur.json",
+          "title": "Joydebpur",
+          "path": "climate/by_station/joydebpur.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/joydebpur.json"
+        },
+        {
+          "name": "khepupara.json",
+          "title": "Khepupara",
+          "path": "climate/by_station/khepupara.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/khepupara.json"
+        },
+        {
+          "name": "khulna.json",
+          "title": "Khulna",
+          "path": "climate/by_station/khulna.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/khulna.json"
+        },
+        {
+          "name": "kumarkhali.json",
+          "title": "Kumarkhali",
+          "path": "climate/by_station/kumarkhali.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/kumarkhali.json"
+        },
+        {
+          "name": "kutubdia.json",
+          "title": "Kutubdia",
+          "path": "climate/by_station/kutubdia.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/kutubdia.json"
+        },
+        {
+          "name": "madaripur.json",
+          "title": "Madaripur",
+          "path": "climate/by_station/madaripur.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/madaripur.json"
+        },
+        {
+          "name": "maijdi_court.json",
+          "title": "Maijdi Court",
+          "path": "climate/by_station/maijdi_court.json",
+          "size_kb": 0.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/maijdi_court.json"
+        },
+        {
+          "name": "mongla.json",
+          "title": "Mongla",
+          "path": "climate/by_station/mongla.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/mongla.json"
+        },
+        {
+          "name": "mymensingh.json",
+          "title": "Mymensingh",
+          "path": "climate/by_station/mymensingh.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/mymensingh.json"
+        },
+        {
+          "name": "netrokona.json",
+          "title": "Netrokona",
+          "path": "climate/by_station/netrokona.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/netrokona.json"
+        },
+        {
+          "name": "patuakhali.json",
+          "title": "Patuakhali",
+          "path": "climate/by_station/patuakhali.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/patuakhali.json"
+        },
+        {
+          "name": "rajarhat.json",
+          "title": "Rajarhat",
+          "path": "climate/by_station/rajarhat.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/rajarhat.json"
+        },
+        {
+          "name": "rajshahi.json",
+          "title": "Rajshahi",
+          "path": "climate/by_station/rajshahi.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/rajshahi.json"
+        },
+        {
+          "name": "rangamati.json",
+          "title": "Rangamati",
+          "path": "climate/by_station/rangamati.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/rangamati.json"
+        },
+        {
+          "name": "rangpur.json",
+          "title": "Rangpur",
+          "path": "climate/by_station/rangpur.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/rangpur.json"
+        },
+        {
+          "name": "sandwip.json",
+          "title": "Sandwip",
+          "path": "climate/by_station/sandwip.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/sandwip.json"
+        },
+        {
+          "name": "satkhira.json",
+          "title": "Satkhira",
+          "path": "climate/by_station/satkhira.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/satkhira.json"
+        },
+        {
+          "name": "sayedpur.json",
+          "title": "Sayedpur",
+          "path": "climate/by_station/sayedpur.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/sayedpur.json"
+        },
+        {
+          "name": "sitakunda.json",
+          "title": "Sitakunda",
+          "path": "climate/by_station/sitakunda.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/sitakunda.json"
+        },
+        {
+          "name": "sreemangal.json",
+          "title": "Sreemangal",
+          "path": "climate/by_station/sreemangal.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/sreemangal.json"
+        },
+        {
+          "name": "srimangal.json",
+          "title": "Srimangal",
+          "path": "climate/by_station/srimangal.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/srimangal.json"
+        },
+        {
+          "name": "sylhet.json",
+          "title": "Sylhet",
+          "path": "climate/by_station/sylhet.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/sylhet.json"
+        },
+        {
+          "name": "tangail.json",
+          "title": "Tangail",
+          "path": "climate/by_station/tangail.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/tangail.json"
+        },
+        {
+          "name": "tarash.json",
+          "title": "Tarash",
+          "path": "climate/by_station/tarash.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/tarash.json"
+        },
+        {
+          "name": "teknaf.json",
+          "title": "Teknaf",
+          "path": "climate/by_station/teknaf.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/by_station/teknaf.json"
+        }
+      ]
+    },
+    {
+      "id": "humidity_normals",
+      "title": "Humidity Normals",
+      "file_count": 3,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "all_stations_humidity.json",
+          "title": "All Stations Humidity",
+          "path": "climate/humidity_normals/all_stations_humidity.json",
+          "size_kb": 11.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/humidity_normals/all_stations_humidity.json"
+        },
+        {
+          "name": "high_humidity_coastal_eastern.json",
+          "title": "High Humidity Coastal Eastern",
+          "path": "climate/humidity_normals/high_humidity_coastal_eastern.json",
+          "size_kb": 5.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/humidity_normals/high_humidity_coastal_eastern.json"
+        },
+        {
+          "name": "moderate_humidity_central_western.json",
+          "title": "Moderate Humidity Central Western",
+          "path": "climate/humidity_normals/moderate_humidity_central_western.json",
+          "size_kb": 6.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/humidity_normals/moderate_humidity_central_western.json"
+        }
+      ]
+    },
+    {
+      "id": "temperature_by_decade",
+      "title": "Temperature by Decade",
+      "file_count": 3,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "1990s.json",
+          "title": "1990s",
+          "path": "climate/temperature_by_decade/1990s.json",
+          "size_kb": 92.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/temperature_by_decade/1990s.json"
+        },
+        {
+          "name": "2000s.json",
+          "title": "2000s",
+          "path": "climate/temperature_by_decade/2000s.json",
+          "size_kb": 185.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/temperature_by_decade/2000s.json"
+        },
+        {
+          "name": "2010s.json",
+          "title": "2010s",
+          "path": "climate/temperature_by_decade/2010s.json",
+          "size_kb": 55.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/climate/temperature_by_decade/2010s.json"
+        }
+      ]
+    }
+  ]
+}

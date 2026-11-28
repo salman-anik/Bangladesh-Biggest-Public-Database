@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --bg-main: #f8faf9;
+    --bg-main: #f8fafc;
     --bg-card: #ffffff;
     --text-main: #0f172a;
     --border-subtle: #e2e8f0;
@@ -32,10 +32,10 @@
     -webkit-backdrop-filter: blur(16px);
   }
   .surface-card {
-    @apply bg-white dark:bg-[#0D1412] border border-slate-200/90 dark:border-[#1B2A24] rounded-2xl shadow-sm;
+    @apply bg-white dark:bg-[#0D1412] border border-slate-200 dark:border-[#1B2A24] rounded-2xl shadow-sm;
   }
   .surface-card-hover {
-    @apply bg-white dark:bg-[#0D1412] border border-slate-200/90 dark:border-[#1B2A24] rounded-2xl shadow-sm hover:border-emerald-500/60 dark:hover:border-emerald-500/40 transition-all duration-200;
+    @apply bg-white dark:bg-[#0D1412] border border-slate-200 dark:border-[#1B2A24] rounded-2xl shadow-sm hover:border-emerald-500/60 dark:hover:border-emerald-500/40 hover:shadow-md transition-all duration-200;
   }
 }
 

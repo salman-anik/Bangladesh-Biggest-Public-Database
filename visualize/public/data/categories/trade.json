@@ -1,0 +1,109 @@
+{
+  "name": "trade",
+  "title": "Trade & Commerce",
+  "domain": "Economy & Trade",
+  "description": "Macro trade balance & remittances, HS commodity exports (RMG, jute, leather), top export destinations & BEPZA EPZs.",
+  "is_new": true,
+  "has_upazila_explorer": false,
+  "total_files": 8,
+  "total_subfolders": 0,
+  "total_size_mb": 0.01,
+  "subcategories": [
+    {
+      "id": "trade_balance",
+      "title": "Trade Balance & Remittances",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "trade_balance_trends.json",
+          "title": "Trade Balance Trends",
+          "path": "trade/trade_balance_trends.json",
+          "size_kb": 1.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/trade_balance_trends.json"
+        },
+        {
+          "name": "trade_balance_trends.csv",
+          "title": "Trade Balance Trends",
+          "path": "trade/trade_balance_trends.csv",
+          "size_kb": 0.5,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/trade_balance_trends.csv"
+        }
+      ]
+    },
+    {
+      "id": "export_commodities",
+      "title": "Export Commodities (HS)",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "export_commodities_hs.json",
+          "title": "Export Commodities Hs",
+          "path": "trade/export_commodities_hs.json",
+          "size_kb": 2.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/export_commodities_hs.json"
+        },
+        {
+          "name": "export_commodities_hs.csv",
+          "title": "Export Commodities Hs",
+          "path": "trade/export_commodities_hs.csv",
+          "size_kb": 1,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/export_commodities_hs.csv"
+        }
+      ]
+    },
+    {
+      "id": "export_destinations",
+      "title": "Export Destinations",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "export_destinations.json",
+          "title": "Export Destinations",
+          "path": "trade/export_destinations.json",
+          "size_kb": 2.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/export_destinations.json"
+        },
+        {
+          "name": "export_destinations.csv",
+          "title": "Export Destinations",
+          "path": "trade/export_destinations.csv",
+          "size_kb": 0.8,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/export_destinations.csv"
+        }
+      ]
+    },
+    {
+      "id": "epz_performance",
+      "title": "EPZ Performance",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "epz_performance.json",
+          "title": "Epz Performance",
+          "path": "trade/epz_performance.json",
+          "size_kb": 2.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/epz_performance.json"
+        },
+        {
+          "name": "epz_performance.csv",
+          "title": "Epz Performance",
+          "path": "trade/epz_performance.csv",
+          "size_kb": 0.7,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/trade/epz_performance.csv"
+        }
+      ]
+    }
+  ]
+}

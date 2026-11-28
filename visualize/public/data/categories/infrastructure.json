@@ -1,0 +1,109 @@
+{
+  "name": "infrastructure",
+  "title": "Roads & Infrastructure",
+  "domain": "Infrastructure & Energy",
+  "description": "RHD National Highways (N1–N8), Padma Bridge & Karnaphuli Tunnel, seaports/river/land ports & Bangladesh Railway zones.",
+  "is_new": true,
+  "has_upazila_explorer": false,
+  "total_files": 8,
+  "total_subfolders": 0,
+  "total_size_mb": 0.02,
+  "subcategories": [
+    {
+      "id": "national_highways",
+      "title": "National Highways (N1–N8)",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "national_highways.json",
+          "title": "National Highways",
+          "path": "infrastructure/national_highways.json",
+          "size_kb": 3.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/national_highways.json"
+        },
+        {
+          "name": "national_highways.csv",
+          "title": "National Highways",
+          "path": "infrastructure/national_highways.csv",
+          "size_kb": 1.8,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/national_highways.csv"
+        }
+      ]
+    },
+    {
+      "id": "bridges_tunnels",
+      "title": "Bridges & Tunnels",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "major_bridges_tunnels.json",
+          "title": "Major Bridges Tunnels",
+          "path": "infrastructure/major_bridges_tunnels.json",
+          "size_kb": 3.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/major_bridges_tunnels.json"
+        },
+        {
+          "name": "major_bridges_tunnels.csv",
+          "title": "Major Bridges Tunnels",
+          "path": "infrastructure/major_bridges_tunnels.csv",
+          "size_kb": 1.5,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/major_bridges_tunnels.csv"
+        }
+      ]
+    },
+    {
+      "id": "ports_terminals",
+      "title": "Ports & Terminals",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "ports_terminals.json",
+          "title": "Ports Terminals",
+          "path": "infrastructure/ports_terminals.json",
+          "size_kb": 3.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/ports_terminals.json"
+        },
+        {
+          "name": "ports_terminals.csv",
+          "title": "Ports Terminals",
+          "path": "infrastructure/ports_terminals.csv",
+          "size_kb": 1.8,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/ports_terminals.csv"
+        }
+      ]
+    },
+    {
+      "id": "railway_zones",
+      "title": "Railway Network Zones",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "railway_network_zones.json",
+          "title": "Railway Network Zones",
+          "path": "infrastructure/railway_network_zones.json",
+          "size_kb": 0.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/railway_network_zones.json"
+        },
+        {
+          "name": "railway_network_zones.csv",
+          "title": "Railway Network Zones",
+          "path": "infrastructure/railway_network_zones.csv",
+          "size_kb": 0.4,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/infrastructure/railway_network_zones.csv"
+        }
+      ]
+    }
+  ]
+}

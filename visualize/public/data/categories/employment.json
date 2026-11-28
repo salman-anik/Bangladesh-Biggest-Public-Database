@@ -1,0 +1,157 @@
+{
+  "name": "employment",
+  "title": "Employment & Labor",
+  "domain": "Economy & Trade",
+  "description": "BBS Labor Force Survey indicators, BSCO occupations, official minimum wages by industry & BMET overseas migration.",
+  "is_new": true,
+  "has_upazila_explorer": false,
+  "total_files": 12,
+  "total_subfolders": 0,
+  "total_size_mb": 0.02,
+  "subcategories": [
+    {
+      "id": "lfs_indicators",
+      "title": "Labor Force Survey (LFS)",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "labor_force_key_indicators.json",
+          "title": "Labor Force Key Indicators",
+          "path": "employment/labor_force_key_indicators.json",
+          "size_kb": 1.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/labor_force_key_indicators.json"
+        },
+        {
+          "name": "labor_force_key_indicators.csv",
+          "title": "Labor Force Key Indicators",
+          "path": "employment/labor_force_key_indicators.csv",
+          "size_kb": 0.7,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/labor_force_key_indicators.csv"
+        }
+      ]
+    },
+    {
+      "id": "minimum_wages",
+      "title": "Minimum Wages by Industry",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "minimum_wages_by_industry.json",
+          "title": "Minimum Wages By Industry",
+          "path": "employment/minimum_wages_by_industry.json",
+          "size_kb": 4.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/minimum_wages_by_industry.json"
+        },
+        {
+          "name": "minimum_wages_by_industry.csv",
+          "title": "Minimum Wages By Industry",
+          "path": "employment/minimum_wages_by_industry.csv",
+          "size_kb": 1.4,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/minimum_wages_by_industry.csv"
+        }
+      ]
+    },
+    {
+      "id": "overseas_country",
+      "title": "Overseas Migration (Country)",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "overseas_employment_by_country.json",
+          "title": "Overseas Employment By Country",
+          "path": "employment/overseas_employment_by_country.json",
+          "size_kb": 2.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/overseas_employment_by_country.json"
+        },
+        {
+          "name": "overseas_employment_by_country.csv",
+          "title": "Overseas Employment By Country",
+          "path": "employment/overseas_employment_by_country.csv",
+          "size_kb": 0.9,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/overseas_employment_by_country.csv"
+        }
+      ]
+    },
+    {
+      "id": "overseas_skill",
+      "title": "Overseas Migration (Skill)",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "overseas_employment_by_skill.json",
+          "title": "Overseas Employment By Skill",
+          "path": "employment/overseas_employment_by_skill.json",
+          "size_kb": 1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/overseas_employment_by_skill.json"
+        },
+        {
+          "name": "overseas_employment_by_skill.csv",
+          "title": "Overseas Employment By Skill",
+          "path": "employment/overseas_employment_by_skill.csv",
+          "size_kb": 0.3,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/overseas_employment_by_skill.csv"
+        }
+      ]
+    },
+    {
+      "id": "sector_wise",
+      "title": "Sector-wise Employment",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "sector_wise_employment.json",
+          "title": "Sector Wise Employment",
+          "path": "employment/sector_wise_employment.json",
+          "size_kb": 0.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/sector_wise_employment.json"
+        },
+        {
+          "name": "sector_wise_employment.csv",
+          "title": "Sector Wise Employment",
+          "path": "employment/sector_wise_employment.csv",
+          "size_kb": 0.2,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/sector_wise_employment.csv"
+        }
+      ]
+    },
+    {
+      "id": "bsco_occupations",
+      "title": "BSCO Occupations",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "bsco_occupations.json",
+          "title": "Bsco Occupations",
+          "path": "employment/bsco_occupations.json",
+          "size_kb": 2.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/bsco_occupations.json"
+        },
+        {
+          "name": "bsco_occupations.csv",
+          "title": "Bsco Occupations",
+          "path": "employment/bsco_occupations.csv",
+          "size_kb": 1.2,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/employment/bsco_occupations.csv"
+        }
+      ]
+    }
+  ]
+}

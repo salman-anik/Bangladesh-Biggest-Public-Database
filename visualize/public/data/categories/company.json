@@ -1,0 +1,165 @@
+{
+  "name": "company",
+  "title": "Companies & Businesses",
+  "domain": "Economy & Trade",
+  "description": "3,344+ companies: 409 DSE listed firms, 2,882 BASIS IT members, conglomerates, and startup ecosystem directories.",
+  "is_new": false,
+  "has_upazila_explorer": false,
+  "total_files": 20,
+  "total_subfolders": 1,
+  "total_size_mb": 5.91,
+  "subcategories": [
+    {
+      "id": "master_datasets",
+      "title": "Master & Overview Datasets",
+      "file_count": 6,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "companies_master.json",
+          "title": "Companies Master",
+          "path": "company/companies_master.json",
+          "size_kb": 1506.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/companies_master.json"
+        },
+        {
+          "name": "conglomerates_and_groups.json",
+          "title": "Conglomerates And Groups",
+          "path": "company/conglomerates_and_groups.json",
+          "size_kb": 32,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/conglomerates_and_groups.json"
+        },
+        {
+          "name": "dse_listed_companies.json",
+          "title": "Dse Listed Companies",
+          "path": "company/dse_listed_companies.json",
+          "size_kb": 397.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/dse_listed_companies.json"
+        },
+        {
+          "name": "it_basis_members.json",
+          "title": "It Basis Members",
+          "path": "company/it_basis_members.json",
+          "size_kb": 3879,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/it_basis_members.json"
+        },
+        {
+          "name": "startups_and_tech_companies.json",
+          "title": "Startups And Tech Companies",
+          "path": "company/startups_and_tech_companies.json",
+          "size_kb": 11.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/startups_and_tech_companies.json"
+        },
+        {
+          "name": "trade_associations_and_chambers.json",
+          "title": "Trade Associations And Chambers",
+          "path": "company/trade_associations_and_chambers.json",
+          "size_kb": 9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/trade_associations_and_chambers.json"
+        }
+      ]
+    },
+    {
+      "id": "by_sector",
+      "title": "By Industry Sector",
+      "file_count": 11,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "banking_financial.json",
+          "title": "Banking Financial",
+          "path": "company/by_sector/banking_financial.json",
+          "size_kb": 75.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/by_sector/banking_financial.json"
+        },
+        {
+          "name": "cement_ceramics_construction.json",
+          "title": "Cement Ceramics Construction",
+          "path": "company/by_sector/cement_ceramics_construction.json",
+          "size_kb": 8.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/by_sector/cement_ceramics_construction.json"
+        },
+        {
+          "name": "energy_power.json",
+          "title": "Energy Power",
+          "path": "company/by_sector/energy_power.json",
+          "size_kb": 11.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/by_sector/energy_power.json"
+        },
+        {
+          "name": "engineering_industrial.json",
+          "title": "Engineering Industrial",
+          "path": "company/by_sector/engineering_industrial.json",
+          "size_kb": 27.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/by_sector/engineering_industrial.json"
+        },
+        {
+          "name": "food_agri.json",
+          "title": "Food Agri",
+          "path": "company/by_sector/food_agri.json",
+          "size_kb": 12.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/by_sector/food_agri.json"
+        },
+        {
+          "name": "it_software.json",
+          "title": "It Software",
+          "path": "company/by_sector/it_software.json",
+          "size_kb": 13.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/by_sector/it_software.json"
+        },
+        {
+          "name": "paper_printing.json",
+          "title": "Paper Printing",
+          "path": "company/by_sector/paper_printing.json",
+          "size_kb": 3.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/by_sector/paper_printing.json"
+        },
+        {
+          "name": "pharmaceuticals_healthcare.json",
+          "title": "Pharmaceuticals Healthcare",
+          "path": "company/by_sector/pharmaceuticals_healthcare.json",
+          "size_kb": 17.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/by_sector/pharmaceuticals_healthcare.json"
+        },
+        {
+          "name": "sme_growth.json",
+          "title": "Sme Growth",
+          "path": "company/by_sector/sme_growth.json",
+          "size_kb": 7.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/by_sector/sme_growth.json"
+        },
+        {
+          "name": "textile_rmg.json",
+          "title": "Textile Rmg",
+          "path": "company/by_sector/textile_rmg.json",
+          "size_kb": 31.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/by_sector/textile_rmg.json"
+        },
+        {
+          "name": "travel_hospitality.json",
+          "title": "Travel Hospitality",
+          "path": "company/by_sector/travel_hospitality.json",
+          "size_kb": 2.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/company/by_sector/travel_hospitality.json"
+        }
+      ]
+    }
+  ]
+}

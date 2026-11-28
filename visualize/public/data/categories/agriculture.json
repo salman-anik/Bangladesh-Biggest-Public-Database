@@ -1,0 +1,685 @@
+{
+  "name": "agriculture",
+  "title": "Agriculture & Crops",
+  "domain": "Nature & Agriculture",
+  "description": "Crop production calendars, BBS crop survey catalogs, agro-ecological zones & DAE resources by Division & District.",
+  "is_new": false,
+  "has_upazila_explorer": false,
+  "total_files": 93,
+  "total_subfolders": 11,
+  "total_size_mb": 0.31,
+  "subcategories": [
+    {
+      "id": "master_datasets",
+      "title": "Master & Overview Datasets",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "bbs_crop_reports_catalog.json",
+          "title": "Bbs Crop Reports Catalog",
+          "path": "agriculture/bbs_crop_reports_catalog.json",
+          "size_kb": 62.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/bbs_crop_reports_catalog.json"
+        },
+        {
+          "name": "dae_portal_resources.json",
+          "title": "Dae Portal Resources",
+          "path": "agriculture/dae_portal_resources.json",
+          "size_kb": 27.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/dae_portal_resources.json"
+        }
+      ]
+    },
+    {
+      "id": "crop_reports",
+      "title": "Crop Reports",
+      "file_count": 9,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "agricultural_labour_wages.json",
+          "title": "Agricultural Labour Wages",
+          "path": "agriculture/crop_reports/agricultural_labour_wages.json",
+          "size_kb": 3.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/crop_reports/agricultural_labour_wages.json"
+        },
+        {
+          "name": "aman_rice.json",
+          "title": "Aman Rice",
+          "path": "agriculture/crop_reports/aman_rice.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/crop_reports/aman_rice.json"
+        },
+        {
+          "name": "aus_rice.json",
+          "title": "Aus Rice",
+          "path": "agriculture/crop_reports/aus_rice.json",
+          "size_kb": 51.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/crop_reports/aus_rice.json"
+        },
+        {
+          "name": "boro_rice.json",
+          "title": "Boro Rice",
+          "path": "agriculture/crop_reports/boro_rice.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/crop_reports/boro_rice.json"
+        },
+        {
+          "name": "fruits_and_vegetables.json",
+          "title": "Fruits And Vegetables",
+          "path": "agriculture/crop_reports/fruits_and_vegetables.json",
+          "size_kb": 0.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/crop_reports/fruits_and_vegetables.json"
+        },
+        {
+          "name": "jute_crops.json",
+          "title": "Jute Crops",
+          "path": "agriculture/crop_reports/jute_crops.json",
+          "size_kb": 0.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/crop_reports/jute_crops.json"
+        },
+        {
+          "name": "pulses_oilseeds_and_spices.json",
+          "title": "Pulses Oilseeds And Spices",
+          "path": "agriculture/crop_reports/pulses_oilseeds_and_spices.json",
+          "size_kb": 1.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/crop_reports/pulses_oilseeds_and_spices.json"
+        },
+        {
+          "name": "wheat_maize_and_potato.json",
+          "title": "Wheat Maize And Potato",
+          "path": "agriculture/crop_reports/wheat_maize_and_potato.json",
+          "size_kb": 0.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/crop_reports/wheat_maize_and_potato.json"
+        },
+        {
+          "name": "yearbooks_and_general_crop_reports.json",
+          "title": "Yearbooks And General Crop Reports",
+          "path": "agriculture/crop_reports/yearbooks_and_general_crop_reports.json",
+          "size_kb": 4.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/crop_reports/yearbooks_and_general_crop_reports.json"
+        }
+      ]
+    },
+    {
+      "id": "dae_resources",
+      "title": "DAE Portal Resources",
+      "file_count": 5,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "farmer_e_services.json",
+          "title": "Farmer E Services",
+          "path": "agriculture/dae_resources/farmer_e_services.json",
+          "size_kb": 2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/dae_resources/farmer_e_services.json"
+        },
+        {
+          "name": "notices_and_circulars.json",
+          "title": "Notices And Circulars",
+          "path": "agriculture/dae_resources/notices_and_circulars.json",
+          "size_kb": 4.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/dae_resources/notices_and_circulars.json"
+        },
+        {
+          "name": "officers_and_contacts.json",
+          "title": "Officers And Contacts",
+          "path": "agriculture/dae_resources/officers_and_contacts.json",
+          "size_kb": 1.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/dae_resources/officers_and_contacts.json"
+        },
+        {
+          "name": "projects_and_programs.json",
+          "title": "Projects And Programs",
+          "path": "agriculture/dae_resources/projects_and_programs.json",
+          "size_kb": 0.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/dae_resources/projects_and_programs.json"
+        },
+        {
+          "name": "publications_and_manuals.json",
+          "title": "Publications And Manuals",
+          "path": "agriculture/dae_resources/publications_and_manuals.json",
+          "size_kb": 17.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/dae_resources/publications_and_manuals.json"
+        }
+      ]
+    },
+    {
+      "id": "divisions",
+      "title": "By Division & District",
+      "file_count": 64,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "Barguna.json",
+          "title": "Barguna",
+          "path": "agriculture/divisions/Barishal/Barguna.json",
+          "size_kb": 2.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Barishal/Barguna.json"
+        },
+        {
+          "name": "Barishal.json",
+          "title": "Barishal",
+          "path": "agriculture/divisions/Barishal/Barishal.json",
+          "size_kb": 1.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Barishal/Barishal.json"
+        },
+        {
+          "name": "Bhola.json",
+          "title": "Bhola",
+          "path": "agriculture/divisions/Barishal/Bhola.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Barishal/Bhola.json"
+        },
+        {
+          "name": "Jhalakathi.json",
+          "title": "Jhalakathi",
+          "path": "agriculture/divisions/Barishal/Jhalakathi.json",
+          "size_kb": 2.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Barishal/Jhalakathi.json"
+        },
+        {
+          "name": "Patuakhali.json",
+          "title": "Patuakhali",
+          "path": "agriculture/divisions/Barishal/Patuakhali.json",
+          "size_kb": 1.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Barishal/Patuakhali.json"
+        },
+        {
+          "name": "Pirojpur.json",
+          "title": "Pirojpur",
+          "path": "agriculture/divisions/Barishal/Pirojpur.json",
+          "size_kb": 2.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Barishal/Pirojpur.json"
+        },
+        {
+          "name": "Bandarban.json",
+          "title": "Bandarban",
+          "path": "agriculture/divisions/Chattogram/Bandarban.json",
+          "size_kb": 5.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Chattogram/Bandarban.json"
+        },
+        {
+          "name": "Brahmanbaria.json",
+          "title": "Brahmanbaria",
+          "path": "agriculture/divisions/Chattogram/Brahmanbaria.json",
+          "size_kb": 5.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Chattogram/Brahmanbaria.json"
+        },
+        {
+          "name": "Chandpur.json",
+          "title": "Chandpur",
+          "path": "agriculture/divisions/Chattogram/Chandpur.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Chattogram/Chandpur.json"
+        },
+        {
+          "name": "Chattogram.json",
+          "title": "Chattogram",
+          "path": "agriculture/divisions/Chattogram/Chattogram.json",
+          "size_kb": 2.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Chattogram/Chattogram.json"
+        },
+        {
+          "name": "Cox's Bazar.json",
+          "title": "Cox'S Bazar",
+          "path": "agriculture/divisions/Chattogram/Cox's Bazar.json",
+          "size_kb": 2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Chattogram/Cox's%20Bazar.json"
+        },
+        {
+          "name": "Cumilla.json",
+          "title": "Cumilla",
+          "path": "agriculture/divisions/Chattogram/Cumilla.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Chattogram/Cumilla.json"
+        },
+        {
+          "name": "Feni.json",
+          "title": "Feni",
+          "path": "agriculture/divisions/Chattogram/Feni.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Chattogram/Feni.json"
+        },
+        {
+          "name": "Khagrachhari.json",
+          "title": "Khagrachhari",
+          "path": "agriculture/divisions/Chattogram/Khagrachhari.json",
+          "size_kb": 5.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Chattogram/Khagrachhari.json"
+        },
+        {
+          "name": "Lakshmipur.json",
+          "title": "Lakshmipur",
+          "path": "agriculture/divisions/Chattogram/Lakshmipur.json",
+          "size_kb": 5.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Chattogram/Lakshmipur.json"
+        },
+        {
+          "name": "Noakhali.json",
+          "title": "Noakhali",
+          "path": "agriculture/divisions/Chattogram/Noakhali.json",
+          "size_kb": 1.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Chattogram/Noakhali.json"
+        },
+        {
+          "name": "Rangamati.json",
+          "title": "Rangamati",
+          "path": "agriculture/divisions/Chattogram/Rangamati.json",
+          "size_kb": 1.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Chattogram/Rangamati.json"
+        },
+        {
+          "name": "Dhaka.json",
+          "title": "Dhaka",
+          "path": "agriculture/divisions/Dhaka/Dhaka.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Dhaka/Dhaka.json"
+        },
+        {
+          "name": "Faridpur.json",
+          "title": "Faridpur",
+          "path": "agriculture/divisions/Dhaka/Faridpur.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Dhaka/Faridpur.json"
+        },
+        {
+          "name": "Gazipur.json",
+          "title": "Gazipur",
+          "path": "agriculture/divisions/Dhaka/Gazipur.json",
+          "size_kb": 0.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Dhaka/Gazipur.json"
+        },
+        {
+          "name": "Gopalganj.json",
+          "title": "Gopalganj",
+          "path": "agriculture/divisions/Dhaka/Gopalganj.json",
+          "size_kb": 0.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Dhaka/Gopalganj.json"
+        },
+        {
+          "name": "Kishoreganj.json",
+          "title": "Kishoreganj",
+          "path": "agriculture/divisions/Dhaka/Kishoreganj.json",
+          "size_kb": 2.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Dhaka/Kishoreganj.json"
+        },
+        {
+          "name": "Madaripur.json",
+          "title": "Madaripur",
+          "path": "agriculture/divisions/Dhaka/Madaripur.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Dhaka/Madaripur.json"
+        },
+        {
+          "name": "Manikganj.json",
+          "title": "Manikganj",
+          "path": "agriculture/divisions/Dhaka/Manikganj.json",
+          "size_kb": 2.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Dhaka/Manikganj.json"
+        },
+        {
+          "name": "Munshiganj.json",
+          "title": "Munshiganj",
+          "path": "agriculture/divisions/Dhaka/Munshiganj.json",
+          "size_kb": 2.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Dhaka/Munshiganj.json"
+        },
+        {
+          "name": "Narayanganj.json",
+          "title": "Narayanganj",
+          "path": "agriculture/divisions/Dhaka/Narayanganj.json",
+          "size_kb": 2.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Dhaka/Narayanganj.json"
+        },
+        {
+          "name": "Narsingdi.json",
+          "title": "Narsingdi",
+          "path": "agriculture/divisions/Dhaka/Narsingdi.json",
+          "size_kb": 2.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Dhaka/Narsingdi.json"
+        },
+        {
+          "name": "Rajbari.json",
+          "title": "Rajbari",
+          "path": "agriculture/divisions/Dhaka/Rajbari.json",
+          "size_kb": 2.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Dhaka/Rajbari.json"
+        },
+        {
+          "name": "Shariatpur.json",
+          "title": "Shariatpur",
+          "path": "agriculture/divisions/Dhaka/Shariatpur.json",
+          "size_kb": 2.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Dhaka/Shariatpur.json"
+        },
+        {
+          "name": "Tangail.json",
+          "title": "Tangail",
+          "path": "agriculture/divisions/Dhaka/Tangail.json",
+          "size_kb": 1.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Dhaka/Tangail.json"
+        },
+        {
+          "name": "Bagerhat.json",
+          "title": "Bagerhat",
+          "path": "agriculture/divisions/Khulna/Bagerhat.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Khulna/Bagerhat.json"
+        },
+        {
+          "name": "Chuadanga.json",
+          "title": "Chuadanga",
+          "path": "agriculture/divisions/Khulna/Chuadanga.json",
+          "size_kb": 1.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Khulna/Chuadanga.json"
+        },
+        {
+          "name": "Jashore.json",
+          "title": "Jashore",
+          "path": "agriculture/divisions/Khulna/Jashore.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Khulna/Jashore.json"
+        },
+        {
+          "name": "Jhenaidah.json",
+          "title": "Jhenaidah",
+          "path": "agriculture/divisions/Khulna/Jhenaidah.json",
+          "size_kb": 2.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Khulna/Jhenaidah.json"
+        },
+        {
+          "name": "Khulna.json",
+          "title": "Khulna",
+          "path": "agriculture/divisions/Khulna/Khulna.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Khulna/Khulna.json"
+        },
+        {
+          "name": "Kushtia.json",
+          "title": "Kushtia",
+          "path": "agriculture/divisions/Khulna/Kushtia.json",
+          "size_kb": 0.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Khulna/Kushtia.json"
+        },
+        {
+          "name": "Magura.json",
+          "title": "Magura",
+          "path": "agriculture/divisions/Khulna/Magura.json",
+          "size_kb": 2.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Khulna/Magura.json"
+        },
+        {
+          "name": "Meherpur.json",
+          "title": "Meherpur",
+          "path": "agriculture/divisions/Khulna/Meherpur.json",
+          "size_kb": 2.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Khulna/Meherpur.json"
+        },
+        {
+          "name": "Narail.json",
+          "title": "Narail",
+          "path": "agriculture/divisions/Khulna/Narail.json",
+          "size_kb": 2.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Khulna/Narail.json"
+        },
+        {
+          "name": "Satkhira.json",
+          "title": "Satkhira",
+          "path": "agriculture/divisions/Khulna/Satkhira.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Khulna/Satkhira.json"
+        },
+        {
+          "name": "Jamalpur.json",
+          "title": "Jamalpur",
+          "path": "agriculture/divisions/Mymensingh/Jamalpur.json",
+          "size_kb": 1.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Mymensingh/Jamalpur.json"
+        },
+        {
+          "name": "Mymensingh.json",
+          "title": "Mymensingh",
+          "path": "agriculture/divisions/Mymensingh/Mymensingh.json",
+          "size_kb": 1.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Mymensingh/Mymensingh.json"
+        },
+        {
+          "name": "Netrokona.json",
+          "title": "Netrokona",
+          "path": "agriculture/divisions/Mymensingh/Netrokona.json",
+          "size_kb": 0.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Mymensingh/Netrokona.json"
+        },
+        {
+          "name": "Sherpur.json",
+          "title": "Sherpur",
+          "path": "agriculture/divisions/Mymensingh/Sherpur.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Mymensingh/Sherpur.json"
+        },
+        {
+          "name": "Bogura.json",
+          "title": "Bogura",
+          "path": "agriculture/divisions/Rajshahi/Bogura.json",
+          "size_kb": 1.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rajshahi/Bogura.json"
+        },
+        {
+          "name": "Chapainawabganj.json",
+          "title": "Chapainawabganj",
+          "path": "agriculture/divisions/Rajshahi/Chapainawabganj.json",
+          "size_kb": 2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rajshahi/Chapainawabganj.json"
+        },
+        {
+          "name": "Joypurhat.json",
+          "title": "Joypurhat",
+          "path": "agriculture/divisions/Rajshahi/Joypurhat.json",
+          "size_kb": 2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rajshahi/Joypurhat.json"
+        },
+        {
+          "name": "Naogaon.json",
+          "title": "Naogaon",
+          "path": "agriculture/divisions/Rajshahi/Naogaon.json",
+          "size_kb": 0.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rajshahi/Naogaon.json"
+        },
+        {
+          "name": "Natore.json",
+          "title": "Natore",
+          "path": "agriculture/divisions/Rajshahi/Natore.json",
+          "size_kb": 2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rajshahi/Natore.json"
+        },
+        {
+          "name": "Pabna.json",
+          "title": "Pabna",
+          "path": "agriculture/divisions/Rajshahi/Pabna.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rajshahi/Pabna.json"
+        },
+        {
+          "name": "Rajshahi.json",
+          "title": "Rajshahi",
+          "path": "agriculture/divisions/Rajshahi/Rajshahi.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rajshahi/Rajshahi.json"
+        },
+        {
+          "name": "Sirajganj.json",
+          "title": "Sirajganj",
+          "path": "agriculture/divisions/Rajshahi/Sirajganj.json",
+          "size_kb": 0.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rajshahi/Sirajganj.json"
+        },
+        {
+          "name": "Dinajpur.json",
+          "title": "Dinajpur",
+          "path": "agriculture/divisions/Rangpur/Dinajpur.json",
+          "size_kb": 1.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rangpur/Dinajpur.json"
+        },
+        {
+          "name": "Gaibandha.json",
+          "title": "Gaibandha",
+          "path": "agriculture/divisions/Rangpur/Gaibandha.json",
+          "size_kb": 2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rangpur/Gaibandha.json"
+        },
+        {
+          "name": "Kurigram.json",
+          "title": "Kurigram",
+          "path": "agriculture/divisions/Rangpur/Kurigram.json",
+          "size_kb": 0.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rangpur/Kurigram.json"
+        },
+        {
+          "name": "Lalmonirhat.json",
+          "title": "Lalmonirhat",
+          "path": "agriculture/divisions/Rangpur/Lalmonirhat.json",
+          "size_kb": 2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rangpur/Lalmonirhat.json"
+        },
+        {
+          "name": "Nilphamari.json",
+          "title": "Nilphamari",
+          "path": "agriculture/divisions/Rangpur/Nilphamari.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rangpur/Nilphamari.json"
+        },
+        {
+          "name": "Panchagarh.json",
+          "title": "Panchagarh",
+          "path": "agriculture/divisions/Rangpur/Panchagarh.json",
+          "size_kb": 2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rangpur/Panchagarh.json"
+        },
+        {
+          "name": "Rangpur.json",
+          "title": "Rangpur",
+          "path": "agriculture/divisions/Rangpur/Rangpur.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rangpur/Rangpur.json"
+        },
+        {
+          "name": "Thakurgaon.json",
+          "title": "Thakurgaon",
+          "path": "agriculture/divisions/Rangpur/Thakurgaon.json",
+          "size_kb": 2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Rangpur/Thakurgaon.json"
+        },
+        {
+          "name": "Habiganj.json",
+          "title": "Habiganj",
+          "path": "agriculture/divisions/Sylhet/Habiganj.json",
+          "size_kb": 1.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Sylhet/Habiganj.json"
+        },
+        {
+          "name": "Moulvibazar.json",
+          "title": "Moulvibazar",
+          "path": "agriculture/divisions/Sylhet/Moulvibazar.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Sylhet/Moulvibazar.json"
+        },
+        {
+          "name": "Sunamganj.json",
+          "title": "Sunamganj",
+          "path": "agriculture/divisions/Sylhet/Sunamganj.json",
+          "size_kb": 1.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Sylhet/Sunamganj.json"
+        },
+        {
+          "name": "Sylhet.json",
+          "title": "Sylhet",
+          "path": "agriculture/divisions/Sylhet/Sylhet.json",
+          "size_kb": 1.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/agriculture/divisions/Sylhet/Sylhet.json"
+        }
+      ]
+    }
+  ]
+}

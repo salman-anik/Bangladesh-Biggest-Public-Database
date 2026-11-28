@@ -1,0 +1,85 @@
+{
+  "name": "fisheries",
+  "title": "Fisheries & Aquaculture",
+  "domain": "Nature & Agriculture",
+  "description": "40 native & commercial fish species, division-level capture/culture/marine production & inland water body resources.",
+  "is_new": true,
+  "has_upazila_explorer": false,
+  "total_files": 6,
+  "total_subfolders": 0,
+  "total_size_mb": 0.02,
+  "subcategories": [
+    {
+      "id": "division_production",
+      "title": "Division Production",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "fisheries_production_by_division.json",
+          "title": "Fisheries Production By Division",
+          "path": "fisheries/fisheries_production_by_division.json",
+          "size_kb": 2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/fisheries/fisheries_production_by_division.json"
+        },
+        {
+          "name": "fisheries_production_by_division.csv",
+          "title": "Fisheries Production By Division",
+          "path": "fisheries/fisheries_production_by_division.csv",
+          "size_kb": 0.7,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/fisheries/fisheries_production_by_division.csv"
+        }
+      ]
+    },
+    {
+      "id": "fish_species",
+      "title": "Fish Species (40)",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "fish_species.json",
+          "title": "Fish Species",
+          "path": "fisheries/fish_species.json",
+          "size_kb": 13.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/fisheries/fish_species.json"
+        },
+        {
+          "name": "fish_species.csv",
+          "title": "Fish Species",
+          "path": "fisheries/fish_species.csv",
+          "size_kb": 5.8,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/fisheries/fish_species.csv"
+        }
+      ]
+    },
+    {
+      "id": "water_bodies",
+      "title": "Water Bodies & Resources",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "water_bodies_resources.json",
+          "title": "Water Bodies Resources",
+          "path": "fisheries/water_bodies_resources.json",
+          "size_kb": 2.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/fisheries/water_bodies_resources.json"
+        },
+        {
+          "name": "water_bodies_resources.csv",
+          "title": "Water Bodies Resources",
+          "path": "fisheries/water_bodies_resources.csv",
+          "size_kb": 0.9,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/fisheries/water_bodies_resources.csv"
+        }
+      ]
+    }
+  ]
+}

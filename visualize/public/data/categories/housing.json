@@ -1,0 +1,85 @@
+{
+  "name": "housing",
+  "title": "Housing & Urban Dev",
+  "domain": "Infrastructure & Energy",
+  "description": "12 City Corporations census profiles, Census 2022 housing structure types & division-wise urban-rural population splits.",
+  "is_new": true,
+  "has_upazila_explorer": false,
+  "total_files": 6,
+  "total_subfolders": 0,
+  "total_size_mb": 0.01,
+  "subcategories": [
+    {
+      "id": "city_corporations",
+      "title": "12 City Corporations",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "city_corporations.json",
+          "title": "City Corporations",
+          "path": "housing/city_corporations.json",
+          "size_kb": 3.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/housing/city_corporations.json"
+        },
+        {
+          "name": "city_corporations.csv",
+          "title": "City Corporations",
+          "path": "housing/city_corporations.csv",
+          "size_kb": 1.2,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/housing/city_corporations.csv"
+        }
+      ]
+    },
+    {
+      "id": "housing_structures",
+      "title": "Housing Structures",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "housing_structures_division.json",
+          "title": "Housing Structures Division",
+          "path": "housing/housing_structures_division.json",
+          "size_kb": 2.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/housing/housing_structures_division.json"
+        },
+        {
+          "name": "housing_structures_division.csv",
+          "title": "Housing Structures Division",
+          "path": "housing/housing_structures_division.csv",
+          "size_kb": 0.5,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/housing/housing_structures_division.csv"
+        }
+      ]
+    },
+    {
+      "id": "urban_rural",
+      "title": "Urban & Rural Population",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "urban_rural_population.json",
+          "title": "Urban Rural Population",
+          "path": "housing/urban_rural_population.json",
+          "size_kb": 1.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/housing/urban_rural_population.json"
+        },
+        {
+          "name": "urban_rural_population.csv",
+          "title": "Urban Rural Population",
+          "path": "housing/urban_rural_population.csv",
+          "size_kb": 0.5,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/housing/urban_rural_population.csv"
+        }
+      ]
+    }
+  ]
+}

@@ -7,7 +7,7 @@ export const EBOOK_LIBRARY_URL = 'https://salman-anik.github.io/Bangladesh-Bigge
 
 export const NAV_ITEMS = [
   { id: 'home', label: 'Overview', shortLabel: 'Overview' },
-  { id: 'catalog', label: 'Dataset Catalog', shortLabel: 'Catalog' },
+  { id: 'catalog', label: 'Categories', shortLabel: 'Categories' },
   { id: 'explorer', label: 'Upazila Explorer', shortLabel: '494 Upazilas' },
   { id: 'analytics', label: 'National Analytics', shortLabel: 'Analytics' },
   { id: 'ai-hub', label: 'Bangla AI Hub', shortLabel: 'Bangla AI' },
@@ -26,13 +26,13 @@ export const DOMAINS = [
 ];
 
 export const DOMAIN_BADGE_STYLES = {
-  'Geography & Land': 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/20',
-  'Economy & Trade': 'bg-amber-500/10 text-amber-700 dark:text-amber-300 border-amber-500/20',
-  'Infrastructure & Energy': 'bg-sky-500/10 text-sky-700 dark:text-sky-300 border-sky-500/20',
-  'People & Governance': 'bg-violet-500/10 text-violet-700 dark:text-violet-300 border-violet-500/20',
-  'Nature & Agriculture': 'bg-teal-500/10 text-teal-700 dark:text-teal-300 border-teal-500/20',
-  'AI & Tech': 'bg-rose-500/10 text-rose-700 dark:text-rose-300 border-rose-500/20',
-  'Reference & Law': 'bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border-indigo-500/20',
+  'Geography & Land': 'bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300 border-emerald-200 dark:border-emerald-500/20',
+  'Economy & Trade': 'bg-amber-50 text-amber-700 dark:bg-amber-500/10 dark:text-amber-300 border-amber-200 dark:border-amber-500/20',
+  'Infrastructure & Energy': 'bg-sky-50 text-sky-700 dark:bg-sky-500/10 dark:text-sky-300 border-sky-200 dark:border-sky-500/20',
+  'People & Governance': 'bg-violet-50 text-violet-700 dark:bg-violet-500/10 dark:text-violet-300 border-violet-200 dark:border-violet-500/20',
+  'Nature & Agriculture': 'bg-teal-50 text-teal-700 dark:bg-teal-500/10 dark:text-teal-300 border-teal-200 dark:border-teal-500/20',
+  'AI & Tech': 'bg-rose-50 text-rose-700 dark:bg-rose-500/10 dark:text-rose-300 border-rose-200 dark:border-rose-500/20',
+  'Reference & Law': 'bg-indigo-50 text-indigo-700 dark:bg-indigo-500/10 dark:text-indigo-300 border-indigo-200 dark:border-indigo-500/20',
 };
 
 export const DIVISION_COLORS = {
@@ -49,18 +49,18 @@ export const DIVISION_COLORS = {
 export const VERIFICATION_BADGES = {
   verified: {
     label: 'Verified',
-    className: 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/25',
+    className: 'bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300 border-emerald-200 dark:border-emerald-500/25',
   },
   partially_verified: {
     label: 'Partially Verified',
-    className: 'bg-amber-500/10 text-amber-700 dark:text-amber-300 border-amber-500/25',
+    className: 'bg-amber-50 text-amber-700 dark:bg-amber-500/10 dark:text-amber-300 border-amber-200 dark:border-amber-500/25',
   },
   unverified: {
     label: 'Unverified',
-    className: 'bg-slate-500/10 text-slate-600 dark:text-zinc-400 border-slate-500/25',
+    className: 'bg-slate-100 text-slate-600 dark:bg-slate-500/10 dark:text-zinc-400 border-slate-200 dark:border-slate-500/25',
   },
   source_only: {
     label: 'Source Index Only',
-    className: 'bg-sky-500/10 text-sky-700 dark:text-sky-300 border-sky-500/25',
+    className: 'bg-sky-50 text-sky-700 dark:bg-sky-500/10 dark:text-sky-300 border-sky-200 dark:border-sky-500/25',
   },
 };

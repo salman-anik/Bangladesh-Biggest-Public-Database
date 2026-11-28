@@ -1,0 +1,2045 @@
+{
+  "name": "land",
+  "title": "Land Khatians & 2.33 TB Maps",
+  "domain": "Geography & Land",
+  "description": "93,953+ digitized survey Khatians (CS/SA/RS/BS), 171K+ Mouzas & 226K+ Mouza Maps (2.33 TB archive).",
+  "is_new": false,
+  "has_upazila_explorer": true,
+  "total_files": 738,
+  "total_subfolders": 89,
+  "total_size_mb": 463.15,
+  "subcategories": [
+    {
+      "id": "master_datasets",
+      "title": "Master & Overview Datasets",
+      "file_count": 1,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "land/summary.json",
+          "size_kb": 0.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/summary.json"
+        }
+      ]
+    },
+    {
+      "id": "khatians",
+      "title": "Khatians",
+      "file_count": 509,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "AMTALI.json",
+          "title": "AMTALI",
+          "path": "land/khatians/Barishal/Barguna/AMTALI.json",
+          "size_kb": 25.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barguna/AMTALI.json"
+        },
+        {
+          "name": "BAMNA.json",
+          "title": "BAMNA",
+          "path": "land/khatians/Barishal/Barguna/BAMNA.json",
+          "size_kb": 34.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barguna/BAMNA.json"
+        },
+        {
+          "name": "BARGUNA SADAR.json",
+          "title": "BARGUNA SADAR",
+          "path": "land/khatians/Barishal/Barguna/BARGUNA SADAR.json",
+          "size_kb": 38.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barguna/BARGUNA%20SADAR.json"
+        },
+        {
+          "name": "BETAGI.json",
+          "title": "BETAGI",
+          "path": "land/khatians/Barishal/Barguna/BETAGI.json",
+          "size_kb": 25.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barguna/BETAGI.json"
+        },
+        {
+          "name": "PATHARGHATA.json",
+          "title": "PATHARGHATA",
+          "path": "land/khatians/Barishal/Barguna/PATHARGHATA.json",
+          "size_kb": 70.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barguna/PATHARGHATA.json"
+        },
+        {
+          "name": "TALTALI.json",
+          "title": "TALTALI",
+          "path": "land/khatians/Barishal/Barguna/TALTALI.json",
+          "size_kb": 17.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barguna/TALTALI.json"
+        },
+        {
+          "name": "AGAILJHARA.json",
+          "title": "AGAILJHARA",
+          "path": "land/khatians/Barishal/Barishal/AGAILJHARA.json",
+          "size_kb": 17.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barishal/AGAILJHARA.json"
+        },
+        {
+          "name": "BABUGANJ.json",
+          "title": "BABUGANJ",
+          "path": "land/khatians/Barishal/Barishal/BABUGANJ.json",
+          "size_kb": 22.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barishal/BABUGANJ.json"
+        },
+        {
+          "name": "BAKERGANJ.json",
+          "title": "BAKERGANJ",
+          "path": "land/khatians/Barishal/Barishal/BAKERGANJ.json",
+          "size_kb": 23.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barishal/BAKERGANJ.json"
+        },
+        {
+          "name": "BANARI PARA.json",
+          "title": "BANARI PARA",
+          "path": "land/khatians/Barishal/Barishal/BANARI PARA.json",
+          "size_kb": 29.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barishal/BANARI%20PARA.json"
+        },
+        {
+          "name": "BARISAL SADAR (KOTWALI).json",
+          "title": "BARISAL SADAR (KOTWALI)",
+          "path": "land/khatians/Barishal/Barishal/BARISAL SADAR (KOTWALI).json",
+          "size_kb": 26.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barishal/BARISAL%20SADAR%20(KOTWALI).json"
+        },
+        {
+          "name": "Barishal Sadar.json",
+          "title": "Barishal Sadar",
+          "path": "land/khatians/Barishal/Barishal/Barishal Sadar.json",
+          "size_kb": 21.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barishal/Barishal%20Sadar.json"
+        },
+        {
+          "name": "GAURNADI.json",
+          "title": "GAURNADI",
+          "path": "land/khatians/Barishal/Barishal/GAURNADI.json",
+          "size_kb": 33.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barishal/GAURNADI.json"
+        },
+        {
+          "name": "HIZLA.json",
+          "title": "HIZLA",
+          "path": "land/khatians/Barishal/Barishal/HIZLA.json",
+          "size_kb": 21,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barishal/HIZLA.json"
+        },
+        {
+          "name": "MEHENDIGANJ.json",
+          "title": "MEHENDIGANJ",
+          "path": "land/khatians/Barishal/Barishal/MEHENDIGANJ.json",
+          "size_kb": 22.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barishal/MEHENDIGANJ.json"
+        },
+        {
+          "name": "MULADI.json",
+          "title": "MULADI",
+          "path": "land/khatians/Barishal/Barishal/MULADI.json",
+          "size_kb": 28.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barishal/MULADI.json"
+        },
+        {
+          "name": "UJIRPUR.json",
+          "title": "UJIRPUR",
+          "path": "land/khatians/Barishal/Barishal/UJIRPUR.json",
+          "size_kb": 21.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Barishal/UJIRPUR.json"
+        },
+        {
+          "name": "Bhola Sadar.json",
+          "title": "Bhola Sadar",
+          "path": "land/khatians/Barishal/Bhola/Bhola Sadar.json",
+          "size_kb": 27.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Bhola/Bhola%20Sadar.json"
+        },
+        {
+          "name": "BORHANUDDIN.json",
+          "title": "BORHANUDDIN",
+          "path": "land/khatians/Barishal/Bhola/BORHANUDDIN.json",
+          "size_kb": 18.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Bhola/BORHANUDDIN.json"
+        },
+        {
+          "name": "CHAR FASSON.json",
+          "title": "CHAR FASSON",
+          "path": "land/khatians/Barishal/Bhola/CHAR FASSON.json",
+          "size_kb": 21.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Bhola/CHAR%20FASSON.json"
+        },
+        {
+          "name": "DAULAT KHAN.json",
+          "title": "DAULAT KHAN",
+          "path": "land/khatians/Barishal/Bhola/DAULAT KHAN.json",
+          "size_kb": 26.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Bhola/DAULAT%20KHAN.json"
+        },
+        {
+          "name": "LALMOHAN.json",
+          "title": "LALMOHAN",
+          "path": "land/khatians/Barishal/Bhola/LALMOHAN.json",
+          "size_kb": 28.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Bhola/LALMOHAN.json"
+        },
+        {
+          "name": "MANPURA.json",
+          "title": "MANPURA",
+          "path": "land/khatians/Barishal/Bhola/MANPURA.json",
+          "size_kb": 16.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Bhola/MANPURA.json"
+        },
+        {
+          "name": "TAZUMUDDIN.json",
+          "title": "TAZUMUDDIN",
+          "path": "land/khatians/Barishal/Bhola/TAZUMUDDIN.json",
+          "size_kb": 16.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Bhola/TAZUMUDDIN.json"
+        },
+        {
+          "name": "Jhalokati Sadar.json",
+          "title": "Jhalokati Sadar",
+          "path": "land/khatians/Barishal/Jhalokati/Jhalokati Sadar.json",
+          "size_kb": 22.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Jhalokati/Jhalokati%20Sadar.json"
+        },
+        {
+          "name": "Kanthalia.json",
+          "title": "Kanthalia",
+          "path": "land/khatians/Barishal/Jhalokati/Kanthalia.json",
+          "size_kb": 22.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Jhalokati/Kanthalia.json"
+        },
+        {
+          "name": "NALCHITY.json",
+          "title": "NALCHITY",
+          "path": "land/khatians/Barishal/Jhalokati/NALCHITY.json",
+          "size_kb": 25.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Jhalokati/NALCHITY.json"
+        },
+        {
+          "name": "RAJAPUR.json",
+          "title": "RAJAPUR",
+          "path": "land/khatians/Barishal/Jhalokati/RAJAPUR.json",
+          "size_kb": 24.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Jhalokati/RAJAPUR.json"
+        },
+        {
+          "name": "Bauphal.json",
+          "title": "Bauphal",
+          "path": "land/khatians/Barishal/Patuakhali/Bauphal.json",
+          "size_kb": 27.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Patuakhali/Bauphal.json"
+        },
+        {
+          "name": "DASHMINA.json",
+          "title": "DASHMINA",
+          "path": "land/khatians/Barishal/Patuakhali/DASHMINA.json",
+          "size_kb": 36.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Patuakhali/DASHMINA.json"
+        },
+        {
+          "name": "DUMKI UPAZILA.json",
+          "title": "DUMKI UPAZILA",
+          "path": "land/khatians/Barishal/Patuakhali/DUMKI UPAZILA.json",
+          "size_kb": 27.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Patuakhali/DUMKI%20UPAZILA.json"
+        },
+        {
+          "name": "GALACHIPA.json",
+          "title": "GALACHIPA",
+          "path": "land/khatians/Barishal/Patuakhali/GALACHIPA.json",
+          "size_kb": 39.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Patuakhali/GALACHIPA.json"
+        },
+        {
+          "name": "KALA PARA.json",
+          "title": "KALA PARA",
+          "path": "land/khatians/Barishal/Patuakhali/KALA PARA.json",
+          "size_kb": 29.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Patuakhali/KALA%20PARA.json"
+        },
+        {
+          "name": "MIRZAGANJ UPAZILA.json",
+          "title": "MIRZAGANJ UPAZILA",
+          "path": "land/khatians/Barishal/Patuakhali/MIRZAGANJ UPAZILA.json",
+          "size_kb": 27.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Patuakhali/MIRZAGANJ%20UPAZILA.json"
+        },
+        {
+          "name": "Patuakhali Sadar.json",
+          "title": "Patuakhali Sadar",
+          "path": "land/khatians/Barishal/Patuakhali/Patuakhali Sadar.json",
+          "size_kb": 23.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Patuakhali/Patuakhali%20Sadar.json"
+        },
+        {
+          "name": "Rangabali.json",
+          "title": "Rangabali",
+          "path": "land/khatians/Barishal/Patuakhali/Rangabali.json",
+          "size_kb": 20.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Patuakhali/Rangabali.json"
+        },
+        {
+          "name": "Bhandaria.json",
+          "title": "Bhandaria",
+          "path": "land/khatians/Barishal/Pirojpur/Bhandaria.json",
+          "size_kb": 22,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Pirojpur/Bhandaria.json"
+        },
+        {
+          "name": "Indurkani.json",
+          "title": "Indurkani",
+          "path": "land/khatians/Barishal/Pirojpur/Indurkani.json",
+          "size_kb": 17.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Pirojpur/Indurkani.json"
+        },
+        {
+          "name": "Kawkhali.json",
+          "title": "Kawkhali",
+          "path": "land/khatians/Barishal/Pirojpur/Kawkhali.json",
+          "size_kb": 25.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Pirojpur/Kawkhali.json"
+        },
+        {
+          "name": "MATHBARIA.json",
+          "title": "MATHBARIA",
+          "path": "land/khatians/Barishal/Pirojpur/MATHBARIA.json",
+          "size_kb": 26.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Pirojpur/MATHBARIA.json"
+        },
+        {
+          "name": "NAZIRPUR UPAZILA.json",
+          "title": "NAZIRPUR UPAZILA",
+          "path": "land/khatians/Barishal/Pirojpur/NAZIRPUR UPAZILA.json",
+          "size_kb": 27.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Pirojpur/NAZIRPUR%20UPAZILA.json"
+        },
+        {
+          "name": "NESARABAD (SWARUPKATI).json",
+          "title": "NESARABAD (SWARUPKATI)",
+          "path": "land/khatians/Barishal/Pirojpur/NESARABAD (SWARUPKATI).json",
+          "size_kb": 31.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Pirojpur/NESARABAD%20(SWARUPKATI).json"
+        },
+        {
+          "name": "PIROJPUR SADAR.json",
+          "title": "PIROJPUR SADAR",
+          "path": "land/khatians/Barishal/Pirojpur/PIROJPUR SADAR.json",
+          "size_kb": 24,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Pirojpur/PIROJPUR%20SADAR.json"
+        },
+        {
+          "name": "Swarupkathi.json",
+          "title": "Swarupkathi",
+          "path": "land/khatians/Barishal/Pirojpur/Swarupkathi.json",
+          "size_kb": 33749.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Barishal/Pirojpur/Swarupkathi.json"
+        },
+        {
+          "name": "AKHAURA.json",
+          "title": "AKHAURA",
+          "path": "land/khatians/Chattogram/Brahmanbaria/AKHAURA.json",
+          "size_kb": 22.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Brahmanbaria/AKHAURA.json"
+        },
+        {
+          "name": "ASHUGANJ.json",
+          "title": "ASHUGANJ",
+          "path": "land/khatians/Chattogram/Brahmanbaria/ASHUGANJ.json",
+          "size_kb": 18,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Brahmanbaria/ASHUGANJ.json"
+        },
+        {
+          "name": "BANCHHARAMPUR.json",
+          "title": "BANCHHARAMPUR",
+          "path": "land/khatians/Chattogram/Brahmanbaria/BANCHHARAMPUR.json",
+          "size_kb": 22.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Brahmanbaria/BANCHHARAMPUR.json"
+        },
+        {
+          "name": "BIJOYNAGAR.json",
+          "title": "BIJOYNAGAR",
+          "path": "land/khatians/Chattogram/Brahmanbaria/BIJOYNAGAR.json",
+          "size_kb": 10.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Brahmanbaria/BIJOYNAGAR.json"
+        },
+        {
+          "name": "BRAHMANBARIA SADAR.json",
+          "title": "BRAHMANBARIA SADAR",
+          "path": "land/khatians/Chattogram/Brahmanbaria/BRAHMANBARIA SADAR.json",
+          "size_kb": 24.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Brahmanbaria/BRAHMANBARIA%20SADAR.json"
+        },
+        {
+          "name": "KASBA.json",
+          "title": "KASBA",
+          "path": "land/khatians/Chattogram/Brahmanbaria/KASBA.json",
+          "size_kb": 19.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Brahmanbaria/KASBA.json"
+        },
+        {
+          "name": "NABINAGAR.json",
+          "title": "NABINAGAR",
+          "path": "land/khatians/Chattogram/Brahmanbaria/NABINAGAR.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Brahmanbaria/NABINAGAR.json"
+        },
+        {
+          "name": "NASIRNAGAR.json",
+          "title": "NASIRNAGAR",
+          "path": "land/khatians/Chattogram/Brahmanbaria/NASIRNAGAR.json",
+          "size_kb": 23.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Brahmanbaria/NASIRNAGAR.json"
+        },
+        {
+          "name": "SARAIL.json",
+          "title": "SARAIL",
+          "path": "land/khatians/Chattogram/Brahmanbaria/SARAIL.json",
+          "size_kb": 19.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Brahmanbaria/SARAIL.json"
+        },
+        {
+          "name": "CHANDPUR SADAR.json",
+          "title": "CHANDPUR SADAR",
+          "path": "land/khatians/Chattogram/Chandpur/CHANDPUR SADAR.json",
+          "size_kb": 28.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chandpur/CHANDPUR%20SADAR.json"
+        },
+        {
+          "name": "FARIDGANJ.json",
+          "title": "FARIDGANJ",
+          "path": "land/khatians/Chattogram/Chandpur/FARIDGANJ.json",
+          "size_kb": 12,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chandpur/FARIDGANJ.json"
+        },
+        {
+          "name": "HAIMCHAR.json",
+          "title": "HAIMCHAR",
+          "path": "land/khatians/Chattogram/Chandpur/HAIMCHAR.json",
+          "size_kb": 22.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chandpur/HAIMCHAR.json"
+        },
+        {
+          "name": "HAJIGANJ.json",
+          "title": "HAJIGANJ",
+          "path": "land/khatians/Chattogram/Chandpur/HAJIGANJ.json",
+          "size_kb": 29.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chandpur/HAJIGANJ.json"
+        },
+        {
+          "name": "KACHUA.json",
+          "title": "KACHUA",
+          "path": "land/khatians/Chattogram/Chandpur/KACHUA.json",
+          "size_kb": 24.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chandpur/KACHUA.json"
+        },
+        {
+          "name": "MATLAB DAKSHIN.json",
+          "title": "MATLAB DAKSHIN",
+          "path": "land/khatians/Chattogram/Chandpur/MATLAB DAKSHIN.json",
+          "size_kb": 32.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chandpur/MATLAB%20DAKSHIN.json"
+        },
+        {
+          "name": "MATLAB UTTAR.json",
+          "title": "MATLAB UTTAR",
+          "path": "land/khatians/Chattogram/Chandpur/MATLAB UTTAR.json",
+          "size_kb": 25.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chandpur/MATLAB%20UTTAR.json"
+        },
+        {
+          "name": "SHAHRASTI.json",
+          "title": "SHAHRASTI",
+          "path": "land/khatians/Chattogram/Chandpur/SHAHRASTI.json",
+          "size_kb": 46.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chandpur/SHAHRASTI.json"
+        },
+        {
+          "name": "Agrabad Revenue Circle.json",
+          "title": "Agrabad Revenue Circle",
+          "path": "land/khatians/Chattogram/Chattogram/Agrabad Revenue Circle.json",
+          "size_kb": 23.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/Agrabad%20Revenue%20Circle.json"
+        },
+        {
+          "name": "ANWARA.json",
+          "title": "ANWARA",
+          "path": "land/khatians/Chattogram/Chattogram/ANWARA.json",
+          "size_kb": 20.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/ANWARA.json"
+        },
+        {
+          "name": "Bakalia Revenue Circle.json",
+          "title": "Bakalia Revenue Circle",
+          "path": "land/khatians/Chattogram/Chattogram/Bakalia Revenue Circle.json",
+          "size_kb": 24.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/Bakalia%20Revenue%20Circle.json"
+        },
+        {
+          "name": "BANSHKHALI.json",
+          "title": "BANSHKHALI",
+          "path": "land/khatians/Chattogram/Chattogram/BANSHKHALI.json",
+          "size_kb": 21.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/BANSHKHALI.json"
+        },
+        {
+          "name": "BOALKHALI.json",
+          "title": "BOALKHALI",
+          "path": "land/khatians/Chattogram/Chattogram/BOALKHALI.json",
+          "size_kb": 23,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/BOALKHALI.json"
+        },
+        {
+          "name": "Chandagao Revenue Circle.json",
+          "title": "Chandagao Revenue Circle",
+          "path": "land/khatians/Chattogram/Chattogram/Chandagao Revenue Circle.json",
+          "size_kb": 21.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/Chandagao%20Revenue%20Circle.json"
+        },
+        {
+          "name": "CHANDANAISH.json",
+          "title": "CHANDANAISH",
+          "path": "land/khatians/Chattogram/Chattogram/CHANDANAISH.json",
+          "size_kb": 22.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/CHANDANAISH.json"
+        },
+        {
+          "name": "Chittagong Sadar Revenue Circle.json",
+          "title": "Chittagong Sadar Revenue Circle",
+          "path": "land/khatians/Chattogram/Chattogram/Chittagong Sadar Revenue Circle.json",
+          "size_kb": 23.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/Chittagong%20Sadar%20Revenue%20Circle.json"
+        },
+        {
+          "name": "FATIKCHHARI.json",
+          "title": "FATIKCHHARI",
+          "path": "land/khatians/Chattogram/Chattogram/FATIKCHHARI.json",
+          "size_kb": 4.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/FATIKCHHARI.json"
+        },
+        {
+          "name": "HATHAZARI.json",
+          "title": "HATHAZARI",
+          "path": "land/khatians/Chattogram/Chattogram/HATHAZARI.json",
+          "size_kb": 27.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/HATHAZARI.json"
+        },
+        {
+          "name": "KARNAFULI.json",
+          "title": "KARNAFULI",
+          "path": "land/khatians/Chattogram/Chattogram/KARNAFULI.json",
+          "size_kb": 21,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/KARNAFULI.json"
+        },
+        {
+          "name": "Kattali Revenue Circle.json",
+          "title": "Kattali Revenue Circle",
+          "path": "land/khatians/Chattogram/Chattogram/Kattali Revenue Circle.json",
+          "size_kb": 24.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/Kattali%20Revenue%20Circle.json"
+        },
+        {
+          "name": "LOHAGARA.json",
+          "title": "LOHAGARA",
+          "path": "land/khatians/Chattogram/Chattogram/LOHAGARA.json",
+          "size_kb": 38.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/LOHAGARA.json"
+        },
+        {
+          "name": "MIRSHARAI.json",
+          "title": "MIRSHARAI",
+          "path": "land/khatians/Chattogram/Chattogram/MIRSHARAI.json",
+          "size_kb": 25.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/MIRSHARAI.json"
+        },
+        {
+          "name": "Patenga Revenue Circle.json",
+          "title": "Patenga Revenue Circle",
+          "path": "land/khatians/Chattogram/Chattogram/Patenga Revenue Circle.json",
+          "size_kb": 22.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/Patenga%20Revenue%20Circle.json"
+        },
+        {
+          "name": "PATIYA.json",
+          "title": "PATIYA",
+          "path": "land/khatians/Chattogram/Chattogram/PATIYA.json",
+          "size_kb": 23.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/PATIYA.json"
+        },
+        {
+          "name": "RANGUNIA.json",
+          "title": "RANGUNIA",
+          "path": "land/khatians/Chattogram/Chattogram/RANGUNIA.json",
+          "size_kb": 23.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/RANGUNIA.json"
+        },
+        {
+          "name": "RAOZAN.json",
+          "title": "RAOZAN",
+          "path": "land/khatians/Chattogram/Chattogram/RAOZAN.json",
+          "size_kb": 22.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/RAOZAN.json"
+        },
+        {
+          "name": "SANDWIP.json",
+          "title": "SANDWIP",
+          "path": "land/khatians/Chattogram/Chattogram/SANDWIP.json",
+          "size_kb": 20.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/SANDWIP.json"
+        },
+        {
+          "name": "SATKANIA.json",
+          "title": "SATKANIA",
+          "path": "land/khatians/Chattogram/Chattogram/SATKANIA.json",
+          "size_kb": 22.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/SATKANIA.json"
+        },
+        {
+          "name": "SITAKUNDA.json",
+          "title": "SITAKUNDA",
+          "path": "land/khatians/Chattogram/Chattogram/SITAKUNDA.json",
+          "size_kb": 28.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Chattogram/SITAKUNDA.json"
+        },
+        {
+          "name": "CHAKARIA.json",
+          "title": "CHAKARIA",
+          "path": "land/khatians/Chattogram/Coxs Bazar/CHAKARIA.json",
+          "size_kb": 22.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Coxs%20Bazar/CHAKARIA.json"
+        },
+        {
+          "name": "COXS BAZAR SADAR.json",
+          "title": "COXS BAZAR SADAR",
+          "path": "land/khatians/Chattogram/Coxs Bazar/COXS BAZAR SADAR.json",
+          "size_kb": 24.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Coxs%20Bazar/COXS%20BAZAR%20SADAR.json"
+        },
+        {
+          "name": "KUTUBDIA.json",
+          "title": "KUTUBDIA",
+          "path": "land/khatians/Chattogram/Coxs Bazar/KUTUBDIA.json",
+          "size_kb": 27.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Coxs%20Bazar/KUTUBDIA.json"
+        },
+        {
+          "name": "MAHESHKHALI.json",
+          "title": "MAHESHKHALI",
+          "path": "land/khatians/Chattogram/Coxs Bazar/MAHESHKHALI.json",
+          "size_kb": 20.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Coxs%20Bazar/MAHESHKHALI.json"
+        },
+        {
+          "name": "Matamuhuri.json",
+          "title": "Matamuhuri",
+          "path": "land/khatians/Chattogram/Coxs Bazar/Matamuhuri.json",
+          "size_kb": 22.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Coxs%20Bazar/Matamuhuri.json"
+        },
+        {
+          "name": "PEKUA.json",
+          "title": "PEKUA",
+          "path": "land/khatians/Chattogram/Coxs Bazar/PEKUA.json",
+          "size_kb": 19.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Coxs%20Bazar/PEKUA.json"
+        },
+        {
+          "name": "RAMU.json",
+          "title": "RAMU",
+          "path": "land/khatians/Chattogram/Coxs Bazar/RAMU.json",
+          "size_kb": 19.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Coxs%20Bazar/RAMU.json"
+        },
+        {
+          "name": "TEKNAF.json",
+          "title": "TEKNAF",
+          "path": "land/khatians/Chattogram/Coxs Bazar/TEKNAF.json",
+          "size_kb": 22.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Coxs%20Bazar/TEKNAF.json"
+        },
+        {
+          "name": "UKHIA.json",
+          "title": "UKHIA",
+          "path": "land/khatians/Chattogram/Coxs Bazar/UKHIA.json",
+          "size_kb": 22.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Coxs%20Bazar/UKHIA.json"
+        },
+        {
+          "name": "ADARSHA SADAR.json",
+          "title": "ADARSHA SADAR",
+          "path": "land/khatians/Chattogram/Cumilla/ADARSHA SADAR.json",
+          "size_kb": 27,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/ADARSHA%20SADAR.json"
+        },
+        {
+          "name": "BARURA.json",
+          "title": "BARURA",
+          "path": "land/khatians/Chattogram/Cumilla/BARURA.json",
+          "size_kb": 24.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/BARURA.json"
+        },
+        {
+          "name": "BRAHMANPARA.json",
+          "title": "BRAHMANPARA",
+          "path": "land/khatians/Chattogram/Cumilla/BRAHMANPARA.json",
+          "size_kb": 18.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/BRAHMANPARA.json"
+        },
+        {
+          "name": "BURICHANG.json",
+          "title": "BURICHANG",
+          "path": "land/khatians/Chattogram/Cumilla/BURICHANG.json",
+          "size_kb": 33.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/BURICHANG.json"
+        },
+        {
+          "name": "CHANDINA.json",
+          "title": "CHANDINA",
+          "path": "land/khatians/Chattogram/Cumilla/CHANDINA.json",
+          "size_kb": 21.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/CHANDINA.json"
+        },
+        {
+          "name": "CHAUDDAGRAM.json",
+          "title": "CHAUDDAGRAM",
+          "path": "land/khatians/Chattogram/Cumilla/CHAUDDAGRAM.json",
+          "size_kb": 23.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/CHAUDDAGRAM.json"
+        },
+        {
+          "name": "COMILLA SADAR DAKSHIN.json",
+          "title": "COMILLA SADAR DAKSHIN",
+          "path": "land/khatians/Chattogram/Cumilla/COMILLA SADAR DAKSHIN.json",
+          "size_kb": 26.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/COMILLA%20SADAR%20DAKSHIN.json"
+        },
+        {
+          "name": "Cumilla Sadar.json",
+          "title": "Cumilla Sadar",
+          "path": "land/khatians/Chattogram/Cumilla/Cumilla Sadar.json",
+          "size_kb": 25.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/Cumilla%20Sadar.json"
+        },
+        {
+          "name": "DAUDKANDI.json",
+          "title": "DAUDKANDI",
+          "path": "land/khatians/Chattogram/Cumilla/DAUDKANDI.json",
+          "size_kb": 23,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/DAUDKANDI.json"
+        },
+        {
+          "name": "DEBIDWAR.json",
+          "title": "DEBIDWAR",
+          "path": "land/khatians/Chattogram/Cumilla/DEBIDWAR.json",
+          "size_kb": 23.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/DEBIDWAR.json"
+        },
+        {
+          "name": "HOMNA.json",
+          "title": "HOMNA",
+          "path": "land/khatians/Chattogram/Cumilla/HOMNA.json",
+          "size_kb": 24.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/HOMNA.json"
+        },
+        {
+          "name": "LAKSAM.json",
+          "title": "LAKSAM",
+          "path": "land/khatians/Chattogram/Cumilla/LAKSAM.json",
+          "size_kb": 21.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/LAKSAM.json"
+        },
+        {
+          "name": "Lalmai.json",
+          "title": "Lalmai",
+          "path": "land/khatians/Chattogram/Cumilla/Lalmai.json",
+          "size_kb": 20.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/Lalmai.json"
+        },
+        {
+          "name": "MANOHARGANJ.json",
+          "title": "MANOHARGANJ",
+          "path": "land/khatians/Chattogram/Cumilla/MANOHARGANJ.json",
+          "size_kb": 48.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/MANOHARGANJ.json"
+        },
+        {
+          "name": "MEGHNA.json",
+          "title": "MEGHNA",
+          "path": "land/khatians/Chattogram/Cumilla/MEGHNA.json",
+          "size_kb": 17,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/MEGHNA.json"
+        },
+        {
+          "name": "MURADNAGAR.json",
+          "title": "MURADNAGAR",
+          "path": "land/khatians/Chattogram/Cumilla/MURADNAGAR.json",
+          "size_kb": 20.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/MURADNAGAR.json"
+        },
+        {
+          "name": "NANGALKOT.json",
+          "title": "NANGALKOT",
+          "path": "land/khatians/Chattogram/Cumilla/NANGALKOT.json",
+          "size_kb": 17,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/NANGALKOT.json"
+        },
+        {
+          "name": "TITAS.json",
+          "title": "TITAS",
+          "path": "land/khatians/Chattogram/Cumilla/TITAS.json",
+          "size_kb": 17,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Cumilla/TITAS.json"
+        },
+        {
+          "name": "CHHAGALNAIYA.json",
+          "title": "CHHAGALNAIYA",
+          "path": "land/khatians/Chattogram/Feni/CHHAGALNAIYA.json",
+          "size_kb": 22.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Feni/CHHAGALNAIYA.json"
+        },
+        {
+          "name": "DAGANBHUIYAN.json",
+          "title": "DAGANBHUIYAN",
+          "path": "land/khatians/Chattogram/Feni/DAGANBHUIYAN.json",
+          "size_kb": 23.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Feni/DAGANBHUIYAN.json"
+        },
+        {
+          "name": "Feni Sadar.json",
+          "title": "Feni Sadar",
+          "path": "land/khatians/Chattogram/Feni/Feni Sadar.json",
+          "size_kb": 18.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Feni/Feni%20Sadar.json"
+        },
+        {
+          "name": "FULGAZI.json",
+          "title": "FULGAZI",
+          "path": "land/khatians/Chattogram/Feni/FULGAZI.json",
+          "size_kb": 24.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Feni/FULGAZI.json"
+        },
+        {
+          "name": "PARSHURAM.json",
+          "title": "PARSHURAM",
+          "path": "land/khatians/Chattogram/Feni/PARSHURAM.json",
+          "size_kb": 21,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Feni/PARSHURAM.json"
+        },
+        {
+          "name": "SONAGAZI.json",
+          "title": "SONAGAZI",
+          "path": "land/khatians/Chattogram/Feni/SONAGAZI.json",
+          "size_kb": 22.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Feni/SONAGAZI.json"
+        },
+        {
+          "name": "Kamalnagar.json",
+          "title": "Kamalnagar",
+          "path": "land/khatians/Chattogram/Lakshmipur/Kamalnagar.json",
+          "size_kb": 19.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Lakshmipur/Kamalnagar.json"
+        },
+        {
+          "name": "Lakshmipur Sadar.json",
+          "title": "Lakshmipur Sadar",
+          "path": "land/khatians/Chattogram/Lakshmipur/Lakshmipur Sadar.json",
+          "size_kb": 18.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Lakshmipur/Lakshmipur%20Sadar.json"
+        },
+        {
+          "name": "RAMGANJ.json",
+          "title": "RAMGANJ",
+          "path": "land/khatians/Chattogram/Lakshmipur/RAMGANJ.json",
+          "size_kb": 22.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Lakshmipur/RAMGANJ.json"
+        },
+        {
+          "name": "RAMGATI.json",
+          "title": "RAMGATI",
+          "path": "land/khatians/Chattogram/Lakshmipur/RAMGATI.json",
+          "size_kb": 20.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Lakshmipur/RAMGATI.json"
+        },
+        {
+          "name": "ROYPUR.json",
+          "title": "ROYPUR",
+          "path": "land/khatians/Chattogram/Lakshmipur/ROYPUR.json",
+          "size_kb": 17.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/khatians/Chattogram/Lakshmipur/ROYPUR.json"
+        }
+      ]
+    },
+    {
+      "id": "maps",
+      "title": "Maps",
+      "file_count": 62,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "Barguna.json",
+          "title": "Barguna",
+          "path": "land/maps/Barishal/Barguna.json",
+          "size_kb": 649.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Barishal/Barguna.json"
+        },
+        {
+          "name": "Barishal.json",
+          "title": "Barishal",
+          "path": "land/maps/Barishal/Barishal.json",
+          "size_kb": 5252.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Barishal/Barishal.json"
+        },
+        {
+          "name": "Bhola.json",
+          "title": "Bhola",
+          "path": "land/maps/Barishal/Bhola.json",
+          "size_kb": 3229.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Barishal/Bhola.json"
+        },
+        {
+          "name": "Jhalokati.json",
+          "title": "Jhalokati",
+          "path": "land/maps/Barishal/Jhalokati.json",
+          "size_kb": 925.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Barishal/Jhalokati.json"
+        },
+        {
+          "name": "Patuakhali.json",
+          "title": "Patuakhali",
+          "path": "land/maps/Barishal/Patuakhali.json",
+          "size_kb": 3432,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Barishal/Patuakhali.json"
+        },
+        {
+          "name": "Pirojpur.json",
+          "title": "Pirojpur",
+          "path": "land/maps/Barishal/Pirojpur.json",
+          "size_kb": 2737.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Barishal/Pirojpur.json"
+        },
+        {
+          "name": "Brahmanbaria0.json",
+          "title": "Brahmanbaria0",
+          "path": "land/maps/Chattogram/Brahmanbaria0.json",
+          "size_kb": 2776,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Chattogram/Brahmanbaria0.json"
+        },
+        {
+          "name": "Chandpur.json",
+          "title": "Chandpur",
+          "path": "land/maps/Chattogram/Chandpur.json",
+          "size_kb": 4066.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Chattogram/Chandpur.json"
+        },
+        {
+          "name": "Chittagong.json",
+          "title": "Chittagong",
+          "path": "land/maps/Chattogram/Chittagong.json",
+          "size_kb": 7433.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Chattogram/Chittagong.json"
+        },
+        {
+          "name": "Comilla.json",
+          "title": "Comilla",
+          "path": "land/maps/Chattogram/Comilla.json",
+          "size_kb": 7952.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Chattogram/Comilla.json"
+        },
+        {
+          "name": "CoxsBazar.json",
+          "title": "CoxsBazar",
+          "path": "land/maps/Chattogram/CoxsBazar.json",
+          "size_kb": 2563.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Chattogram/CoxsBazar.json"
+        },
+        {
+          "name": "Feni0.json",
+          "title": "Feni0",
+          "path": "land/maps/Chattogram/Feni0.json",
+          "size_kb": 2203.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Chattogram/Feni0.json"
+        },
+        {
+          "name": "Lakshmipur0.json",
+          "title": "Lakshmipur0",
+          "path": "land/maps/Chattogram/Lakshmipur0.json",
+          "size_kb": 2319.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Chattogram/Lakshmipur0.json"
+        },
+        {
+          "name": "Noakhali.json",
+          "title": "Noakhali",
+          "path": "land/maps/Chattogram/Noakhali.json",
+          "size_kb": 6742.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Chattogram/Noakhali.json"
+        },
+        {
+          "name": "Dhaka.json",
+          "title": "Dhaka",
+          "path": "land/maps/Dhaka/Dhaka.json",
+          "size_kb": 12789.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Dhaka/Dhaka.json"
+        },
+        {
+          "name": "Faridpur.json",
+          "title": "Faridpur",
+          "path": "land/maps/Dhaka/Faridpur.json",
+          "size_kb": 6808.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Dhaka/Faridpur.json"
+        },
+        {
+          "name": "Gazipur.json",
+          "title": "Gazipur",
+          "path": "land/maps/Dhaka/Gazipur.json",
+          "size_kb": 4264,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Dhaka/Gazipur.json"
+        },
+        {
+          "name": "Gopalganj.json",
+          "title": "Gopalganj",
+          "path": "land/maps/Dhaka/Gopalganj.json",
+          "size_kb": 4666.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Dhaka/Gopalganj.json"
+        },
+        {
+          "name": "Kishoreganj.json",
+          "title": "Kishoreganj",
+          "path": "land/maps/Dhaka/Kishoreganj.json",
+          "size_kb": 3171,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Dhaka/Kishoreganj.json"
+        },
+        {
+          "name": "Madaripur.json",
+          "title": "Madaripur",
+          "path": "land/maps/Dhaka/Madaripur.json",
+          "size_kb": 2481,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Dhaka/Madaripur.json"
+        },
+        {
+          "name": "Manikganj.json",
+          "title": "Manikganj",
+          "path": "land/maps/Dhaka/Manikganj.json",
+          "size_kb": 3824.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Dhaka/Manikganj.json"
+        },
+        {
+          "name": "Munshiganj.json",
+          "title": "Munshiganj",
+          "path": "land/maps/Dhaka/Munshiganj.json",
+          "size_kb": 2925,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Dhaka/Munshiganj.json"
+        },
+        {
+          "name": "Narayanganj.json",
+          "title": "Narayanganj",
+          "path": "land/maps/Dhaka/Narayanganj.json",
+          "size_kb": 2880,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Dhaka/Narayanganj.json"
+        },
+        {
+          "name": "Narsingdi.json",
+          "title": "Narsingdi",
+          "path": "land/maps/Dhaka/Narsingdi.json",
+          "size_kb": 1526.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Dhaka/Narsingdi.json"
+        },
+        {
+          "name": "Rajbari.json",
+          "title": "Rajbari",
+          "path": "land/maps/Dhaka/Rajbari.json",
+          "size_kb": 3550.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Dhaka/Rajbari.json"
+        },
+        {
+          "name": "Shariatpur.json",
+          "title": "Shariatpur",
+          "path": "land/maps/Dhaka/Shariatpur.json",
+          "size_kb": 1666.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Dhaka/Shariatpur.json"
+        },
+        {
+          "name": "Tangail.json",
+          "title": "Tangail",
+          "path": "land/maps/Dhaka/Tangail.json",
+          "size_kb": 5371,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Dhaka/Tangail.json"
+        },
+        {
+          "name": "Bagerhat.json",
+          "title": "Bagerhat",
+          "path": "land/maps/Khulna/Bagerhat.json",
+          "size_kb": 2794.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Khulna/Bagerhat.json"
+        },
+        {
+          "name": "Chuadanga.json",
+          "title": "Chuadanga",
+          "path": "land/maps/Khulna/Chuadanga.json",
+          "size_kb": 2670.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Khulna/Chuadanga.json"
+        },
+        {
+          "name": "Jessore.json",
+          "title": "Jessore",
+          "path": "land/maps/Khulna/Jessore.json",
+          "size_kb": 2535.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Khulna/Jessore.json"
+        },
+        {
+          "name": "Jhenaidah.json",
+          "title": "Jhenaidah",
+          "path": "land/maps/Khulna/Jhenaidah.json",
+          "size_kb": 1462.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Khulna/Jhenaidah.json"
+        },
+        {
+          "name": "Khulna.json",
+          "title": "Khulna",
+          "path": "land/maps/Khulna/Khulna.json",
+          "size_kb": 2579.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Khulna/Khulna.json"
+        },
+        {
+          "name": "Kushtia.json",
+          "title": "Kushtia",
+          "path": "land/maps/Khulna/Kushtia.json",
+          "size_kb": 2946.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Khulna/Kushtia.json"
+        },
+        {
+          "name": "Magura.json",
+          "title": "Magura",
+          "path": "land/maps/Khulna/Magura.json",
+          "size_kb": 119.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Khulna/Magura.json"
+        },
+        {
+          "name": "Meherpur.json",
+          "title": "Meherpur",
+          "path": "land/maps/Khulna/Meherpur.json",
+          "size_kb": 1246.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Khulna/Meherpur.json"
+        },
+        {
+          "name": "Narail.json",
+          "title": "Narail",
+          "path": "land/maps/Khulna/Narail.json",
+          "size_kb": 21.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Khulna/Narail.json"
+        },
+        {
+          "name": "Satkhira.json",
+          "title": "Satkhira",
+          "path": "land/maps/Khulna/Satkhira.json",
+          "size_kb": 2231.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Khulna/Satkhira.json"
+        },
+        {
+          "name": "mouza_maps_catalog.json",
+          "title": "Mouza Maps Catalog",
+          "path": "land/maps/mouza_maps_catalog.json",
+          "size_kb": 1878.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/mouza_maps_catalog.json"
+        },
+        {
+          "name": "Jamalpur.json",
+          "title": "Jamalpur",
+          "path": "land/maps/Mymensingh/Jamalpur.json",
+          "size_kb": 3367.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Mymensingh/Jamalpur.json"
+        },
+        {
+          "name": "Mymensingh.json",
+          "title": "Mymensingh",
+          "path": "land/maps/Mymensingh/Mymensingh.json",
+          "size_kb": 5441.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Mymensingh/Mymensingh.json"
+        },
+        {
+          "name": "Netrokona.json",
+          "title": "Netrokona",
+          "path": "land/maps/Mymensingh/Netrokona.json",
+          "size_kb": 7702.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Mymensingh/Netrokona.json"
+        },
+        {
+          "name": "Sherpur.json",
+          "title": "Sherpur",
+          "path": "land/maps/Mymensingh/Sherpur.json",
+          "size_kb": 2023.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Mymensingh/Sherpur.json"
+        },
+        {
+          "name": "Bogura.json",
+          "title": "Bogura",
+          "path": "land/maps/Rajshahi/Bogura.json",
+          "size_kb": 2681,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rajshahi/Bogura.json"
+        },
+        {
+          "name": "Chapainawabganj.json",
+          "title": "Chapainawabganj",
+          "path": "land/maps/Rajshahi/Chapainawabganj.json",
+          "size_kb": 1188.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rajshahi/Chapainawabganj.json"
+        },
+        {
+          "name": "Joypurhat.json",
+          "title": "Joypurhat",
+          "path": "land/maps/Rajshahi/Joypurhat.json",
+          "size_kb": 1829.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rajshahi/Joypurhat.json"
+        },
+        {
+          "name": "Naogaon.json",
+          "title": "Naogaon",
+          "path": "land/maps/Rajshahi/Naogaon.json",
+          "size_kb": 4069.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rajshahi/Naogaon.json"
+        },
+        {
+          "name": "Natore.json",
+          "title": "Natore",
+          "path": "land/maps/Rajshahi/Natore.json",
+          "size_kb": 2082.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rajshahi/Natore.json"
+        },
+        {
+          "name": "Pabna.json",
+          "title": "Pabna",
+          "path": "land/maps/Rajshahi/Pabna.json",
+          "size_kb": 2613.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rajshahi/Pabna.json"
+        },
+        {
+          "name": "Rajshahi.json",
+          "title": "Rajshahi",
+          "path": "land/maps/Rajshahi/Rajshahi.json",
+          "size_kb": 6542.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rajshahi/Rajshahi.json"
+        },
+        {
+          "name": "Sirajganj.json",
+          "title": "Sirajganj",
+          "path": "land/maps/Rajshahi/Sirajganj.json",
+          "size_kb": 3443.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rajshahi/Sirajganj.json"
+        },
+        {
+          "name": "Dinajpur.json",
+          "title": "Dinajpur",
+          "path": "land/maps/Rangpur/Dinajpur.json",
+          "size_kb": 4153,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rangpur/Dinajpur.json"
+        },
+        {
+          "name": "Gaibandha.json",
+          "title": "Gaibandha",
+          "path": "land/maps/Rangpur/Gaibandha.json",
+          "size_kb": 6172.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rangpur/Gaibandha.json"
+        },
+        {
+          "name": "Kurigram.json",
+          "title": "Kurigram",
+          "path": "land/maps/Rangpur/Kurigram.json",
+          "size_kb": 3586.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rangpur/Kurigram.json"
+        },
+        {
+          "name": "Lalmonirhat.json",
+          "title": "Lalmonirhat",
+          "path": "land/maps/Rangpur/Lalmonirhat.json",
+          "size_kb": 2419.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rangpur/Lalmonirhat.json"
+        },
+        {
+          "name": "Nilphamari.json",
+          "title": "Nilphamari",
+          "path": "land/maps/Rangpur/Nilphamari.json",
+          "size_kb": 2686.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rangpur/Nilphamari.json"
+        },
+        {
+          "name": "Panchagarh.json",
+          "title": "Panchagarh",
+          "path": "land/maps/Rangpur/Panchagarh.json",
+          "size_kb": 292.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rangpur/Panchagarh.json"
+        },
+        {
+          "name": "Rangpur.json",
+          "title": "Rangpur",
+          "path": "land/maps/Rangpur/Rangpur.json",
+          "size_kb": 3541.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rangpur/Rangpur.json"
+        },
+        {
+          "name": "Thakurgaon.json",
+          "title": "Thakurgaon",
+          "path": "land/maps/Rangpur/Thakurgaon.json",
+          "size_kb": 779.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Rangpur/Thakurgaon.json"
+        },
+        {
+          "name": "Habiganj.json",
+          "title": "Habiganj",
+          "path": "land/maps/Sylhet/Habiganj.json",
+          "size_kb": 2154.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Sylhet/Habiganj.json"
+        },
+        {
+          "name": "Moulvibazar.json",
+          "title": "Moulvibazar",
+          "path": "land/maps/Sylhet/Moulvibazar.json",
+          "size_kb": 197.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Sylhet/Moulvibazar.json"
+        },
+        {
+          "name": "Sunamganj.json",
+          "title": "Sunamganj",
+          "path": "land/maps/Sylhet/Sunamganj.json",
+          "size_kb": 1290.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Sylhet/Sunamganj.json"
+        },
+        {
+          "name": "Sylhet.json",
+          "title": "Sylhet",
+          "path": "land/maps/Sylhet/Sylhet.json",
+          "size_kb": 3795,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/maps/Sylhet/Sylhet.json"
+        }
+      ]
+    },
+    {
+      "id": "metadata",
+      "title": "Metadata",
+      "file_count": 67,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "districts.json",
+          "title": "Districts",
+          "path": "land/metadata/districts.json",
+          "size_kb": 17.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/districts.json"
+        },
+        {
+          "name": "divisions.json",
+          "title": "Divisions",
+          "path": "land/metadata/divisions.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/divisions.json"
+        },
+        {
+          "name": "Barguna.json",
+          "title": "Barguna",
+          "path": "land/metadata/mouzas/Barishal/Barguna.json",
+          "size_kb": 111.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Barishal/Barguna.json"
+        },
+        {
+          "name": "Barishal.json",
+          "title": "Barishal",
+          "path": "land/metadata/mouzas/Barishal/Barishal.json",
+          "size_kb": 524.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Barishal/Barishal.json"
+        },
+        {
+          "name": "Bhola.json",
+          "title": "Bhola",
+          "path": "land/metadata/mouzas/Barishal/Bhola.json",
+          "size_kb": 187.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Barishal/Bhola.json"
+        },
+        {
+          "name": "Jhalokati.json",
+          "title": "Jhalokati",
+          "path": "land/metadata/mouzas/Barishal/Jhalokati.json",
+          "size_kb": 227.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Barishal/Jhalokati.json"
+        },
+        {
+          "name": "Patuakhali.json",
+          "title": "Patuakhali",
+          "path": "land/metadata/mouzas/Barishal/Patuakhali.json",
+          "size_kb": 265.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Barishal/Patuakhali.json"
+        },
+        {
+          "name": "Pirojpur.json",
+          "title": "Pirojpur",
+          "path": "land/metadata/mouzas/Barishal/Pirojpur.json",
+          "size_kb": 243.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Barishal/Pirojpur.json"
+        },
+        {
+          "name": "Brahmanbaria.json",
+          "title": "Brahmanbaria",
+          "path": "land/metadata/mouzas/Chattogram/Brahmanbaria.json",
+          "size_kb": 623.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Chattogram/Brahmanbaria.json"
+        },
+        {
+          "name": "Chandpur.json",
+          "title": "Chandpur",
+          "path": "land/metadata/mouzas/Chattogram/Chandpur.json",
+          "size_kb": 743,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Chattogram/Chandpur.json"
+        },
+        {
+          "name": "Chattogram.json",
+          "title": "Chattogram",
+          "path": "land/metadata/mouzas/Chattogram/Chattogram.json",
+          "size_kb": 694.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Chattogram/Chattogram.json"
+        },
+        {
+          "name": "Coxs Bazar.json",
+          "title": "Coxs Bazar",
+          "path": "land/metadata/mouzas/Chattogram/Coxs Bazar.json",
+          "size_kb": 81.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Chattogram/Coxs%20Bazar.json"
+        },
+        {
+          "name": "Cumilla.json",
+          "title": "Cumilla",
+          "path": "land/metadata/mouzas/Chattogram/Cumilla.json",
+          "size_kb": 1350.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Chattogram/Cumilla.json"
+        },
+        {
+          "name": "Feni.json",
+          "title": "Feni",
+          "path": "land/metadata/mouzas/Chattogram/Feni.json",
+          "size_kb": 408.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Chattogram/Feni.json"
+        },
+        {
+          "name": "Lakshmipur.json",
+          "title": "Lakshmipur",
+          "path": "land/metadata/mouzas/Chattogram/Lakshmipur.json",
+          "size_kb": 237.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Chattogram/Lakshmipur.json"
+        },
+        {
+          "name": "Noakhali.json",
+          "title": "Noakhali",
+          "path": "land/metadata/mouzas/Chattogram/Noakhali.json",
+          "size_kb": 686.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Chattogram/Noakhali.json"
+        },
+        {
+          "name": "Rangamati.json",
+          "title": "Rangamati",
+          "path": "land/metadata/mouzas/Chattogram/Rangamati.json",
+          "size_kb": 0.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Chattogram/Rangamati.json"
+        },
+        {
+          "name": "Dhaka.json",
+          "title": "Dhaka",
+          "path": "land/metadata/mouzas/Dhaka/Dhaka.json",
+          "size_kb": 669.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Dhaka/Dhaka.json"
+        },
+        {
+          "name": "Faridpur.json",
+          "title": "Faridpur",
+          "path": "land/metadata/mouzas/Dhaka/Faridpur.json",
+          "size_kb": 867.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Dhaka/Faridpur.json"
+        },
+        {
+          "name": "Gazipur.json",
+          "title": "Gazipur",
+          "path": "land/metadata/mouzas/Dhaka/Gazipur.json",
+          "size_kb": 167.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Dhaka/Gazipur.json"
+        },
+        {
+          "name": "Gopalganj.json",
+          "title": "Gopalganj",
+          "path": "land/metadata/mouzas/Dhaka/Gopalganj.json",
+          "size_kb": 227.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Dhaka/Gopalganj.json"
+        },
+        {
+          "name": "Kishoreganj.json",
+          "title": "Kishoreganj",
+          "path": "land/metadata/mouzas/Dhaka/Kishoreganj.json",
+          "size_kb": 611.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Dhaka/Kishoreganj.json"
+        },
+        {
+          "name": "Madaripur.json",
+          "title": "Madaripur",
+          "path": "land/metadata/mouzas/Dhaka/Madaripur.json",
+          "size_kb": 408.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Dhaka/Madaripur.json"
+        },
+        {
+          "name": "Manikganj.json",
+          "title": "Manikganj",
+          "path": "land/metadata/mouzas/Dhaka/Manikganj.json",
+          "size_kb": 779.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Dhaka/Manikganj.json"
+        },
+        {
+          "name": "Munshiganj.json",
+          "title": "Munshiganj",
+          "path": "land/metadata/mouzas/Dhaka/Munshiganj.json",
+          "size_kb": 385.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Dhaka/Munshiganj.json"
+        },
+        {
+          "name": "Narayanganj.json",
+          "title": "Narayanganj",
+          "path": "land/metadata/mouzas/Dhaka/Narayanganj.json",
+          "size_kb": 448.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Dhaka/Narayanganj.json"
+        },
+        {
+          "name": "Narsingdi.json",
+          "title": "Narsingdi",
+          "path": "land/metadata/mouzas/Dhaka/Narsingdi.json",
+          "size_kb": 395.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Dhaka/Narsingdi.json"
+        },
+        {
+          "name": "Rajbari.json",
+          "title": "Rajbari",
+          "path": "land/metadata/mouzas/Dhaka/Rajbari.json",
+          "size_kb": 660.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Dhaka/Rajbari.json"
+        },
+        {
+          "name": "Shariatpur.json",
+          "title": "Shariatpur",
+          "path": "land/metadata/mouzas/Dhaka/Shariatpur.json",
+          "size_kb": 491.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Dhaka/Shariatpur.json"
+        },
+        {
+          "name": "Tangail.json",
+          "title": "Tangail",
+          "path": "land/metadata/mouzas/Dhaka/Tangail.json",
+          "size_kb": 1260.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Dhaka/Tangail.json"
+        },
+        {
+          "name": "Bagerhat.json",
+          "title": "Bagerhat",
+          "path": "land/metadata/mouzas/Khulna/Bagerhat.json",
+          "size_kb": 533.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Khulna/Bagerhat.json"
+        },
+        {
+          "name": "Chuadanga.json",
+          "title": "Chuadanga",
+          "path": "land/metadata/mouzas/Khulna/Chuadanga.json",
+          "size_kb": 223.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Khulna/Chuadanga.json"
+        },
+        {
+          "name": "Jashore.json",
+          "title": "Jashore",
+          "path": "land/metadata/mouzas/Khulna/Jashore.json",
+          "size_kb": 816.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Khulna/Jashore.json"
+        },
+        {
+          "name": "Jhenaidah.json",
+          "title": "Jhenaidah",
+          "path": "land/metadata/mouzas/Khulna/Jhenaidah.json",
+          "size_kb": 719.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Khulna/Jhenaidah.json"
+        },
+        {
+          "name": "Khulna.json",
+          "title": "Khulna",
+          "path": "land/metadata/mouzas/Khulna/Khulna.json",
+          "size_kb": 492.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Khulna/Khulna.json"
+        },
+        {
+          "name": "Kushtia.json",
+          "title": "Kushtia",
+          "path": "land/metadata/mouzas/Khulna/Kushtia.json",
+          "size_kb": 415.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Khulna/Kushtia.json"
+        },
+        {
+          "name": "Magura.json",
+          "title": "Magura",
+          "path": "land/metadata/mouzas/Khulna/Magura.json",
+          "size_kb": 401.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Khulna/Magura.json"
+        },
+        {
+          "name": "Meherpur.json",
+          "title": "Meherpur",
+          "path": "land/metadata/mouzas/Khulna/Meherpur.json",
+          "size_kb": 120,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Khulna/Meherpur.json"
+        },
+        {
+          "name": "Narail.json",
+          "title": "Narail",
+          "path": "land/metadata/mouzas/Khulna/Narail.json",
+          "size_kb": 310.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Khulna/Narail.json"
+        },
+        {
+          "name": "Satkhira.json",
+          "title": "Satkhira",
+          "path": "land/metadata/mouzas/Khulna/Satkhira.json",
+          "size_kb": 570.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Khulna/Satkhira.json"
+        },
+        {
+          "name": "Jamalpur.json",
+          "title": "Jamalpur",
+          "path": "land/metadata/mouzas/Mymensingh/Jamalpur.json",
+          "size_kb": 226.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Mymensingh/Jamalpur.json"
+        },
+        {
+          "name": "Mymensingh.json",
+          "title": "Mymensingh",
+          "path": "land/metadata/mouzas/Mymensingh/Mymensingh.json",
+          "size_kb": 1507,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Mymensingh/Mymensingh.json"
+        },
+        {
+          "name": "Netrakona.json",
+          "title": "Netrakona",
+          "path": "land/metadata/mouzas/Mymensingh/Netrakona.json",
+          "size_kb": 1021.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Mymensingh/Netrakona.json"
+        },
+        {
+          "name": "Sherpur.json",
+          "title": "Sherpur",
+          "path": "land/metadata/mouzas/Mymensingh/Sherpur.json",
+          "size_kb": 322.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Mymensingh/Sherpur.json"
+        },
+        {
+          "name": "Bogura.json",
+          "title": "Bogura",
+          "path": "land/metadata/mouzas/Rajshahi/Bogura.json",
+          "size_kb": 1180.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rajshahi/Bogura.json"
+        },
+        {
+          "name": "Chapainawabganj.json",
+          "title": "Chapainawabganj",
+          "path": "land/metadata/mouzas/Rajshahi/Chapainawabganj.json",
+          "size_kb": 372.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rajshahi/Chapainawabganj.json"
+        },
+        {
+          "name": "Joypurhat.json",
+          "title": "Joypurhat",
+          "path": "land/metadata/mouzas/Rajshahi/Joypurhat.json",
+          "size_kb": 434.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rajshahi/Joypurhat.json"
+        },
+        {
+          "name": "Naogaon.json",
+          "title": "Naogaon",
+          "path": "land/metadata/mouzas/Rajshahi/Naogaon.json",
+          "size_kb": 1403.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rajshahi/Naogaon.json"
+        },
+        {
+          "name": "Natore.json",
+          "title": "Natore",
+          "path": "land/metadata/mouzas/Rajshahi/Natore.json",
+          "size_kb": 667.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rajshahi/Natore.json"
+        },
+        {
+          "name": "Pabna.json",
+          "title": "Pabna",
+          "path": "land/metadata/mouzas/Rajshahi/Pabna.json",
+          "size_kb": 664.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rajshahi/Pabna.json"
+        },
+        {
+          "name": "Rajshahi.json",
+          "title": "Rajshahi",
+          "path": "land/metadata/mouzas/Rajshahi/Rajshahi.json",
+          "size_kb": 1024,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rajshahi/Rajshahi.json"
+        },
+        {
+          "name": "Sirajganj.json",
+          "title": "Sirajganj",
+          "path": "land/metadata/mouzas/Rajshahi/Sirajganj.json",
+          "size_kb": 861,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rajshahi/Sirajganj.json"
+        },
+        {
+          "name": "Dinajpur.json",
+          "title": "Dinajpur",
+          "path": "land/metadata/mouzas/Rangpur/Dinajpur.json",
+          "size_kb": 723.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rangpur/Dinajpur.json"
+        },
+        {
+          "name": "Gaibandha.json",
+          "title": "Gaibandha",
+          "path": "land/metadata/mouzas/Rangpur/Gaibandha.json",
+          "size_kb": 850.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rangpur/Gaibandha.json"
+        },
+        {
+          "name": "Kurigram.json",
+          "title": "Kurigram",
+          "path": "land/metadata/mouzas/Rangpur/Kurigram.json",
+          "size_kb": 459.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rangpur/Kurigram.json"
+        },
+        {
+          "name": "Lalmonirhat.json",
+          "title": "Lalmonirhat",
+          "path": "land/metadata/mouzas/Rangpur/Lalmonirhat.json",
+          "size_kb": 207.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rangpur/Lalmonirhat.json"
+        },
+        {
+          "name": "Nilphamari.json",
+          "title": "Nilphamari",
+          "path": "land/metadata/mouzas/Rangpur/Nilphamari.json",
+          "size_kb": 284.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rangpur/Nilphamari.json"
+        },
+        {
+          "name": "Panchagarh.json",
+          "title": "Panchagarh",
+          "path": "land/metadata/mouzas/Rangpur/Panchagarh.json",
+          "size_kb": 142.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rangpur/Panchagarh.json"
+        },
+        {
+          "name": "Rangpur.json",
+          "title": "Rangpur",
+          "path": "land/metadata/mouzas/Rangpur/Rangpur.json",
+          "size_kb": 849.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rangpur/Rangpur.json"
+        },
+        {
+          "name": "Thakurgaon.json",
+          "title": "Thakurgaon",
+          "path": "land/metadata/mouzas/Rangpur/Thakurgaon.json",
+          "size_kb": 304.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Rangpur/Thakurgaon.json"
+        },
+        {
+          "name": "Habiganj.json",
+          "title": "Habiganj",
+          "path": "land/metadata/mouzas/Sylhet/Habiganj.json",
+          "size_kb": 606.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Sylhet/Habiganj.json"
+        },
+        {
+          "name": "Moulvibazar.json",
+          "title": "Moulvibazar",
+          "path": "land/metadata/mouzas/Sylhet/Moulvibazar.json",
+          "size_kb": 435.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Sylhet/Moulvibazar.json"
+        },
+        {
+          "name": "Sunamganj.json",
+          "title": "Sunamganj",
+          "path": "land/metadata/mouzas/Sylhet/Sunamganj.json",
+          "size_kb": 864.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Sylhet/Sunamganj.json"
+        },
+        {
+          "name": "Sylhet.json",
+          "title": "Sylhet",
+          "path": "land/metadata/mouzas/Sylhet/Sylhet.json",
+          "size_kb": 743.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas/Sylhet/Sylhet.json"
+        },
+        {
+          "name": "mouzas_index.json",
+          "title": "Mouzas Index",
+          "path": "land/metadata/mouzas_index.json",
+          "size_kb": 7.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/mouzas_index.json"
+        },
+        {
+          "name": "surveys.json",
+          "title": "Surveys",
+          "path": "land/metadata/surveys.json",
+          "size_kb": 0.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/surveys.json"
+        },
+        {
+          "name": "upazilas.json",
+          "title": "Upazilas",
+          "path": "land/metadata/upazilas.json",
+          "size_kb": 241.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/land/metadata/upazilas.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "name": "medicine",
+  "title": "Medicine & DGDA",
+  "domain": "People & Governance",
+  "description": "DGDA registered pharmaceutical brands, generics, dosage forms & pharmaceutical manufacturers catalog.",
+  "is_new": false,
+  "has_upazila_explorer": false,
+  "total_files": 48,
+  "total_subfolders": 2,
+  "total_size_mb": 205.85,
+  "subcategories": [
+    {
+      "id": "master_datasets",
+      "title": "Master & Overview Datasets",
+      "file_count": 6,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "all_medicines_summary.json",
+          "title": "All Medicines Summary",
+          "path": "medicine/all_medicines_summary.json",
+          "size_kb": 12526.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/all_medicines_summary.json"
+        },
+        {
+          "name": "dosage_forms.json",
+          "title": "Dosage Forms",
+          "path": "medicine/dosage_forms.json",
+          "size_kb": 16.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/dosage_forms.json"
+        },
+        {
+          "name": "generics.json",
+          "title": "Generics",
+          "path": "medicine/generics.json",
+          "size_kb": 10684.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/generics.json"
+        },
+        {
+          "name": "indications.json",
+          "title": "Indications",
+          "path": "medicine/indications.json",
+          "size_kb": 148.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/indications.json"
+        },
+        {
+          "name": "manufacturers.json",
+          "title": "Manufacturers",
+          "path": "medicine/manufacturers.json",
+          "size_kb": 147,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/manufacturers.json"
+        },
+        {
+          "name": "therapeutic_classes.json",
+          "title": "Therapeutic Classes",
+          "path": "medicine/therapeutic_classes.json",
+          "size_kb": 58.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/therapeutic_classes.json"
+        }
+      ]
+    },
+    {
+      "id": "by_company",
+      "title": "By Pharma Company",
+      "file_count": 32,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "aci_limited.json",
+          "title": "Aci Limited",
+          "path": "medicine/by_company/aci_limited.json",
+          "size_kb": 6003.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/aci_limited.json"
+        },
+        {
+          "name": "acme_laboratories_ltd.json",
+          "title": "Acme Laboratories Ltd",
+          "path": "medicine/by_company/acme_laboratories_ltd.json",
+          "size_kb": 1218.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/acme_laboratories_ltd.json"
+        },
+        {
+          "name": "apex_pharmaceuticals_ltd.json",
+          "title": "Apex Pharmaceuticals Ltd",
+          "path": "medicine/by_company/apex_pharmaceuticals_ltd.json",
+          "size_kb": 1489.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/apex_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "aristopharma_limited.json",
+          "title": "Aristopharma Limited",
+          "path": "medicine/by_company/aristopharma_limited.json",
+          "size_kb": 1353.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/aristopharma_limited.json"
+        },
+        {
+          "name": "aristopharma_ltd.json",
+          "title": "Aristopharma Ltd",
+          "path": "medicine/by_company/aristopharma_ltd.json",
+          "size_kb": 3030.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/aristopharma_ltd.json"
+        },
+        {
+          "name": "beacon_pharmaceuticals_ltd.json",
+          "title": "Beacon Pharmaceuticals Ltd",
+          "path": "medicine/by_company/beacon_pharmaceuticals_ltd.json",
+          "size_kb": 3096.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/beacon_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "beximco_pharmaceuticals_ltd.json",
+          "title": "Beximco Pharmaceuticals Ltd",
+          "path": "medicine/by_company/beximco_pharmaceuticals_ltd.json",
+          "size_kb": 6167,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/beximco_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "biopharma_laboratories_ltd.json",
+          "title": "Biopharma Laboratories Ltd",
+          "path": "medicine/by_company/biopharma_laboratories_ltd.json",
+          "size_kb": 1951.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/biopharma_laboratories_ltd.json"
+        },
+        {
+          "name": "delta_pharma_ltd.json",
+          "title": "Delta Pharma Ltd",
+          "path": "medicine/by_company/delta_pharma_ltd.json",
+          "size_kb": 948.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/delta_pharma_ltd.json"
+        },
+        {
+          "name": "drug_international_ltd.json",
+          "title": "Drug International Ltd",
+          "path": "medicine/by_company/drug_international_ltd.json",
+          "size_kb": 5400.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/drug_international_ltd.json"
+        },
+        {
+          "name": "eskayef_pharmaceuticals_ltd.json",
+          "title": "Eskayef Pharmaceuticals Ltd",
+          "path": "medicine/by_company/eskayef_pharmaceuticals_ltd.json",
+          "size_kb": 4035,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/eskayef_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "general_pharmaceuticals_ltd.json",
+          "title": "General Pharmaceuticals Ltd",
+          "path": "medicine/by_company/general_pharmaceuticals_ltd.json",
+          "size_kb": 3631.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/general_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "globe_pharmaceuticals_ltd.json",
+          "title": "Globe Pharmaceuticals Ltd",
+          "path": "medicine/by_company/globe_pharmaceuticals_ltd.json",
+          "size_kb": 2355.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/globe_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "healthcare_pharmaceuticals_ltd.json",
+          "title": "Healthcare Pharmaceuticals Ltd",
+          "path": "medicine/by_company/healthcare_pharmaceuticals_ltd.json",
+          "size_kb": 3670.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/healthcare_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "ibn_sina_pharmaceuticals_ltd.json",
+          "title": "Ibn Sina Pharmaceuticals Ltd",
+          "path": "medicine/by_company/ibn_sina_pharmaceuticals_ltd.json",
+          "size_kb": 2647.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/ibn_sina_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "incepta_pharmaceuticals_ltd.json",
+          "title": "Incepta Pharmaceuticals Ltd",
+          "path": "medicine/by_company/incepta_pharmaceuticals_ltd.json",
+          "size_kb": 9966.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/incepta_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "jayson_pharmaceuticals_ltd.json",
+          "title": "Jayson Pharmaceuticals Ltd",
+          "path": "medicine/by_company/jayson_pharmaceuticals_ltd.json",
+          "size_kb": 1748,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/jayson_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "kemiko_pharmaceuticals_ltd.json",
+          "title": "Kemiko Pharmaceuticals Ltd",
+          "path": "medicine/by_company/kemiko_pharmaceuticals_ltd.json",
+          "size_kb": 1637,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/kemiko_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "navana_pharmaceuticals_ltd.json",
+          "title": "Navana Pharmaceuticals Ltd",
+          "path": "medicine/by_company/navana_pharmaceuticals_ltd.json",
+          "size_kb": 2465.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/navana_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "opso_saline_ltd.json",
+          "title": "Opso Saline Ltd",
+          "path": "medicine/by_company/opso_saline_ltd.json",
+          "size_kb": 1138.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/opso_saline_ltd.json"
+        },
+        {
+          "name": "opsonin_pharma_limited.json",
+          "title": "Opsonin Pharma Limited",
+          "path": "medicine/by_company/opsonin_pharma_limited.json",
+          "size_kb": 1832.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/opsonin_pharma_limited.json"
+        },
+        {
+          "name": "opsonin_pharma_ltd.json",
+          "title": "Opsonin Pharma Ltd",
+          "path": "medicine/by_company/opsonin_pharma_ltd.json",
+          "size_kb": 5529.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/opsonin_pharma_ltd.json"
+        },
+        {
+          "name": "orion_pharma_ltd.json",
+          "title": "Orion Pharma Ltd",
+          "path": "medicine/by_company/orion_pharma_ltd.json",
+          "size_kb": 2214.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/orion_pharma_ltd.json"
+        },
+        {
+          "name": "pacific_pharmaceuticals_ltd.json",
+          "title": "Pacific Pharmaceuticals Ltd",
+          "path": "medicine/by_company/pacific_pharmaceuticals_ltd.json",
+          "size_kb": 2213.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/pacific_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "popular_pharmaceuticals_ltd.json",
+          "title": "Popular Pharmaceuticals Ltd",
+          "path": "medicine/by_company/popular_pharmaceuticals_ltd.json",
+          "size_kb": 3906.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/popular_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "radiant_pharmaceuticals_ltd.json",
+          "title": "Radiant Pharmaceuticals Ltd",
+          "path": "medicine/by_company/radiant_pharmaceuticals_ltd.json",
+          "size_kb": 923.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/radiant_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "renata_limited.json",
+          "title": "Renata Limited",
+          "path": "medicine/by_company/renata_limited.json",
+          "size_kb": 4556.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/renata_limited.json"
+        },
+        {
+          "name": "square_pharmaceuticals_ltd.json",
+          "title": "Square Pharmaceuticals Ltd",
+          "path": "medicine/by_company/square_pharmaceuticals_ltd.json",
+          "size_kb": 8005.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/square_pharmaceuticals_ltd.json"
+        },
+        {
+          "name": "sun_pharmaceutical_bangladesh_ltd.json",
+          "title": "Sun Pharmaceutical Bangladesh Ltd",
+          "path": "medicine/by_company/sun_pharmaceutical_bangladesh_ltd.json",
+          "size_kb": 206.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/sun_pharmaceutical_bangladesh_ltd.json"
+        },
+        {
+          "name": "techno_drugs_ltd.json",
+          "title": "Techno Drugs Ltd",
+          "path": "medicine/by_company/techno_drugs_ltd.json",
+          "size_kb": 1974.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/techno_drugs_ltd.json"
+        },
+        {
+          "name": "unimed_unihealth.json",
+          "title": "Unimed Unihealth",
+          "path": "medicine/by_company/unimed_unihealth.json",
+          "size_kb": 2994.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/unimed_unihealth.json"
+        },
+        {
+          "name": "ziska_pharmaceuticals_ltd.json",
+          "title": "Ziska Pharmaceuticals Ltd",
+          "path": "medicine/by_company/ziska_pharmaceuticals_ltd.json",
+          "size_kb": 2375.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_company/ziska_pharmaceuticals_ltd.json"
+        }
+      ]
+    },
+    {
+      "id": "by_form",
+      "title": "By Dosage Form",
+      "file_count": 6,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "capsules.json",
+          "title": "Capsules",
+          "path": "medicine/by_form/capsules.json",
+          "size_kb": 24433.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_form/capsules.json"
+        },
+        {
+          "name": "eye_ear_drops.json",
+          "title": "Eye Ear Drops",
+          "path": "medicine/by_form/eye_ear_drops.json",
+          "size_kb": 6208.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_form/eye_ear_drops.json"
+        },
+        {
+          "name": "injections.json",
+          "title": "Injections",
+          "path": "medicine/by_form/injections.json",
+          "size_kb": 26715.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_form/injections.json"
+        },
+        {
+          "name": "ointments_creams.json",
+          "title": "Ointments Creams",
+          "path": "medicine/by_form/ointments_creams.json",
+          "size_kb": 7851.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_form/ointments_creams.json"
+        },
+        {
+          "name": "suspensions.json",
+          "title": "Suspensions",
+          "path": "medicine/by_form/suspensions.json",
+          "size_kb": 14057,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_form/suspensions.json"
+        },
+        {
+          "name": "syrups.json",
+          "title": "Syrups",
+          "path": "medicine/by_form/syrups.json",
+          "size_kb": 7245.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/medicine/by_form/syrups.json"
+        }
+      ]
+    }
+  ]
+}

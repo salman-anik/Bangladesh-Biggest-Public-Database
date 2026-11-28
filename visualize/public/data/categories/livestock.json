@@ -1,0 +1,61 @@
+{
+  "name": "livestock",
+  "title": "Livestock & Poultry",
+  "domain": "Nature & Agriculture",
+  "description": "Division-level cattle, buffalo, goat, sheep & poultry populations plus national milk, meat & egg production trends.",
+  "is_new": true,
+  "has_upazila_explorer": false,
+  "total_files": 4,
+  "total_subfolders": 0,
+  "total_size_mb": 0,
+  "subcategories": [
+    {
+      "id": "population",
+      "title": "Livestock & Poultry Population",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "livestock_poultry_population.json",
+          "title": "Livestock Poultry Population",
+          "path": "livestock/livestock_poultry_population.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/livestock/livestock_poultry_population.json"
+        },
+        {
+          "name": "livestock_poultry_population.csv",
+          "title": "Livestock Poultry Population",
+          "path": "livestock/livestock_poultry_population.csv",
+          "size_kb": 0.5,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/livestock/livestock_poultry_population.csv"
+        }
+      ]
+    },
+    {
+      "id": "production_trends",
+      "title": "Dairy, Meat & Egg Production",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "dairy_meat_egg_production.json",
+          "title": "Dairy Meat Egg Production",
+          "path": "livestock/dairy_meat_egg_production.json",
+          "size_kb": 1.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/livestock/dairy_meat_egg_production.json"
+        },
+        {
+          "name": "dairy_meat_egg_production.csv",
+          "title": "Dairy Meat Egg Production",
+          "path": "livestock/dairy_meat_egg_production.csv",
+          "size_kb": 0.4,
+          "ext": "csv",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/livestock/dairy_meat_egg_production.csv"
+        }
+      ]
+    }
+  ]
+}

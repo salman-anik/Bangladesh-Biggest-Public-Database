@@ -1,0 +1,1013 @@
+{
+  "name": "Lawyer",
+  "title": "Lawyers & Bar Councils",
+  "domain": "Reference & Law",
+  "description": "Dhaka Bar Association & Bangladesh Bar Council advocate directories with structured membership hierarchies.",
+  "is_new": false,
+  "has_upazila_explorer": false,
+  "total_files": 439,
+  "total_subfolders": 74,
+  "total_size_mb": 41.35,
+  "subcategories": [
+    {
+      "id": "master_datasets",
+      "title": "Master & Overview Datasets",
+      "file_count": 3,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "dhaka_bar_association_members.json",
+          "title": "Dhaka Bar Association Members",
+          "path": "Lawyer/dhaka_bar_association_members.json",
+          "size_kb": 10001,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/dhaka_bar_association_members.json"
+        },
+        {
+          "name": "hierarchy.json",
+          "title": "Hierarchy",
+          "path": "Lawyer/hierarchy.json",
+          "size_kb": 12239.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/hierarchy.json"
+        },
+        {
+          "name": "hierarchy_summary.json",
+          "title": "Hierarchy Summary",
+          "path": "Lawyer/hierarchy_summary.json",
+          "size_kb": 14.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/hierarchy_summary.json"
+        }
+      ]
+    },
+    {
+      "id": "divisions",
+      "title": "By Division & District",
+      "file_count": 360,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Barishal/Barguna/active.json",
+          "size_kb": 23.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Barguna/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Barishal/Barguna/all.json",
+          "size_kb": 27.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Barguna/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Barishal/Barguna/defaulter.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Barguna/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Barishal/Barguna/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Barguna/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Barishal/Barguna/transferred.json",
+          "size_kb": 2.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Barguna/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Barishal/Barishal/active.json",
+          "size_kb": 59.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Barishal/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Barishal/Barishal/all.json",
+          "size_kb": 66.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Barishal/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Barishal/Barishal/defaulter.json",
+          "size_kb": 2.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Barishal/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Barishal/Barishal/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Barishal/summary.json"
+        },
+        {
+          "name": "suspended.json",
+          "title": "Suspended",
+          "path": "Lawyer/divisions/Barishal/Barishal/suspended.json",
+          "size_kb": 0.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Barishal/suspended.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Barishal/Barishal/transferred.json",
+          "size_kb": 4.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Barishal/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Barishal/Bhola/active.json",
+          "size_kb": 24.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Bhola/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Barishal/Bhola/all.json",
+          "size_kb": 27.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Bhola/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Barishal/Bhola/defaulter.json",
+          "size_kb": 1.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Bhola/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Barishal/Bhola/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Bhola/summary.json"
+        },
+        {
+          "name": "suspended.json",
+          "title": "Suspended",
+          "path": "Lawyer/divisions/Barishal/Bhola/suspended.json",
+          "size_kb": 0.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Bhola/suspended.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Barishal/Bhola/transferred.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Bhola/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Barishal/Jhalokati/active.json",
+          "size_kb": 20.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Jhalokati/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Barishal/Jhalokati/all.json",
+          "size_kb": 22.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Jhalokati/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Barishal/Jhalokati/defaulter.json",
+          "size_kb": 0.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Jhalokati/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Barishal/Jhalokati/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Jhalokati/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Barishal/Jhalokati/transferred.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Jhalokati/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Barishal/Patuakhali/active.json",
+          "size_kb": 46.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Patuakhali/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Barishal/Patuakhali/all.json",
+          "size_kb": 52.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Patuakhali/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Barishal/Patuakhali/defaulter.json",
+          "size_kb": 2.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Patuakhali/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Barishal/Patuakhali/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Patuakhali/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Barishal/Patuakhali/transferred.json",
+          "size_kb": 3.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Patuakhali/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Barishal/Pirojpur/active.json",
+          "size_kb": 32.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Pirojpur/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Barishal/Pirojpur/all.json",
+          "size_kb": 35.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Pirojpur/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Barishal/Pirojpur/defaulter.json",
+          "size_kb": 2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Pirojpur/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Barishal/Pirojpur/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Pirojpur/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Barishal/Pirojpur/transferred.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/Pirojpur/transferred.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Barishal/summary.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Barishal/summary.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Chattogram/Bandarban/active.json",
+          "size_kb": 1.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Bandarban/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Chattogram/Bandarban/all.json",
+          "size_kb": 2.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Bandarban/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Chattogram/Bandarban/defaulter.json",
+          "size_kb": 0.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Bandarban/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Chattogram/Bandarban/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Bandarban/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Chattogram/Bandarban/transferred.json",
+          "size_kb": 0.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Bandarban/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Chattogram/Brahmanbaria/active.json",
+          "size_kb": 49.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Brahmanbaria/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Chattogram/Brahmanbaria/all.json",
+          "size_kb": 56.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Brahmanbaria/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Chattogram/Brahmanbaria/defaulter.json",
+          "size_kb": 3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Brahmanbaria/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Chattogram/Brahmanbaria/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Brahmanbaria/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Chattogram/Brahmanbaria/transferred.json",
+          "size_kb": 3.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Brahmanbaria/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Chattogram/Chandpur/active.json",
+          "size_kb": 47.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Chandpur/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Chattogram/Chandpur/all.json",
+          "size_kb": 54.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Chandpur/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Chattogram/Chandpur/defaulter.json",
+          "size_kb": 3.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Chandpur/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Chattogram/Chandpur/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Chandpur/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Chattogram/Chandpur/transferred.json",
+          "size_kb": 3.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Chandpur/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Chattogram/Chattogram/active.json",
+          "size_kb": 26.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Chattogram/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Chattogram/Chattogram/all.json",
+          "size_kb": 32.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Chattogram/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Chattogram/Chattogram/defaulter.json",
+          "size_kb": 4.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Chattogram/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Chattogram/Chattogram/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Chattogram/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Chattogram/Chattogram/transferred.json",
+          "size_kb": 1.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Chattogram/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Chattogram/Cox's Bazar/active.json",
+          "size_kb": 15.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Cox's%20Bazar/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Chattogram/Cox's Bazar/all.json",
+          "size_kb": 22.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Cox's%20Bazar/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Chattogram/Cox's Bazar/defaulter.json",
+          "size_kb": 3.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Cox's%20Bazar/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Chattogram/Cox's Bazar/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Cox's%20Bazar/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Chattogram/Cox's Bazar/transferred.json",
+          "size_kb": 3.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Cox's%20Bazar/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Chattogram/Cumilla/active.json",
+          "size_kb": 87.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Cumilla/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Chattogram/Cumilla/all.json",
+          "size_kb": 96.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Cumilla/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Chattogram/Cumilla/defaulter.json",
+          "size_kb": 4.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Cumilla/defaulter.json"
+        },
+        {
+          "name": "sanad_suspended.json",
+          "title": "Sanad Suspended",
+          "path": "Lawyer/divisions/Chattogram/Cumilla/sanad_suspended.json",
+          "size_kb": 0.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Cumilla/sanad_suspended.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Chattogram/Cumilla/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Cumilla/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Chattogram/Cumilla/transferred.json",
+          "size_kb": 3.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Cumilla/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Chattogram/Feni/active.json",
+          "size_kb": 22.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Feni/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Chattogram/Feni/all.json",
+          "size_kb": 25.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Feni/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Chattogram/Feni/defaulter.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Feni/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Chattogram/Feni/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Feni/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Chattogram/Feni/transferred.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Feni/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Chattogram/Khagrachhari/active.json",
+          "size_kb": 1.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Khagrachhari/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Chattogram/Khagrachhari/all.json",
+          "size_kb": 3.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Khagrachhari/all.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Chattogram/Khagrachhari/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Khagrachhari/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Chattogram/Khagrachhari/transferred.json",
+          "size_kb": 1.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Khagrachhari/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Chattogram/Lakshmipur/active.json",
+          "size_kb": 43.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Lakshmipur/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Chattogram/Lakshmipur/all.json",
+          "size_kb": 51.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Lakshmipur/all.json"
+        },
+        {
+          "name": "dead.json",
+          "title": "Dead",
+          "path": "Lawyer/divisions/Chattogram/Lakshmipur/dead.json",
+          "size_kb": 0.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Lakshmipur/dead.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Chattogram/Lakshmipur/defaulter.json",
+          "size_kb": 2.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Lakshmipur/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Chattogram/Lakshmipur/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Lakshmipur/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Chattogram/Lakshmipur/transferred.json",
+          "size_kb": 4.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Lakshmipur/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Chattogram/Noakhali/active.json",
+          "size_kb": 35.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Noakhali/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Chattogram/Noakhali/all.json",
+          "size_kb": 40.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Noakhali/all.json"
+        },
+        {
+          "name": "dead.json",
+          "title": "Dead",
+          "path": "Lawyer/divisions/Chattogram/Noakhali/dead.json",
+          "size_kb": 0.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Noakhali/dead.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Chattogram/Noakhali/defaulter.json",
+          "size_kb": 1.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Noakhali/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Chattogram/Noakhali/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Noakhali/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Chattogram/Noakhali/transferred.json",
+          "size_kb": 2.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Noakhali/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Chattogram/Rangamati/active.json",
+          "size_kb": 1.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Rangamati/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Chattogram/Rangamati/all.json",
+          "size_kb": 1.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Rangamati/all.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Chattogram/Rangamati/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/Rangamati/summary.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Chattogram/summary.json",
+          "size_kb": 2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Chattogram/summary.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Dhaka/Dhaka/active.json",
+          "size_kb": 1078.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Dhaka/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Dhaka/Dhaka/all.json",
+          "size_kb": 1431,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Dhaka/all.json"
+        },
+        {
+          "name": "cancel.json",
+          "title": "Cancel",
+          "path": "Lawyer/divisions/Dhaka/Dhaka/cancel.json",
+          "size_kb": 2.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Dhaka/cancel.json"
+        },
+        {
+          "name": "dead.json",
+          "title": "Dead",
+          "path": "Lawyer/divisions/Dhaka/Dhaka/dead.json",
+          "size_kb": 71,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Dhaka/dead.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Dhaka/Dhaka/defaulter.json",
+          "size_kb": 164.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Dhaka/defaulter.json"
+        },
+        {
+          "name": "inactive.json",
+          "title": "Inactive",
+          "path": "Lawyer/divisions/Dhaka/Dhaka/inactive.json",
+          "size_kb": 0.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Dhaka/inactive.json"
+        },
+        {
+          "name": "justice.json",
+          "title": "Justice",
+          "path": "Lawyer/divisions/Dhaka/Dhaka/justice.json",
+          "size_kb": 0.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Dhaka/justice.json"
+        },
+        {
+          "name": "retired.json",
+          "title": "Retired",
+          "path": "Lawyer/divisions/Dhaka/Dhaka/retired.json",
+          "size_kb": 7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Dhaka/retired.json"
+        },
+        {
+          "name": "sanad_suspended.json",
+          "title": "Sanad Suspended",
+          "path": "Lawyer/divisions/Dhaka/Dhaka/sanad_suspended.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Dhaka/sanad_suspended.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Dhaka/Dhaka/summary.json",
+          "size_kb": 0.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Dhaka/summary.json"
+        },
+        {
+          "name": "suspended.json",
+          "title": "Suspended",
+          "path": "Lawyer/divisions/Dhaka/Dhaka/suspended.json",
+          "size_kb": 2.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Dhaka/suspended.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Dhaka/Dhaka/transferred.json",
+          "size_kb": 102,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Dhaka/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Dhaka/Faridpur/active.json",
+          "size_kb": 26.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Faridpur/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Dhaka/Faridpur/all.json",
+          "size_kb": 33.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Faridpur/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Dhaka/Faridpur/defaulter.json",
+          "size_kb": 3.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Faridpur/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Dhaka/Faridpur/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Faridpur/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Dhaka/Faridpur/transferred.json",
+          "size_kb": 2.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Faridpur/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Dhaka/Gazipur/active.json",
+          "size_kb": 27.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Gazipur/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Dhaka/Gazipur/all.json",
+          "size_kb": 33.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Gazipur/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Dhaka/Gazipur/defaulter.json",
+          "size_kb": 2.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Gazipur/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Dhaka/Gazipur/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Gazipur/summary.json"
+        },
+        {
+          "name": "suspended.json",
+          "title": "Suspended",
+          "path": "Lawyer/divisions/Dhaka/Gazipur/suspended.json",
+          "size_kb": 0.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Gazipur/suspended.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Dhaka/Gazipur/transferred.json",
+          "size_kb": 2.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Gazipur/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Dhaka/Gopalganj/active.json",
+          "size_kb": 38.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Gopalganj/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Dhaka/Gopalganj/all.json",
+          "size_kb": 42.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Gopalganj/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Dhaka/Gopalganj/defaulter.json",
+          "size_kb": 2.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Gopalganj/defaulter.json"
+        },
+        {
+          "name": "summary.json",
+          "title": "Summary",
+          "path": "Lawyer/divisions/Dhaka/Gopalganj/summary.json",
+          "size_kb": 0.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Gopalganj/summary.json"
+        },
+        {
+          "name": "transferred.json",
+          "title": "Transferred",
+          "path": "Lawyer/divisions/Dhaka/Gopalganj/transferred.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Gopalganj/transferred.json"
+        },
+        {
+          "name": "active.json",
+          "title": "Active",
+          "path": "Lawyer/divisions/Dhaka/Kishoreganj/active.json",
+          "size_kb": 48,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Kishoreganj/active.json"
+        },
+        {
+          "name": "all.json",
+          "title": "All",
+          "path": "Lawyer/divisions/Dhaka/Kishoreganj/all.json",
+          "size_kb": 55.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Kishoreganj/all.json"
+        },
+        {
+          "name": "defaulter.json",
+          "title": "Defaulter",
+          "path": "Lawyer/divisions/Dhaka/Kishoreganj/defaulter.json",
+          "size_kb": 3.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/Lawyer/divisions/Dhaka/Kishoreganj/defaulter.json"
+        }
+      ]
+    }
+  ]
+}

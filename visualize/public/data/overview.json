@@ -18,7 +18,8 @@
     "drive_root_url": "https://drive.google.com/drive/folders/1ObOiGGQXl9B4bodcnDkx7g5yU_dc-Gol",
     "maps_drive_root_url": "https://drive.google.com/drive/folders/1sPrrrWXaAsWByTms7Kwcnq230QkZFW4u",
     "total_repo_files": 53718,
-    "total_verified_datasets": 42
+    "total_verified_datasets": 42,
+    "total_subcategories": 128
   },
   "hierarchy": {
     "Chattogram": {
@@ -955,11 +956,34 @@
       "domain": "Nature & Agriculture",
       "description": "Crop production calendars, BBS crop survey catalogs, agro-ecological zones & DAE resources by Division & District.",
       "is_new": false,
+      "has_upazila_explorer": false,
       "drive_folder_url": "https://drive.google.com/drive/folders/1mg5_eBtAY52sljmzxuRLvjkLLSpPiSfj",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/agriculture",
       "total_files": 93,
       "total_subfolders": 11,
       "total_size_mb": 0.31,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 2
+        },
+        {
+          "id": "crop_reports",
+          "title": "Crop Reports",
+          "file_count": 9
+        },
+        {
+          "id": "dae_resources",
+          "title": "DAE Portal Resources",
+          "file_count": 5
+        },
+        {
+          "id": "divisions",
+          "title": "By Division & District",
+          "file_count": 64
+        }
+      ],
       "subfolders": [
         {
           "name": "divisions",
@@ -1010,11 +1034,39 @@
       "domain": "AI & Tech",
       "description": "18 curated benchmarks & corpora for Bengali NLP, ASR speech recognition, OCR, machine translation, sentiment & dialects.",
       "is_new": true,
+      "has_upazila_explorer": false,
       "drive_folder_url": null,
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/bangla_ai",
       "total_files": 44,
       "total_subfolders": 32,
       "total_size_mb": 16.02,
+      "subcategories": [
+        {
+          "id": "all_benchmarks",
+          "title": "All Bangla AI Benchmarks",
+          "file_count": 3
+        },
+        {
+          "id": "nlp_corpora",
+          "title": "NLP & Text Corpora",
+          "file_count": 1
+        },
+        {
+          "id": "speech_asr",
+          "title": "Speech & ASR",
+          "file_count": 1
+        },
+        {
+          "id": "ocr_vision",
+          "title": "OCR & Vision",
+          "file_count": 1
+        },
+        {
+          "id": "translation_dialects",
+          "title": "Translation & Dialects",
+          "file_count": 1
+        }
+      ],
       "subfolders": [
         {
           "name": "ner",
@@ -1132,11 +1184,29 @@
       "domain": "Economy & Trade",
       "description": "Bangladesh Bank, 62 scheduled banks, 8,751+ branch BEFTN routing numbers & MFS providers by bank and District.",
       "is_new": false,
+      "has_upazila_explorer": true,
       "drive_folder_url": "https://drive.google.com/drive/folders/18rWMWTlusQ9rDy4TCop47aCiHgwQAwyL",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/banking",
       "total_files": 643,
       "total_subfolders": 78,
       "total_size_mb": 18.39,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 4
+        },
+        {
+          "id": "by_bank",
+          "title": "By Scheduled Bank",
+          "file_count": 62
+        },
+        {
+          "id": "divisions",
+          "title": "By Division & District",
+          "file_count": 496
+        }
+      ],
       "subfolders": [
         {
           "name": "divisions",
@@ -1194,11 +1264,29 @@
       "domain": "Nature & Agriculture",
       "description": "National Parks & Wildlife Sanctuaries (BFD), forest cover classification, and IUCN Bangladesh Red List threatened species.",
       "is_new": true,
+      "has_upazila_explorer": false,
       "drive_folder_url": null,
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/biodiversity",
       "total_files": 6,
       "total_subfolders": 0,
       "total_size_mb": 0.01,
+      "subcategories": [
+        {
+          "id": "protected_areas",
+          "title": "National Parks & Sanctuaries",
+          "file_count": 2
+        },
+        {
+          "id": "red_list",
+          "title": "IUCN Red List Summary",
+          "file_count": 2
+        },
+        {
+          "id": "forest_cover",
+          "title": "Forest Cover Types",
+          "file_count": 2
+        }
+      ],
       "subfolders": [],
       "root_files": [
         {
@@ -1245,11 +1333,44 @@
       "domain": "Nature & Agriculture",
       "description": "BMD historical weather station records (rainfall, temperature, humidity normals) by Division, District & decades.",
       "is_new": false,
+      "has_upazila_explorer": false,
       "drive_folder_url": "https://drive.google.com/drive/folders/1APGyxu6m7lGogOduHYL-GJYbAxQScp1Q",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/climate",
       "total_files": 120,
       "total_subfolders": 13,
       "total_size_mb": 1.46,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 3
+        },
+        {
+          "id": "agromet",
+          "title": "Agromet Stations",
+          "file_count": 1
+        },
+        {
+          "id": "by_division",
+          "title": "By Division",
+          "file_count": 47
+        },
+        {
+          "id": "by_station",
+          "title": "By Weather Station",
+          "file_count": 48
+        },
+        {
+          "id": "humidity_normals",
+          "title": "Humidity Normals",
+          "file_count": 3
+        },
+        {
+          "id": "temperature_by_decade",
+          "title": "Temperature by Decade",
+          "file_count": 3
+        }
+      ],
       "subfolders": [
         {
           "name": "by_division",
@@ -1316,11 +1437,24 @@
       "domain": "Economy & Trade",
       "description": "3,344+ companies: 409 DSE listed firms, 2,882 BASIS IT members, conglomerates, and startup ecosystem directories.",
       "is_new": false,
+      "has_upazila_explorer": false,
       "drive_folder_url": "https://drive.google.com/drive/folders/1KbRpP1Tvms9Uwi77aEuEElH07erO249K",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/company",
       "total_files": 20,
       "total_subfolders": 1,
       "total_size_mb": 5.91,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 6
+        },
+        {
+          "id": "by_sector",
+          "title": "By Industry Sector",
+          "file_count": 11
+        }
+      ],
       "subfolders": [
         {
           "name": "by_sector",
@@ -1385,11 +1519,34 @@
       "domain": "People & Governance",
       "description": "BBS Population Census & SVRS District Statistics across 64 districts and national statistical yearbooks.",
       "is_new": false,
+      "has_upazila_explorer": false,
       "drive_folder_url": "https://drive.google.com/drive/folders/1JEZvCvXM9rk9nCgkKzGVolZuFwfp83vp",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/demographics",
       "total_files": 87,
       "total_subfolders": 11,
       "total_size_mb": 0.16,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 2
+        },
+        {
+          "id": "divisions",
+          "title": "By Division & District",
+          "file_count": 64
+        },
+        {
+          "id": "publications_by_topic",
+          "title": "Publications By Topic",
+          "file_count": 6
+        },
+        {
+          "id": "statistical_yearbooks",
+          "title": "Statistical Yearbooks",
+          "file_count": 2
+        }
+      ],
       "subfolders": [
         {
           "name": "divisions",
@@ -1440,11 +1597,34 @@
       "domain": "Nature & Agriculture",
       "description": "10 major transboundary rivers, BWDB/FFWC flood danger stations, historical tropical cyclones (1970–2024) & coastal shelters.",
       "is_new": true,
+      "has_upazila_explorer": false,
       "drive_folder_url": null,
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/disasters",
       "total_files": 8,
       "total_subfolders": 0,
       "total_size_mb": 0.01,
+      "subcategories": [
+        {
+          "id": "historical_cyclones",
+          "title": "Historical Cyclones",
+          "file_count": 2
+        },
+        {
+          "id": "cyclone_shelters",
+          "title": "Cyclone Shelters",
+          "file_count": 2
+        },
+        {
+          "id": "major_rivers",
+          "title": "Major River Systems",
+          "file_count": 2
+        },
+        {
+          "id": "water_level_stations",
+          "title": "Water Level Stations",
+          "file_count": 2
+        }
+      ],
       "subfolders": [],
       "root_files": [
         {
@@ -1503,11 +1683,29 @@
       "domain": "Economy & Trade",
       "description": "Bangladesh Bureau of Statistics (BBS) macroeconomic indicators, GDP growth, CPI inflation & National Accounts.",
       "is_new": false,
+      "has_upazila_explorer": false,
       "drive_folder_url": "https://drive.google.com/drive/folders/1RK-4pR7MOrQogPJzND7byMdoco9nxG2J",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/economy",
       "total_files": 12,
       "total_subfolders": 2,
       "total_size_mb": 0.02,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 2
+        },
+        {
+          "id": "macro_indicators",
+          "title": "Macro Indicators",
+          "file_count": 3
+        },
+        {
+          "id": "national_accounts",
+          "title": "National Accounts",
+          "file_count": 3
+        }
+      ],
       "subfolders": [
         {
           "name": "macro_indicators",
@@ -1553,11 +1751,74 @@
       "domain": "People & Governance",
       "description": "40,000+ schools, colleges & madrasahs indexed with EIIN codes, teacher counts & contacts across 494 upazilas.",
       "is_new": false,
+      "has_upazila_explorer": true,
       "drive_folder_url": "https://drive.google.com/drive/folders/1PVNu3hAnwkU-E0fowfw_8lMisRe2QJeN",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/education",
       "total_files": 47084,
       "total_subfolders": 5367,
       "total_size_mb": 1757.39,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 1
+        },
+        {
+          "id": "Barishal",
+          "title": "Barishal",
+          "file_count": 3538
+        },
+        {
+          "id": "Chattogram",
+          "title": "Chattogram",
+          "file_count": 6554
+        },
+        {
+          "id": "Dhaka",
+          "title": "Dhaka",
+          "file_count": 8644
+        },
+        {
+          "id": "Khulna",
+          "title": "Khulna",
+          "file_count": 5314
+        },
+        {
+          "id": "Mymensingh",
+          "title": "Mymensingh",
+          "file_count": 3036
+        },
+        {
+          "id": "Overseas",
+          "title": "Overseas",
+          "file_count": 7
+        },
+        {
+          "id": "Rajshahi",
+          "title": "Rajshahi",
+          "file_count": 6107
+        },
+        {
+          "id": "Rangpur",
+          "title": "Rangpur",
+          "file_count": 5883
+        },
+        {
+          "id": "summaries",
+          "title": "Summaries",
+          "file_count": 558
+        },
+        {
+          "id": "Sylhet",
+          "title": "Sylhet",
+          "file_count": 2009
+        },
+        {
+          "id": "teachers",
+          "title": "Teachers",
+          "file_count": 65
+        }
+      ],
       "subfolders": [
         {
           "name": "Dhaka",
@@ -1636,11 +1897,34 @@
       "domain": "People & Governance",
       "description": "300 parliamentary constituencies, Election Commission profiles, voter statistics & historical election archives.",
       "is_new": false,
+      "has_upazila_explorer": false,
       "drive_folder_url": "https://drive.google.com/drive/folders/11PWH6iLy0Uu02Q4TaMJdLmLHwl2iD4Xj",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/elections",
       "total_files": 85,
       "total_subfolders": 11,
       "total_size_mb": 0.49,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 2
+        },
+        {
+          "id": "constituencies_by_range",
+          "title": "Constituencies by Range",
+          "file_count": 3
+        },
+        {
+          "id": "divisions",
+          "title": "By Division & District",
+          "file_count": 64
+        },
+        {
+          "id": "political_parties",
+          "title": "Political Parties",
+          "file_count": 3
+        }
+      ],
       "subfolders": [
         {
           "name": "divisions",
@@ -1691,11 +1975,29 @@
       "domain": "People & Governance",
       "description": "Police stations, fire service stations, district administration (DC/SP/CS offices) & national emergency helplines.",
       "is_new": false,
+      "has_upazila_explorer": true,
       "drive_folder_url": "https://drive.google.com/drive/folders/1Cxo8HcC8STfVEfHdEQnV74TwXj4IkKwm",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/emergency",
       "total_files": 639,
       "total_subfolders": 74,
       "total_size_mb": 1.38,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 4
+        },
+        {
+          "id": "by_district",
+          "title": "By District",
+          "file_count": 64
+        },
+        {
+          "id": "divisions",
+          "title": "By Division & District",
+          "file_count": 494
+        }
+      ],
       "subfolders": [
         {
           "name": "divisions",
@@ -1753,11 +2055,44 @@
       "domain": "Economy & Trade",
       "description": "BBS Labor Force Survey indicators, BSCO occupations, official minimum wages by industry & BMET overseas migration.",
       "is_new": true,
+      "has_upazila_explorer": false,
       "drive_folder_url": null,
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/employment",
       "total_files": 12,
       "total_subfolders": 0,
       "total_size_mb": 0.02,
+      "subcategories": [
+        {
+          "id": "lfs_indicators",
+          "title": "Labor Force Survey (LFS)",
+          "file_count": 2
+        },
+        {
+          "id": "minimum_wages",
+          "title": "Minimum Wages by Industry",
+          "file_count": 2
+        },
+        {
+          "id": "overseas_country",
+          "title": "Overseas Migration (Country)",
+          "file_count": 2
+        },
+        {
+          "id": "overseas_skill",
+          "title": "Overseas Migration (Skill)",
+          "file_count": 2
+        },
+        {
+          "id": "sector_wise",
+          "title": "Sector-wise Employment",
+          "file_count": 2
+        },
+        {
+          "id": "bsco_occupations",
+          "title": "BSCO Occupations",
+          "file_count": 2
+        }
+      ],
       "subfolders": [],
       "root_files": [
         {
@@ -1840,11 +2175,34 @@
       "domain": "Infrastructure & Energy",
       "description": "Major grid power plants, installed fuel mix, DESCO/DPDC/BREB distribution utilities & Petrobangla natural gas fields.",
       "is_new": true,
+      "has_upazila_explorer": false,
       "drive_folder_url": null,
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/energy",
       "total_files": 8,
       "total_subfolders": 0,
       "total_size_mb": 0.01,
+      "subcategories": [
+        {
+          "id": "power_plants",
+          "title": "Power Plants",
+          "file_count": 2
+        },
+        {
+          "id": "generation_fuel_mix",
+          "title": "Generation Fuel Mix",
+          "file_count": 2
+        },
+        {
+          "id": "natural_gas_fields",
+          "title": "Natural Gas Fields",
+          "file_count": 2
+        },
+        {
+          "id": "distribution_utilities",
+          "title": "Distribution Utilities",
+          "file_count": 2
+        }
+      ],
       "subfolders": [],
       "root_files": [
         {
@@ -1903,11 +2261,34 @@
       "domain": "Nature & Agriculture",
       "description": "Air quality monitoring (AQI), Department of Environment (DoE) regulatory data & ecological indicators.",
       "is_new": false,
+      "has_upazila_explorer": false,
       "drive_folder_url": "https://drive.google.com/drive/folders/1_fDS4gVeRjohxGiDh7GahNXqxChq_A91",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/environment",
       "total_files": 27,
       "total_subfolders": 3,
       "total_size_mb": 0.7,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 3
+        },
+        {
+          "id": "aqi_by_city",
+          "title": "AQI by City",
+          "file_count": 14
+        },
+        {
+          "id": "aqi_by_year",
+          "title": "AQI by Year",
+          "file_count": 4
+        },
+        {
+          "id": "water_quality",
+          "title": "Water Quality",
+          "file_count": 1
+        }
+      ],
       "subfolders": [
         {
           "name": "aqi_by_city",
@@ -1964,11 +2345,29 @@
       "domain": "Nature & Agriculture",
       "description": "40 native & commercial fish species, division-level capture/culture/marine production & inland water body resources.",
       "is_new": true,
+      "has_upazila_explorer": false,
       "drive_folder_url": null,
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/fisheries",
       "total_files": 6,
       "total_subfolders": 0,
       "total_size_mb": 0.02,
+      "subcategories": [
+        {
+          "id": "division_production",
+          "title": "Division Production",
+          "file_count": 2
+        },
+        {
+          "id": "fish_species",
+          "title": "Fish Species (40)",
+          "file_count": 2
+        },
+        {
+          "id": "water_bodies",
+          "title": "Water Bodies & Resources",
+          "file_count": 2
+        }
+      ],
       "subfolders": [],
       "root_files": [
         {
@@ -2015,11 +2414,29 @@
       "domain": "Geography & Land",
       "description": "8 divisions, 64 districts, 494 upazilas, 4,540+ unions, 12 city corporations, 1,368 postcodes & GeoJSON boundaries.",
       "is_new": false,
+      "has_upazila_explorer": true,
       "drive_folder_url": "https://drive.google.com/drive/folders/1oo_tHSf42JXy5NUVY2qxH6KctXOZhVj9",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/geography",
       "total_files": 1080,
       "total_subfolders": 568,
       "total_size_mb": 8.98,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 7
+        },
+        {
+          "id": "divisions",
+          "title": "By Division & District",
+          "file_count": 494
+        },
+        {
+          "id": "geojson",
+          "title": "GeoJSON Boundaries",
+          "file_count": 8
+        }
+      ],
       "subfolders": [
         {
           "name": "divisions",
@@ -2095,11 +2512,44 @@
       "domain": "People & Governance",
       "description": "UNO/District web portals, ministries, statutory bodies, parliamentary seats & national citizen e-services directory.",
       "is_new": false,
+      "has_upazila_explorer": true,
       "drive_folder_url": "https://drive.google.com/drive/folders/1ap8F_PkF36jHPRRKjlIBu3C5FyCy8m_o",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/governance",
       "total_files": 652,
       "total_subfolders": 77,
       "total_size_mb": 3.51,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 3
+        },
+        {
+          "id": "by_district",
+          "title": "By District",
+          "file_count": 64
+        },
+        {
+          "id": "citizen_services",
+          "title": "Citizen Services",
+          "file_count": 3
+        },
+        {
+          "id": "divisions",
+          "title": "By Division & District",
+          "file_count": 494
+        },
+        {
+          "id": "ministries",
+          "title": "Ministries",
+          "file_count": 6
+        },
+        {
+          "id": "statutory_bodies",
+          "title": "Statutory Bodies",
+          "file_count": 3
+        }
+      ],
       "subfolders": [
         {
           "name": "divisions",
@@ -2166,11 +2616,34 @@
       "domain": "People & Governance",
       "description": "3,590+ public and private hospitals, bed capacities, ICU/ambulance availability & DGHS emergency contacts.",
       "is_new": false,
+      "has_upazila_explorer": true,
       "drive_folder_url": "https://drive.google.com/drive/folders/1icvWzyLBnlbuocO4ZWXd3_8wI8VPAhK5",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/healthcare",
       "total_files": 676,
       "total_subfolders": 80,
       "total_size_mb": 6.69,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 5
+        },
+        {
+          "id": "by_district",
+          "title": "By District",
+          "file_count": 64
+        },
+        {
+          "id": "by_specialty",
+          "title": "By Specialty",
+          "file_count": 13
+        },
+        {
+          "id": "divisions",
+          "title": "By Division & District",
+          "file_count": 511
+        }
+      ],
       "subfolders": [
         {
           "name": "divisions",
@@ -2239,11 +2712,29 @@
       "domain": "People & Governance",
       "description": "Archaeological sites, UNESCO heritage landmarks, museums & divisional tourism destinations across Bangladesh.",
       "is_new": false,
+      "has_upazila_explorer": false,
       "drive_folder_url": "https://drive.google.com/drive/folders/1eeKWA4xVOgXHX5DuRorIjJL5JebFwvTH",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/heritage",
       "total_files": 29,
       "total_subfolders": 9,
       "total_size_mb": 0.03,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 2
+        },
+        {
+          "id": "by_category",
+          "title": "By Category",
+          "file_count": 3
+        },
+        {
+          "id": "divisions",
+          "title": "By Division & District",
+          "file_count": 13
+        }
+      ],
       "subfolders": [
         {
           "name": "divisions",
@@ -2289,11 +2780,29 @@
       "domain": "Infrastructure & Energy",
       "description": "12 City Corporations census profiles, Census 2022 housing structure types & division-wise urban-rural population splits.",
       "is_new": true,
+      "has_upazila_explorer": false,
       "drive_folder_url": null,
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/housing",
       "total_files": 6,
       "total_subfolders": 0,
       "total_size_mb": 0.01,
+      "subcategories": [
+        {
+          "id": "city_corporations",
+          "title": "12 City Corporations",
+          "file_count": 2
+        },
+        {
+          "id": "housing_structures",
+          "title": "Housing Structures",
+          "file_count": 2
+        },
+        {
+          "id": "urban_rural",
+          "title": "Urban & Rural Population",
+          "file_count": 2
+        }
+      ],
       "subfolders": [],
       "root_files": [
         {
@@ -2340,11 +2849,34 @@
       "domain": "Infrastructure & Energy",
       "description": "RHD National Highways (N1–N8), Padma Bridge & Karnaphuli Tunnel, seaports/river/land ports & Bangladesh Railway zones.",
       "is_new": true,
+      "has_upazila_explorer": false,
       "drive_folder_url": null,
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/infrastructure",
       "total_files": 8,
       "total_subfolders": 0,
       "total_size_mb": 0.02,
+      "subcategories": [
+        {
+          "id": "national_highways",
+          "title": "National Highways (N1–N8)",
+          "file_count": 2
+        },
+        {
+          "id": "bridges_tunnels",
+          "title": "Bridges & Tunnels",
+          "file_count": 2
+        },
+        {
+          "id": "ports_terminals",
+          "title": "Ports & Terminals",
+          "file_count": 2
+        },
+        {
+          "id": "railway_zones",
+          "title": "Railway Network Zones",
+          "file_count": 2
+        }
+      ],
       "subfolders": [],
       "root_files": [
         {
@@ -2403,11 +2935,39 @@
       "domain": "Reference & Law",
       "description": "Complete Quran Surahs catalog, Hadith books & chapter indexes with structured JSON metadata in Arabic, Bangla & English.",
       "is_new": false,
+      "has_upazila_explorer": false,
       "drive_folder_url": "https://drive.google.com/drive/folders/1kEIaF9_YPBPyn6Gm_aB-MZUC2GCzvsda",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/Islamic",
       "total_files": 976,
       "total_subfolders": 51,
       "total_size_mb": 453.25,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 3
+        },
+        {
+          "id": "Fiqh",
+          "title": "Fiqh",
+          "file_count": 1
+        },
+        {
+          "id": "Hadith",
+          "title": "Hadith",
+          "file_count": 720
+        },
+        {
+          "id": "Other Islamic Data",
+          "title": "Other Islamic Data",
+          "file_count": 11
+        },
+        {
+          "id": "Quran",
+          "title": "Quran",
+          "file_count": 173
+        }
+      ],
       "subfolders": [
         {
           "name": "Hadith",
@@ -2467,13 +3027,36 @@
       "name": "land",
       "title": "Land Khatians & 2.33 TB Maps",
       "domain": "Geography & Land",
-      "description": "93,953+ digitized survey Khatians (CS/SA/RS/BS), 171K+ Mouzas & 226K+ Mouza Maps (2.33 TB Google Drive archive).",
+      "description": "93,953+ digitized survey Khatians (CS/SA/RS/BS), 171K+ Mouzas & 226K+ Mouza Maps (2.33 TB archive).",
       "is_new": false,
+      "has_upazila_explorer": true,
       "drive_folder_url": "https://drive.google.com/drive/folders/1hbpHQ-3DFp1AsSZr_ISKV4g59KeKGb5e",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/land",
       "total_files": 738,
       "total_subfolders": 89,
       "total_size_mb": 463.15,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 1
+        },
+        {
+          "id": "khatians",
+          "title": "Khatians",
+          "file_count": 509
+        },
+        {
+          "id": "maps",
+          "title": "Maps",
+          "file_count": 62
+        },
+        {
+          "id": "metadata",
+          "title": "Metadata",
+          "file_count": 67
+        }
+      ],
       "subfolders": [
         {
           "name": "khatians",
@@ -2530,11 +3113,39 @@
       "domain": "Reference & Law",
       "description": "Constitution of Bangladesh, statutory acts, penal codes & legislative reference texts in machine-readable JSON.",
       "is_new": false,
+      "has_upazila_explorer": false,
       "drive_folder_url": "https://drive.google.com/drive/folders/1bra3W7HdeU5fFfXTJyxvZC8qJk517oEU",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/law",
       "total_files": 37,
       "total_subfolders": 4,
       "total_size_mb": 0.08,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 5
+        },
+        {
+          "id": "acts_by_category",
+          "title": "Acts by Category",
+          "file_count": 16
+        },
+        {
+          "id": "constitution",
+          "title": "Constitution",
+          "file_count": 7
+        },
+        {
+          "id": "criminal_codes",
+          "title": "Criminal Codes",
+          "file_count": 2
+        },
+        {
+          "id": "glossary",
+          "title": "Legal Glossary",
+          "file_count": 1
+        }
+      ],
       "subfolders": [
         {
           "name": "acts_by_category",
@@ -2608,11 +3219,24 @@
       "domain": "Reference & Law",
       "description": "Dhaka Bar Association & Bangladesh Bar Council advocate directories with structured membership hierarchies.",
       "is_new": false,
+      "has_upazila_explorer": false,
       "drive_folder_url": "https://drive.google.com/drive/folders/1Srz8Bqz1HFWrIHCtYWrM3tdHF7KuzrKb",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/Lawyer",
       "total_files": 439,
       "total_subfolders": 74,
       "total_size_mb": 41.35,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 3
+        },
+        {
+          "id": "divisions",
+          "title": "By Division & District",
+          "file_count": 360
+        }
+      ],
       "subfolders": [
         {
           "name": "divisions",
@@ -2659,11 +3283,24 @@
       "domain": "Nature & Agriculture",
       "description": "Division-level cattle, buffalo, goat, sheep & poultry populations plus national milk, meat & egg production trends.",
       "is_new": true,
+      "has_upazila_explorer": false,
       "drive_folder_url": null,
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/livestock",
       "total_files": 4,
       "total_subfolders": 0,
       "total_size_mb": 0,
+      "subcategories": [
+        {
+          "id": "population",
+          "title": "Livestock & Poultry Population",
+          "file_count": 2
+        },
+        {
+          "id": "production_trends",
+          "title": "Dairy, Meat & Egg Production",
+          "file_count": 2
+        }
+      ],
       "subfolders": [],
       "root_files": [
         {
@@ -2698,11 +3335,29 @@
       "domain": "People & Governance",
       "description": "DGDA registered pharmaceutical brands, generics, dosage forms & pharmaceutical manufacturers catalog.",
       "is_new": false,
+      "has_upazila_explorer": false,
       "drive_folder_url": "https://drive.google.com/drive/folders/14JPq_A-SOHRutXPUrrvd2maTWnEMsll0",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/medicine",
       "total_files": 48,
       "total_subfolders": 2,
       "total_size_mb": 205.85,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 6
+        },
+        {
+          "id": "by_company",
+          "title": "By Pharma Company",
+          "file_count": 32
+        },
+        {
+          "id": "by_form",
+          "title": "By Dosage Form",
+          "file_count": 6
+        }
+      ],
       "subfolders": [
         {
           "name": "by_company",
@@ -2772,11 +3427,29 @@
       "domain": "Economy & Trade",
       "description": "CPTU / e-GP public procurement tenders, contracting entities & government spending transparency records.",
       "is_new": false,
+      "has_upazila_explorer": false,
       "drive_folder_url": "https://drive.google.com/drive/folders/13Gq-VXwtOOR4sjgJvwD67mBS9t_Vbvuf",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/procurement",
       "total_files": 16,
       "total_subfolders": 5,
       "total_size_mb": 0.02,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 1
+        },
+        {
+          "id": "by_ministry",
+          "title": "By Ministry",
+          "file_count": 4
+        },
+        {
+          "id": "divisions",
+          "title": "By Division & District",
+          "file_count": 4
+        }
+      ],
       "subfolders": [
         {
           "name": "divisions",
@@ -2816,11 +3489,34 @@
       "domain": "Economy & Trade",
       "description": "Macro trade balance & remittances, HS commodity exports (RMG, jute, leather), top export destinations & BEPZA EPZs.",
       "is_new": true,
+      "has_upazila_explorer": false,
       "drive_folder_url": null,
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/trade",
       "total_files": 8,
       "total_subfolders": 0,
       "total_size_mb": 0.01,
+      "subcategories": [
+        {
+          "id": "trade_balance",
+          "title": "Trade Balance & Remittances",
+          "file_count": 2
+        },
+        {
+          "id": "export_commodities",
+          "title": "Export Commodities (HS)",
+          "file_count": 2
+        },
+        {
+          "id": "export_destinations",
+          "title": "Export Destinations",
+          "file_count": 2
+        },
+        {
+          "id": "epz_performance",
+          "title": "EPZ Performance",
+          "file_count": 2
+        }
+      ],
       "subfolders": [],
       "root_files": [
         {
@@ -2879,11 +3575,29 @@
       "domain": "Infrastructure & Energy",
       "description": "Dhaka bus routes, railway schedules, inland waterways, BRTA codes & inter-district connectivity datasets.",
       "is_new": false,
+      "has_upazila_explorer": false,
       "drive_folder_url": "https://drive.google.com/drive/folders/1GAW17osH93Np0jRw7iVA523sjQKa5uDF",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/transport",
       "total_files": 88,
       "total_subfolders": 33,
       "total_size_mb": 0.11,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 8
+        },
+        {
+          "id": "by_route",
+          "title": "By Transport Route",
+          "file_count": 21
+        },
+        {
+          "id": "divisions",
+          "title": "By Division & District",
+          "file_count": 24
+        }
+      ],
       "subfolders": [
         {
           "name": "divisions",
@@ -2965,11 +3679,34 @@
       "domain": "People & Governance",
       "description": "UGC approved public, private & international universities with departments, locations & official web portals.",
       "is_new": false,
+      "has_upazila_explorer": false,
       "drive_folder_url": "https://drive.google.com/drive/folders/1KXqSCXDtaTlvZBl9Rg7mGECp90oakWGH",
       "github_url": "https://github.com/salman-anik/Bangladesh-Biggest-Public-Database/tree/main/universities",
       "total_files": 19,
       "total_subfolders": 3,
       "total_size_mb": 0.77,
+      "subcategories": [
+        {
+          "id": "master_datasets",
+          "title": "Master & Overview Datasets",
+          "file_count": 4
+        },
+        {
+          "id": "international",
+          "title": "International Universities",
+          "file_count": 1
+        },
+        {
+          "id": "private",
+          "title": "Private Universities",
+          "file_count": 4
+        },
+        {
+          "id": "public",
+          "title": "Public Universities",
+          "file_count": 5
+        }
+      ],
       "subfolders": [
         {
           "name": "public",

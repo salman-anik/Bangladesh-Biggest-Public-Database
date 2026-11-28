@@ -1,0 +1,637 @@
+{
+  "name": "demographics",
+  "title": "Demographics & Census",
+  "domain": "People & Governance",
+  "description": "BBS Population Census & SVRS District Statistics across 64 districts and national statistical yearbooks.",
+  "is_new": false,
+  "has_upazila_explorer": false,
+  "total_files": 87,
+  "total_subfolders": 11,
+  "total_size_mb": 0.16,
+  "subcategories": [
+    {
+      "id": "master_datasets",
+      "title": "Master & Overview Datasets",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "bbs_latest_publications_catalog.json",
+          "title": "Bbs Latest Publications Catalog",
+          "path": "demographics/bbs_latest_publications_catalog.json",
+          "size_kb": 31.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/bbs_latest_publications_catalog.json"
+        },
+        {
+          "name": "bbs_statistical_yearbooks_catalog.json",
+          "title": "Bbs Statistical Yearbooks Catalog",
+          "path": "demographics/bbs_statistical_yearbooks_catalog.json",
+          "size_kb": 3.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/bbs_statistical_yearbooks_catalog.json"
+        }
+      ]
+    },
+    {
+      "id": "divisions",
+      "title": "By Division & District",
+      "file_count": 64,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "Barguna.json",
+          "title": "Barguna",
+          "path": "demographics/divisions/Barishal/Barguna.json",
+          "size_kb": 0.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Barishal/Barguna.json"
+        },
+        {
+          "name": "Barishal.json",
+          "title": "Barishal",
+          "path": "demographics/divisions/Barishal/Barishal.json",
+          "size_kb": 1.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Barishal/Barishal.json"
+        },
+        {
+          "name": "Bhola.json",
+          "title": "Bhola",
+          "path": "demographics/divisions/Barishal/Bhola.json",
+          "size_kb": 1.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Barishal/Bhola.json"
+        },
+        {
+          "name": "Jhalakathi.json",
+          "title": "Jhalakathi",
+          "path": "demographics/divisions/Barishal/Jhalakathi.json",
+          "size_kb": 0.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Barishal/Jhalakathi.json"
+        },
+        {
+          "name": "Patuakhali.json",
+          "title": "Patuakhali",
+          "path": "demographics/divisions/Barishal/Patuakhali.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Barishal/Patuakhali.json"
+        },
+        {
+          "name": "Pirojpur.json",
+          "title": "Pirojpur",
+          "path": "demographics/divisions/Barishal/Pirojpur.json",
+          "size_kb": 1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Barishal/Pirojpur.json"
+        },
+        {
+          "name": "Bandarban.json",
+          "title": "Bandarban",
+          "path": "demographics/divisions/Chattogram/Bandarban.json",
+          "size_kb": 0.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Chattogram/Bandarban.json"
+        },
+        {
+          "name": "Brahmanbaria.json",
+          "title": "Brahmanbaria",
+          "path": "demographics/divisions/Chattogram/Brahmanbaria.json",
+          "size_kb": 1.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Chattogram/Brahmanbaria.json"
+        },
+        {
+          "name": "Chandpur.json",
+          "title": "Chandpur",
+          "path": "demographics/divisions/Chattogram/Chandpur.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Chattogram/Chandpur.json"
+        },
+        {
+          "name": "Chattogram.json",
+          "title": "Chattogram",
+          "path": "demographics/divisions/Chattogram/Chattogram.json",
+          "size_kb": 3.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Chattogram/Chattogram.json"
+        },
+        {
+          "name": "Cox's Bazar.json",
+          "title": "Cox'S Bazar",
+          "path": "demographics/divisions/Chattogram/Cox's Bazar.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Chattogram/Cox's%20Bazar.json"
+        },
+        {
+          "name": "Cumilla.json",
+          "title": "Cumilla",
+          "path": "demographics/divisions/Chattogram/Cumilla.json",
+          "size_kb": 2.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Chattogram/Cumilla.json"
+        },
+        {
+          "name": "Feni.json",
+          "title": "Feni",
+          "path": "demographics/divisions/Chattogram/Feni.json",
+          "size_kb": 0.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Chattogram/Feni.json"
+        },
+        {
+          "name": "Khagrachhari.json",
+          "title": "Khagrachhari",
+          "path": "demographics/divisions/Chattogram/Khagrachhari.json",
+          "size_kb": 0.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Chattogram/Khagrachhari.json"
+        },
+        {
+          "name": "Lakshmipur.json",
+          "title": "Lakshmipur",
+          "path": "demographics/divisions/Chattogram/Lakshmipur.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Chattogram/Lakshmipur.json"
+        },
+        {
+          "name": "Noakhali.json",
+          "title": "Noakhali",
+          "path": "demographics/divisions/Chattogram/Noakhali.json",
+          "size_kb": 1.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Chattogram/Noakhali.json"
+        },
+        {
+          "name": "Rangamati.json",
+          "title": "Rangamati",
+          "path": "demographics/divisions/Chattogram/Rangamati.json",
+          "size_kb": 0.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Chattogram/Rangamati.json"
+        },
+        {
+          "name": "Dhaka.json",
+          "title": "Dhaka",
+          "path": "demographics/divisions/Dhaka/Dhaka.json",
+          "size_kb": 4.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Dhaka/Dhaka.json"
+        },
+        {
+          "name": "Faridpur.json",
+          "title": "Faridpur",
+          "path": "demographics/divisions/Dhaka/Faridpur.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Dhaka/Faridpur.json"
+        },
+        {
+          "name": "Gazipur.json",
+          "title": "Gazipur",
+          "path": "demographics/divisions/Dhaka/Gazipur.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Dhaka/Gazipur.json"
+        },
+        {
+          "name": "Gopalganj.json",
+          "title": "Gopalganj",
+          "path": "demographics/divisions/Dhaka/Gopalganj.json",
+          "size_kb": 1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Dhaka/Gopalganj.json"
+        },
+        {
+          "name": "Kishoreganj.json",
+          "title": "Kishoreganj",
+          "path": "demographics/divisions/Dhaka/Kishoreganj.json",
+          "size_kb": 1.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Dhaka/Kishoreganj.json"
+        },
+        {
+          "name": "Madaripur.json",
+          "title": "Madaripur",
+          "path": "demographics/divisions/Dhaka/Madaripur.json",
+          "size_kb": 1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Dhaka/Madaripur.json"
+        },
+        {
+          "name": "Manikganj.json",
+          "title": "Manikganj",
+          "path": "demographics/divisions/Dhaka/Manikganj.json",
+          "size_kb": 1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Dhaka/Manikganj.json"
+        },
+        {
+          "name": "Munshiganj.json",
+          "title": "Munshiganj",
+          "path": "demographics/divisions/Dhaka/Munshiganj.json",
+          "size_kb": 1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Dhaka/Munshiganj.json"
+        },
+        {
+          "name": "Narayanganj.json",
+          "title": "Narayanganj",
+          "path": "demographics/divisions/Dhaka/Narayanganj.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Dhaka/Narayanganj.json"
+        },
+        {
+          "name": "Narsingdi.json",
+          "title": "Narsingdi",
+          "path": "demographics/divisions/Dhaka/Narsingdi.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Dhaka/Narsingdi.json"
+        },
+        {
+          "name": "Rajbari.json",
+          "title": "Rajbari",
+          "path": "demographics/divisions/Dhaka/Rajbari.json",
+          "size_kb": 0.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Dhaka/Rajbari.json"
+        },
+        {
+          "name": "Shariatpur.json",
+          "title": "Shariatpur",
+          "path": "demographics/divisions/Dhaka/Shariatpur.json",
+          "size_kb": 1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Dhaka/Shariatpur.json"
+        },
+        {
+          "name": "Tangail.json",
+          "title": "Tangail",
+          "path": "demographics/divisions/Dhaka/Tangail.json",
+          "size_kb": 2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Dhaka/Tangail.json"
+        },
+        {
+          "name": "Bagerhat.json",
+          "title": "Bagerhat",
+          "path": "demographics/divisions/Khulna/Bagerhat.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Khulna/Bagerhat.json"
+        },
+        {
+          "name": "Chuadanga.json",
+          "title": "Chuadanga",
+          "path": "demographics/divisions/Khulna/Chuadanga.json",
+          "size_kb": 0.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Khulna/Chuadanga.json"
+        },
+        {
+          "name": "Jashore.json",
+          "title": "Jashore",
+          "path": "demographics/divisions/Khulna/Jashore.json",
+          "size_kb": 1.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Khulna/Jashore.json"
+        },
+        {
+          "name": "Jhenaidah.json",
+          "title": "Jhenaidah",
+          "path": "demographics/divisions/Khulna/Jhenaidah.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Khulna/Jhenaidah.json"
+        },
+        {
+          "name": "Khulna.json",
+          "title": "Khulna",
+          "path": "demographics/divisions/Khulna/Khulna.json",
+          "size_kb": 1.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Khulna/Khulna.json"
+        },
+        {
+          "name": "Kushtia.json",
+          "title": "Kushtia",
+          "path": "demographics/divisions/Khulna/Kushtia.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Khulna/Kushtia.json"
+        },
+        {
+          "name": "Magura.json",
+          "title": "Magura",
+          "path": "demographics/divisions/Khulna/Magura.json",
+          "size_kb": 0.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Khulna/Magura.json"
+        },
+        {
+          "name": "Meherpur.json",
+          "title": "Meherpur",
+          "path": "demographics/divisions/Khulna/Meherpur.json",
+          "size_kb": 0.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Khulna/Meherpur.json"
+        },
+        {
+          "name": "Narail.json",
+          "title": "Narail",
+          "path": "demographics/divisions/Khulna/Narail.json",
+          "size_kb": 0.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Khulna/Narail.json"
+        },
+        {
+          "name": "Satkhira.json",
+          "title": "Satkhira",
+          "path": "demographics/divisions/Khulna/Satkhira.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Khulna/Satkhira.json"
+        },
+        {
+          "name": "Jamalpur.json",
+          "title": "Jamalpur",
+          "path": "demographics/divisions/Mymensingh/Jamalpur.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Mymensingh/Jamalpur.json"
+        },
+        {
+          "name": "Mymensingh.json",
+          "title": "Mymensingh",
+          "path": "demographics/divisions/Mymensingh/Mymensingh.json",
+          "size_kb": 2.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Mymensingh/Mymensingh.json"
+        },
+        {
+          "name": "Netrokona.json",
+          "title": "Netrokona",
+          "path": "demographics/divisions/Mymensingh/Netrokona.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Mymensingh/Netrokona.json"
+        },
+        {
+          "name": "Sherpur.json",
+          "title": "Sherpur",
+          "path": "demographics/divisions/Mymensingh/Sherpur.json",
+          "size_kb": 0.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Mymensingh/Sherpur.json"
+        },
+        {
+          "name": "Bogura.json",
+          "title": "Bogura",
+          "path": "demographics/divisions/Rajshahi/Bogura.json",
+          "size_kb": 1.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rajshahi/Bogura.json"
+        },
+        {
+          "name": "Chapainawabganj.json",
+          "title": "Chapainawabganj",
+          "path": "demographics/divisions/Rajshahi/Chapainawabganj.json",
+          "size_kb": 1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rajshahi/Chapainawabganj.json"
+        },
+        {
+          "name": "Joypurhat.json",
+          "title": "Joypurhat",
+          "path": "demographics/divisions/Rajshahi/Joypurhat.json",
+          "size_kb": 0.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rajshahi/Joypurhat.json"
+        },
+        {
+          "name": "Naogaon.json",
+          "title": "Naogaon",
+          "path": "demographics/divisions/Rajshahi/Naogaon.json",
+          "size_kb": 1.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rajshahi/Naogaon.json"
+        },
+        {
+          "name": "Natore.json",
+          "title": "Natore",
+          "path": "demographics/divisions/Rajshahi/Natore.json",
+          "size_kb": 1.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rajshahi/Natore.json"
+        },
+        {
+          "name": "Pabna.json",
+          "title": "Pabna",
+          "path": "demographics/divisions/Rajshahi/Pabna.json",
+          "size_kb": 1.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rajshahi/Pabna.json"
+        },
+        {
+          "name": "Rajshahi.json",
+          "title": "Rajshahi",
+          "path": "demographics/divisions/Rajshahi/Rajshahi.json",
+          "size_kb": 1.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rajshahi/Rajshahi.json"
+        },
+        {
+          "name": "Sirajganj.json",
+          "title": "Sirajganj",
+          "path": "demographics/divisions/Rajshahi/Sirajganj.json",
+          "size_kb": 1.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rajshahi/Sirajganj.json"
+        },
+        {
+          "name": "Dinajpur.json",
+          "title": "Dinajpur",
+          "path": "demographics/divisions/Rangpur/Dinajpur.json",
+          "size_kb": 1.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rangpur/Dinajpur.json"
+        },
+        {
+          "name": "Gaibandha.json",
+          "title": "Gaibandha",
+          "path": "demographics/divisions/Rangpur/Gaibandha.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rangpur/Gaibandha.json"
+        },
+        {
+          "name": "Kurigram.json",
+          "title": "Kurigram",
+          "path": "demographics/divisions/Rangpur/Kurigram.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rangpur/Kurigram.json"
+        },
+        {
+          "name": "Lalmonirhat.json",
+          "title": "Lalmonirhat",
+          "path": "demographics/divisions/Rangpur/Lalmonirhat.json",
+          "size_kb": 1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rangpur/Lalmonirhat.json"
+        },
+        {
+          "name": "Nilphamari.json",
+          "title": "Nilphamari",
+          "path": "demographics/divisions/Rangpur/Nilphamari.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rangpur/Nilphamari.json"
+        },
+        {
+          "name": "Panchagarh.json",
+          "title": "Panchagarh",
+          "path": "demographics/divisions/Rangpur/Panchagarh.json",
+          "size_kb": 0.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rangpur/Panchagarh.json"
+        },
+        {
+          "name": "Rangpur.json",
+          "title": "Rangpur",
+          "path": "demographics/divisions/Rangpur/Rangpur.json",
+          "size_kb": 1.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rangpur/Rangpur.json"
+        },
+        {
+          "name": "Thakurgaon.json",
+          "title": "Thakurgaon",
+          "path": "demographics/divisions/Rangpur/Thakurgaon.json",
+          "size_kb": 1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Rangpur/Thakurgaon.json"
+        },
+        {
+          "name": "Habiganj.json",
+          "title": "Habiganj",
+          "path": "demographics/divisions/Sylhet/Habiganj.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Sylhet/Habiganj.json"
+        },
+        {
+          "name": "Moulvibazar.json",
+          "title": "Moulvibazar",
+          "path": "demographics/divisions/Sylhet/Moulvibazar.json",
+          "size_kb": 1.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Sylhet/Moulvibazar.json"
+        },
+        {
+          "name": "Sunamganj.json",
+          "title": "Sunamganj",
+          "path": "demographics/divisions/Sylhet/Sunamganj.json",
+          "size_kb": 1.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Sylhet/Sunamganj.json"
+        },
+        {
+          "name": "Sylhet.json",
+          "title": "Sylhet",
+          "path": "demographics/divisions/Sylhet/Sylhet.json",
+          "size_kb": 1.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/divisions/Sylhet/Sylhet.json"
+        }
+      ]
+    },
+    {
+      "id": "publications_by_topic",
+      "title": "Publications By Topic",
+      "file_count": 6,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "agriculture_and_rural_surveys.json",
+          "title": "Agriculture And Rural Surveys",
+          "path": "demographics/publications_by_topic/agriculture_and_rural_surveys.json",
+          "size_kb": 1.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/publications_by_topic/agriculture_and_rural_surveys.json"
+        },
+        {
+          "name": "economic_and_other_surveys.json",
+          "title": "Economic And Other Surveys",
+          "path": "demographics/publications_by_topic/economic_and_other_surveys.json",
+          "size_kb": 20.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/publications_by_topic/economic_and_other_surveys.json"
+        },
+        {
+          "name": "household_income_and_poverty.json",
+          "title": "Household Income And Poverty",
+          "path": "demographics/publications_by_topic/household_income_and_poverty.json",
+          "size_kb": 1.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/publications_by_topic/household_income_and_poverty.json"
+        },
+        {
+          "name": "labour_and_employment.json",
+          "title": "Labour And Employment",
+          "path": "demographics/publications_by_topic/labour_and_employment.json",
+          "size_kb": 3.5,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/publications_by_topic/labour_and_employment.json"
+        },
+        {
+          "name": "population_and_census.json",
+          "title": "Population And Census",
+          "path": "demographics/publications_by_topic/population_and_census.json",
+          "size_kb": 1.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/publications_by_topic/population_and_census.json"
+        },
+        {
+          "name": "vital_statistics_and_health.json",
+          "title": "Vital Statistics And Health",
+          "path": "demographics/publications_by_topic/vital_statistics_and_health.json",
+          "size_kb": 4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/publications_by_topic/vital_statistics_and_health.json"
+        }
+      ]
+    },
+    {
+      "id": "statistical_yearbooks",
+      "title": "Statistical Yearbooks",
+      "file_count": 2,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "yearbooks_2011_2019.json",
+          "title": "Yearbooks 2011 2019",
+          "path": "demographics/statistical_yearbooks/yearbooks_2011_2019.json",
+          "size_kb": 1.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/statistical_yearbooks/yearbooks_2011_2019.json"
+        },
+        {
+          "name": "yearbooks_2020_2025.json",
+          "title": "Yearbooks 2020 2025",
+          "path": "demographics/statistical_yearbooks/yearbooks_2020_2025.json",
+          "size_kb": 1.6,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/demographics/statistical_yearbooks/yearbooks_2020_2025.json"
+        }
+      ]
+    }
+  ]
+}

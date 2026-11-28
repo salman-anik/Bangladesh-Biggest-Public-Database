@@ -1,0 +1,157 @@
+{
+  "name": "universities",
+  "title": "Universities (UGC)",
+  "domain": "People & Governance",
+  "description": "UGC approved public, private & international universities with departments, locations & official web portals.",
+  "is_new": false,
+  "has_upazila_explorer": false,
+  "total_files": 19,
+  "total_subfolders": 3,
+  "total_size_mb": 0.77,
+  "subcategories": [
+    {
+      "id": "master_datasets",
+      "title": "Master & Overview Datasets",
+      "file_count": 4,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "all_universities.json",
+          "title": "All Universities",
+          "path": "universities/all_universities.json",
+          "size_kb": 199.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/universities/all_universities.json"
+        },
+        {
+          "name": "international_universities.json",
+          "title": "International Universities",
+          "path": "universities/international_universities.json",
+          "size_kb": 3.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/universities/international_universities.json"
+        },
+        {
+          "name": "private_universities.json",
+          "title": "Private Universities",
+          "path": "universities/private_universities.json",
+          "size_kb": 133.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/universities/private_universities.json"
+        },
+        {
+          "name": "public_universities.json",
+          "title": "Public Universities",
+          "path": "universities/public_universities.json",
+          "size_kb": 62.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/universities/public_universities.json"
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "International Universities",
+      "file_count": 1,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "international_universities.json",
+          "title": "International Universities",
+          "path": "universities/international/international_universities.json",
+          "size_kb": 3.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/universities/international/international_universities.json"
+        }
+      ]
+    },
+    {
+      "id": "private",
+      "title": "Private Universities",
+      "file_count": 4,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "all_private_universities.json",
+          "title": "All Private Universities",
+          "path": "universities/private/all_private_universities.json",
+          "size_kb": 126.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/universities/private/all_private_universities.json"
+        },
+        {
+          "name": "private_a_to_m.json",
+          "title": "Private A To M",
+          "path": "universities/private/private_a_to_m.json",
+          "size_kb": 68.3,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/universities/private/private_a_to_m.json"
+        },
+        {
+          "name": "private_n_to_z.json",
+          "title": "Private N To Z",
+          "path": "universities/private/private_n_to_z.json",
+          "size_kb": 57.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/universities/private/private_n_to_z.json"
+        },
+        {
+          "name": "ugc_notes_and_remarks.json",
+          "title": "Ugc Notes And Remarks",
+          "path": "universities/private/ugc_notes_and_remarks.json",
+          "size_kb": 7.7,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/universities/private/ugc_notes_and_remarks.json"
+        }
+      ]
+    },
+    {
+      "id": "public",
+      "title": "Public Universities",
+      "file_count": 5,
+      "filter_hint": null,
+      "files": [
+        {
+          "name": "agricultural_and_veterinary.json",
+          "title": "Agricultural And Veterinary",
+          "path": "universities/public/agricultural_and_veterinary.json",
+          "size_kb": 8.9,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/universities/public/agricultural_and_veterinary.json"
+        },
+        {
+          "name": "all_public_universities.json",
+          "title": "All Public Universities",
+          "path": "universities/public/all_public_universities.json",
+          "size_kb": 62.2,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/universities/public/all_public_universities.json"
+        },
+        {
+          "name": "engineering_and_technology.json",
+          "title": "Engineering And Technology",
+          "path": "universities/public/engineering_and_technology.json",
+          "size_kb": 25.4,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/universities/public/engineering_and_technology.json"
+        },
+        {
+          "name": "general_universities.json",
+          "title": "General Universities",
+          "path": "universities/public/general_universities.json",
+          "size_kb": 18.8,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/universities/public/general_universities.json"
+        },
+        {
+          "name": "medical_and_specialized.json",
+          "title": "Medical And Specialized",
+          "path": "universities/public/medical_and_specialized.json",
+          "size_kb": 9.1,
+          "ext": "json",
+          "raw_url": "https://raw.githubusercontent.com/salman-anik/Bangladesh-Biggest-Public-Database/main/universities/public/medical_and_specialized.json"
+        }
+      ]
+    }
+  ]
+}

@@ -10,7 +10,7 @@ Explore structured, verified Bangladesh datasets covering geography, economy, fi
 [![Country](https://img.shields.io/badge/Country-Bangladesh-green.svg)](#)
 [![Categories](https://img.shields.io/badge/Categories-31%20Subject%20Areas-orange.svg)](#)
 
-**Repository:** [salman-anik/Bangladesh-Biggest-Public-Database](https://github.com/salman-anik/Bangladesh-Biggest-Public-Database) | **Live Visualizer (Next.js on Vercel):** [bangladesh-biggest-public-database.vercel.app](https://bangladesh-biggest-public-database.vercel.app)
+**Repository:** [salman-anik/Bangladesh-Biggest-Public-Database](https://github.com/salman-anik/Bangladesh-Biggest-Public-Database) | **Google Drive Mirror (2.33 TB):** [Open Google Drive](https://drive.google.com/drive/folders/1ObOiGGQXl9B4bodcnDkx7g5yU_dc-Gol)
 
 ---
 

@@ -1,9 +1,0 @@
-{
-  "name": "bangladesh-database-explorer-root",
-  "private": true,
-  "scripts": {
-    "dev": "cd visualize && npm run dev",
-    "build": "cd visualize && npm install && npm run build",
-    "start": "cd visualize && npm run start"
-  }
-}

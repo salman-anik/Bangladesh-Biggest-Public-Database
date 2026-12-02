@@ -13,6 +13,14 @@ crawler_state.json
 # Large datasets exceeding GitHub limits (Archived in Google Drive)
 medicine/all_medicines.json
 medicine/by_form/tablets.json
+*.db
+education/research_database/sqlite/
+education/research_database/csv/exam_results.csv
+education/research_database/csv/ml_exam_panel_features_targets.csv
+education/research_database/csv/teachers_unique.csv
+education/research_database/json/exam_results.jsonl
+education/research_database/json/ml_exam_panel_features_targets.jsonl
+education/research_database/json/teachers_unique.jsonl
 
 # Node modules
 website/node_modules/

@@ -17,6 +17,7 @@ All educational institutions across Bangladesh organized by Division > District 
 | [`Overseas/`](./Overseas/) | 3 | 7 | 10.3 KB |
 | [`Rajshahi/`](./Rajshahi/) | 8 | 6,107 | 231.06 MB |
 | [`Rangpur/`](./Rangpur/) | 8 | 5,883 | 254.68 MB |
+| [`research_database/`](./research_database/) | 5 | 54+ | 483.4 MB (GitHub) / ~5.2 GB (Drive) |
 | [`summaries/`](./summaries/) | 0 | 558 | 99.11 MB |
 | [`Sylhet/`](./Sylhet/) | 4 | 2,009 | 66.13 MB |
 | [`teachers/`](./teachers/) | 0 | 65 | 64.57 MB |

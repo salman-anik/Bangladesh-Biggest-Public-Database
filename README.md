@@ -48,7 +48,7 @@ Information in Bangladesh is traditionally fragmented across PDF statistical bul
 | **Banking & Finance** | 62 banks, 8,751 branches, 8,747 BEFTN routing numbers, and MFS providers | [`banking/`](./banking/) |
 | **Companies & Businesses** | 3,344 companies: 409 DSE listed, 2,882 BASIS IT members, conglomerates, startups | [`company/`](./company/) |
 | **Medicine & Pharmaceuticals** | 33,219 medicines, 1,233 diseases/indications, 2,594 generics, 435 manufacturers | [`medicine/`](./medicine/) |
-| **Education** | 40,000+ schools, colleges, madrasas, EIIN, and teacher rosters by division/district/upazila | [`education/`](./education/) |
+| **Education** | 40,000+ schools, colleges, madrasas, EIIN, teacher rosters, 2009–2026 public exam results (SSC/JSC/Dakhil/JDC/HSC/Alim) & ML panel | [`education/`](./education/) |
 | **Universities & Higher Ed** | 185 UGC-listed universities (Public, Private, International) | [`universities/`](./universities/) |
 | **Agriculture & Crops** | 64 district profiles, 117 BBS crop reports, and 134 DAE resources | [`agriculture/`](./agriculture/) |
 | **Climate & Weather** | BMD weather station history (48 stations, 576 records) and normals | [`climate/`](./climate/) |

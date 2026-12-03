@@ -10,6 +10,7 @@ import argparse
 import json
 import mimetypes
 import os
+import random
 import re
 import shutil
 import sqlite3
@@ -150,9 +151,20 @@ class GdriveRestBackend:
             self._expires_at = now + int(tok.get("expires_in", 3600))
             return self._access_token
 
-    def _api_request(self, url, method="GET", data=None, headers=None, retries=5, timeout=60):
+    def _backoff_sleep(self, attempt, status_code=None, err_text=""):
+        low = (err_text or "").lower()
+        is_rl = status_code in (403, 429) and ("ratelimitexceeded" in low or "quota exceeded" in low or status_code == 429)
+        if is_rl:
+            delay = min(68.0, (8.0 * (2 ** min(attempt, 3))) + random.uniform(0.5, 4.0))
+        else:
+            delay = min(25.0, 2.0 * (attempt + 1))
+        time.sleep(delay)
+
+    def _api_request(self, url, method="GET", data=None, headers=None, retries=7, timeout=60):
         last_err = ""
         for attempt in range(retries):
+            if STOP_EVENT.is_set():
+                break
             token = self._get_token(force_refresh=(attempt > 0 and "401" in last_err))
             req_headers = {"Authorization": f"Bearer {token}", "User-Agent": "Mozilla/5.0"}
             if headers:
@@ -172,10 +184,10 @@ class GdriveRestBackend:
                     self._get_token(force_refresh=True)
                 elif exc.code not in (403, 429, 500, 502, 503, 504):
                     raise RuntimeError(last_err)
-                time.sleep(min(30, 2 * (attempt + 1)))
+                self._backoff_sleep(attempt, exc.code, last_err)
             except Exception as exc:
                 last_err = str(exc)
-                time.sleep(min(30, 2 * (attempt + 1)))
+                self._backoff_sleep(attempt)
         raise RuntimeError(last_err)
 
     def list_children(self, folder_id):
@@ -229,8 +241,10 @@ class GdriveRestBackend:
         init_url = "https://www.googleapis.com/upload/drive/v3/files?uploadType=resumable&supportsAllDrives=true&fields=id"
 
         last_err = ""
-        chunk_size = 8 * 1024 * 1024
-        for attempt in range(4):
+        chunk_size = 32 * 1024 * 1024
+        for attempt in range(7):
+            if STOP_EVENT.is_set() or deadline_reached():
+                break
             try:
                 token = self._get_token(force_refresh=(attempt > 0 and "401" in last_err))
                 init_req = urllib.request.Request(
@@ -288,10 +302,10 @@ class GdriveRestBackend:
                 if is_daily_quota_error(last_err):
                     STOP_EVENT.set()
                     raise RuntimeError(f"DAILY_QUOTA_HIT: {last_err}")
-                time.sleep(min(25, 2 * (attempt + 1)))
+                self._backoff_sleep(attempt, exc.code, last_err)
             except Exception as exc:
                 last_err = str(exc)
-                time.sleep(min(25, 2 * (attempt + 1)))
+                self._backoff_sleep(attempt)
         raise RuntimeError(last_err)
 
 

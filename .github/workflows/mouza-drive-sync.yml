@@ -30,19 +30,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        division:
-          - Barishal
-          - Chattogram
-          - Dhaka
-          - Khulna
-          - Mymensingh
-          - Rajshahi
-          - Rangpur
-          - Sylhet
+        division: ${{ fromJson(github.event.inputs.division != '' && format('["{0}"]', github.event.inputs.division) || '["Barishal","Chattogram","Dhaka","Khulna","Mymensingh","Rajshahi","Rangpur","Sylhet"]') }}
     concurrency:
       group: mouza-drive-sync-${{ matrix.division }}
       cancel-in-progress: false
-    if: ${{ github.event.inputs.division == '' || github.event.inputs.division == matrix.division }}
     outputs:
       elapsed: ${{ steps.sync_step.outputs.elapsed }}
 

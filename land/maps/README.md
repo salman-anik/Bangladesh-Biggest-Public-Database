@@ -4,13 +4,13 @@ All large Mouza map files (PDF/JPG/TIF, totaling **226,157 files / 2,385.37 GB**
 
 - **Google Drive Maps Root Folder:** [Open `land/maps` in Google Drive](https://drive.google.com/drive/folders/1sPrrrWXaAsWByTms7Kwcnq230QkZFW4u)
 - **Master Index:** [`index.json`](./index.json)
-- **Uploaded Maps with Live File Links (`4,320` / `226,157`):** [`mouza_maps_catalog.json`](./mouza_maps_catalog.json)
+- **Uploaded Maps with Live File Links (`4,676` / `226,157`):** [`mouza_maps_catalog.json`](./mouza_maps_catalog.json)
 
 ## Divisions & Districts (Google Drive Folders + Partitioned Catalogs)
 
 | Division | Districts | Total Map Files | Total Size | Uploaded to Drive | Google Drive Folder |
 |---|---:|---:|---:|---:|---|
-| **Barishal** | 6 | 17,107 | 200.53 GB | 4,320 | [Open Barishal Drive Folder](https://drive.google.com/drive/folders/1yVZ4mYjm2zDExiAgUXZscPI4yfkmfGl8) |
+| **Barishal** | 6 | 17,107 | 200.53 GB | 4,676 | [Open Barishal Drive Folder](https://drive.google.com/drive/folders/1yVZ4mYjm2zDExiAgUXZscPI4yfkmfGl8) |
 | **Chattogram** | 8 | 39,249 | 416.80 GB | 0 | - |
 | **Dhaka** | 13 | 62,976 | 645.82 GB | 0 | - |
 | **Khulna** | 10 | 22,439 | 229.98 GB | 0 | - |
@@ -25,7 +25,7 @@ All large Mouza map files (PDF/JPG/TIF, totaling **226,157 files / 2,385.37 GB**
 | District | Upazilas | Files | Size (GB) | Uploaded | Drive Folder | Catalog JSON |
 |---|---:|---:|---:|---:|---|---|
 | Barguna | 4 | 843 | 9.90 | 802 | [Drive Folder](https://drive.google.com/drive/folders/1gTANQjUBmk7BgfN3eBB8ex2T653zFCHC) | [`Barguna.json`](./Barishal/Barguna.json) |
-| Barishal | 28 | 5,427 | 65.08 | 3,518 | [Drive Folder](https://drive.google.com/drive/folders/1uXC4CYxa5pNj_AkxyGS2srQemPZ5QH7G) | [`Barishal.json`](./Barishal/Barishal.json) |
+| Barishal | 28 | 5,427 | 65.08 | 3,874 | [Drive Folder](https://drive.google.com/drive/folders/1uXC4CYxa5pNj_AkxyGS2srQemPZ5QH7G) | [`Barishal.json`](./Barishal/Barishal.json) |
 | Bhola | 6 | 3,577 | 42.19 | 0 | - | [`Bhola.json`](./Barishal/Bhola.json) |
 | Jhalokati | 4 | 857 | 10.08 | 0 | - | [`Jhalokati.json`](./Barishal/Jhalokati.json) |
 | Patuakhali | 7 | 3,676 | 41.12 | 0 | - | [`Patuakhali.json`](./Barishal/Patuakhali.json) |

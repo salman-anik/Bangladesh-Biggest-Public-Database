@@ -4,13 +4,13 @@ All large Mouza map files (PDF/JPG/TIF, totaling **226,157 files / 2,385.37 GB**
 
 - **Google Drive Maps Root Folder:** [Open `land/maps` in Google Drive](https://drive.google.com/drive/folders/1sPrrrWXaAsWByTms7Kwcnq230QkZFW4u)
 - **Master Index:** [`index.json`](./index.json)
-- **Uploaded Maps with Live File Links (`10,227` / `226,157`):** [`mouza_maps_catalog.json`](./mouza_maps_catalog.json)
+- **Uploaded Maps with Live File Links (`10,494` / `226,157`):** [`mouza_maps_catalog.json`](./mouza_maps_catalog.json)
 
 ## Divisions & Districts (Google Drive Folders + Partitioned Catalogs)
 
 | Division | Districts | Total Map Files | Total Size | Uploaded to Drive | Google Drive Folder |
 |---|---:|---:|---:|---:|---|
-| **Barishal** | 6 | 17,107 | 200.53 GB | 10,227 | [Open Barishal Drive Folder](https://drive.google.com/drive/folders/1yVZ4mYjm2zDExiAgUXZscPI4yfkmfGl8) |
+| **Barishal** | 6 | 17,107 | 200.53 GB | 10,494 | [Open Barishal Drive Folder](https://drive.google.com/drive/folders/1yVZ4mYjm2zDExiAgUXZscPI4yfkmfGl8) |
 | **Chattogram** | 8 | 39,249 | 416.80 GB | 0 | - |
 | **Dhaka** | 13 | 62,976 | 645.82 GB | 0 | - |
 | **Khulna** | 10 | 22,439 | 229.98 GB | 0 | - |
@@ -27,7 +27,7 @@ All large Mouza map files (PDF/JPG/TIF, totaling **226,157 files / 2,385.37 GB**
 | Barguna | 4 | 843 | 9.90 | 802 | [Drive Folder](https://drive.google.com/drive/folders/1gTANQjUBmk7BgfN3eBB8ex2T653zFCHC) | [`Barguna.json`](./Barishal/Barguna.json) |
 | Barishal | 28 | 5,427 | 65.08 | 5,287 | [Drive Folder](https://drive.google.com/drive/folders/1uXC4CYxa5pNj_AkxyGS2srQemPZ5QH7G) | [`Barishal.json`](./Barishal/Barishal.json) |
 | Bhola | 6 | 3,577 | 42.19 | 3,551 | [Drive Folder](https://drive.google.com/drive/folders/1FGyTy9ZzetrTe7F97W6mE2oFb9TQt0cP) | [`Bhola.json`](./Barishal/Bhola.json) |
-| Jhalokati | 4 | 857 | 10.08 | 587 | [Drive Folder](https://drive.google.com/drive/folders/192W-8DJS8_3fRfVQq-ZbSrvTVAg3R0WJ) | [`Jhalokati.json`](./Barishal/Jhalokati.json) |
+| Jhalokati | 4 | 857 | 10.08 | 854 | [Drive Folder](https://drive.google.com/drive/folders/192W-8DJS8_3fRfVQq-ZbSrvTVAg3R0WJ) | [`Jhalokati.json`](./Barishal/Jhalokati.json) |
 | Patuakhali | 7 | 3,676 | 41.12 | 0 | - | [`Patuakhali.json`](./Barishal/Patuakhali.json) |
 | Pirojpur | 5 | 2,727 | 32.17 | 0 | - | [`Pirojpur.json`](./Barishal/Pirojpur.json) |
 
